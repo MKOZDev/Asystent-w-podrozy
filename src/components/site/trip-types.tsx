@@ -2,6 +2,7 @@ import { textLinkClass } from "@/components/site/text-link";
 import Image from "next/image";
 import Link from "next/link";
 import { SendIcon } from "@/components/site/icons";
+import { MoreLink } from "@/components/site/more-link";
 import { ScopeLink } from "@/components/site/scope-link";
 import { SectionIntro } from "@/components/site/section-intro";
 import { buttonVariants } from "@/components/ui/button";
@@ -85,6 +86,9 @@ function TripTypes() {
           >
             Zobacz wariant
           </ScopeLink>
+        </div>
+        <div className="mt-5 flex justify-center">
+          <MoreLink href="/kierunki" context="o kierunkach, które planuję" />
         </div>
       </div>
     </section>

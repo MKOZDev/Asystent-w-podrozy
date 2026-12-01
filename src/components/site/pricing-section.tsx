@@ -1,6 +1,7 @@
 import { textLinkClass } from "@/components/site/text-link";
 import Link from "next/link";
 import { SectionHeading } from "@/components/shared/section-heading";
+import { MoreLink } from "@/components/site/more-link";
 import { PricingScope } from "@/components/site/pricing-scope";
 import { VoucherPromo } from "@/components/site/voucher-promo";
 import { Button } from "@/components/ui/button";
@@ -61,9 +62,12 @@ function PricingSection() {
           ))}
         </ul>
 
-        <p className="mt-6 mb-[clamp(36px,5vw,56px)] text-center text-ui/[1.4] font-medium text-ink-700">
+        <p className="mt-6 mb-2 text-center text-ui/[1.4] font-medium text-ink-700">
           Cena za cały wyjazd do 4 osób · Sprzedawca zwolniony z VAT
         </p>
+        <div className="mb-[clamp(36px,5vw,56px)] flex justify-center">
+          <MoreLink href="/pakiety" context="o pakietach planów podróży" />
+        </div>
 
         <VoucherPromo />
       </div>

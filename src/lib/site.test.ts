@@ -69,10 +69,14 @@ describe("siteConfig i robots.txt", () => {
     });
   });
 
-  it("pozwala indeksować przy NEXT_PUBLIC_SITE_INDEXABLE=true", async () => {
+  it("pozwala indeksować przy NEXT_PUBLIC_SITE_INDEXABLE=true i blokuje ścieżki prywatne", async () => {
     vi.stubEnv("NEXT_PUBLIC_SITE_INDEXABLE", "true");
     const { default: robots } = await import("@/app/robots");
-    expect(robots().rules).toEqual({ userAgent: "*", allow: "/" });
+    expect(robots().rules).toEqual({
+      userAgent: "*",
+      allow: "/",
+      disallow: ["/panel", "/api", "/zamowienie", "/dziekuje"],
+    });
   });
 
   it("pomija w stopce niepoprawne adresy social media", async () => {

@@ -59,3 +59,18 @@
 - [ ] Open Graph (`opengraph-image` + metadane OG/Twitter) razem z podstronami.
 - [ ] `src/app/sitemap.ts` (strona główna + podstrony) – `robots.txt` już wskazuje `/sitemap.xml`.
 - [ ] JSON-LD (Organization, FAQPage, Service/Offer) dopiero po uzupełnieniu treści – bez placeholderów `[UZUPEŁNIJ]` w danych strukturalnych.
+
+## Etap 03 – podstrony SSG i SEO (2026-12-01, gałąź `feat/etap-03-podstrony-seo`)
+
+- Treści 33 podstron przeniesione skryptem 1:1 z `design/tresci-*.js` do `src/content/pages/` (`service-pages.ts`, `package-pages.ts`, `destination-pages.ts`, `trip-kind-pages.ts`; typy w `types.ts`, rejestr w `index.ts`) – zweryfikowane: wszystkie 1561 teksty źródłowe występują w danych bez zmian. Linki z hash-routingu zamienione na ścieżki (`#/x` → `/x`, `#zamow/city/full` → `/?pakiet=city&zakres=full#zamow`, `#plan-pelny` → PDF).
+- Trasy (wszystkie prerenderowane): `(site)/[slug]` (11 stron usług + 3 prawne), huby `/kierunki`, `/rodzaje`, `/pakiety` i szablony `/kierunki/[slug]` (13), `/rodzaje/[slug]` (5), `/pakiety/[slug]` (4) z `generateStaticParams`. Przy `cacheComponents` nie ma `dynamicParams` – nieznany slug kończy się `notFound()`. Trasy z `[slug]` mają `export const instant = false` (wymóg Partial Prefetching dla `params` poza `<Suspense>`); wariant z `<Suspense>` odrzucony, bo nieznany slug zwracał wtedy status 200 zamiast 404.
+- Adresy wg `docs/sitemap-seo.md` (decyzja z planu): `/pakiety/sprawdzenie-planu` i `/polityka-cookies`.
+- Szablon podstrony w `src/components/content/` (PageHero z okruszkami i HeroFigure/placeholderem, ContentSection z DataTable/CardGrid/BulletList/LinkPills, PageFaq, RelatedLinks, EndCta), `LegalPageView`, `NotFoundView`. FAQ strony głównej i podstron na wspólnym `FaqAccordion` (`<details name="faq">`).
+- `/cennik`: przełącznik zakresu (`PricingScope`) w sekcji „Cennik planu podróży – tabela”. `/przykladowy-plan`: oba CTA pobierają PDF z `public/przyklady/`.
+- 404: `(site)/not-found.tsx` + `app/not-found.tsx` (z nagłówkiem i stopką przez nowy `SiteShell`), `noindex`.
+- SEO: `buildPageMetadata()` (title `absolute`, description, canonical, Open Graph `pl_PL`, Twitter `summary_large_image`); obrazy OG przez `next/og` (`opengraph-image.tsx` dla strony głównej, `[slug]`, hubów i landingów; fonty Newsreader/Figtree woff w `src/assets/fonts/`, ładowane na poziomie modułu – dzięki temu obrazy są statyczne); `app/sitemap.ts` (37 adresów); `robots.txt` blokuje `/panel`, `/api`, `/zamowienie`, `/dziekuje` (gdy strona indeksowalna).
+- JSON-LD (`src/lib/seo/json-ld.ts`): `ProfessionalService` z `sameAs` (w layoucie), `WebSite`, `Service` + `AggregateOffer` (PLN, 79–1290, liczone z katalogu cen), `BreadcrumbList`, `FAQPage` (pytania z `[UZUPEŁNIJ]` pomijane), helper `articleJsonLd` na przyszły blog. Dane firmy trafiają do JSON-LD dopiero bez placeholderów.
+- Linkowanie: landingi kierunków, rodzajów i pakietów dostają w „Zobacz też” brakujące linki do cennika, przykładowego planu i FAQ; na stronie głównej nowe „Zobacz więcej” → `/kierunki` (Rodzaje wyjazdów) i `/pakiety` (Cennik). Menu bez zmian.
+- Nowe tokeny: `text-h2-related`, `text-h1-legal`, `text-h1-404`, `text-display-404`, `color-teal-700` (tło placeholdera zdjęcia z projektu).
+- Opisy meta stron prawnych napisane na nowo (w projekcie = opis strony głównej) – zatwierdzone.
+- Testy: 117 jednostkowych (nowe: unikalność title/description, linki wewnętrzne do istniejących stron, ≥ 2 linki przychodzące, jeden H1 i brak przeskoków poziomów nagłówków na każdej z 33 podstron + prawne + 404, sitemap, robots, metadane, JSON-LD).

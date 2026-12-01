@@ -1,0 +1,10 @@
+design/
+.next/
+node_modules/
+pnpm-lock.yaml
+next-env.d.ts
+playwright-report/
+test-results/
+claude.md
+CLAUDE.md
+.claude/

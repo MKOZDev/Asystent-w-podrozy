@@ -107,6 +107,9 @@
   --text-total: 2rem;
   --text-total--line-height: 1;
   --text-total--letter-spacing: -0.02em;
+  --text-menu: 2.125rem;
+  --text-menu--line-height: 1.1;
+  --text-menu--letter-spacing: -0.015em;
   --text-card-title: 1.4375rem;
   --text-card-title--line-height: 1.15;
   --text-quote: 1.1875rem;
@@ -209,11 +212,21 @@
   --spacing-gutter: clamp(16px, 4vw, 40px);
   --spacing-section: clamp(64px, 8vw, 112px);
   --spacing-section-sm: clamp(48px, 6vw, 80px);
+  --spacing-footer-top: clamp(40px, 4.5vw, 60px);
   --spacing-header: 72px;
 
   --breakpoint-nav: 67.5rem;
 
   --ease-reveal: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-menu: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-menu: 500ms;
+  --duration-menu-burger: 300ms;
+  --duration-menu-burger-step: calc(var(--duration-menu-burger) / 2);
+  --duration-menu-item: 400ms;
+  --duration-menu-exit: 150ms;
+  --duration-accordion: 300ms;
+  --delay-menu-items: 200ms;
+  --delay-menu-stagger: 60ms;
   --animate-spin-slow: spin-slow 0.9s linear infinite;
   --animate-ken-burns: ken-burns 7.8s ease-out forwards;
   --animate-progress: progress 6s linear forwards;
@@ -277,6 +290,9 @@
   --cta-foreground: #ffffff;
   --success: var(--color-success-600);
   --success-foreground: #ffffff;
+  --menu-origin: calc(100% - var(--spacing-gutter) - 22px) calc(var(--spacing-header) / 2);
+  --menu-clip-closed: circle(0px at var(--menu-origin));
+  --menu-clip-open: circle(150% at var(--menu-origin));
 }
 
 @theme inline {

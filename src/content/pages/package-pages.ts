@@ -23,8 +23,8 @@ export const packagePages: readonly ContentPage[] = [
       href: "/?pakiet=city&zakres=full#zamow",
     },
     image: {
-      src: "/img/rialto.jpg",
-      alt: "Most Rialto nad Canal Grande w Wenecji – przykład kierunku na city break",
+      src: "/img/page-italy-venice-rialto.jpg",
+      alt: "Most Rialto nad Canal Grande w Wenecji w słońcu – przykład kierunku na city break",
     },
     blocks: [
       {
@@ -140,8 +140,8 @@ export const packagePages: readonly ContentPage[] = [
       href: "/?pakiet=week&zakres=full#zamow",
     },
     image: {
-      src: "/img/manarola.jpg",
-      alt: "Kolorowe domy Manaroli w Cinque Terre nad morzem – przykład tygodniowego wyjazdu",
+      src: "/img/page-italy-manarola.jpg",
+      alt: "Kolorowe domy Manaroli na skale nad morzem w Cinque Terre – przykład tygodniowego wyjazdu",
     },
     blocks: [
       {
@@ -258,8 +258,8 @@ export const packagePages: readonly ContentPage[] = [
       href: "/?pakiet=long&zakres=full#zamow",
     },
     image: {
-      src: "/img/tuscany.jpg",
-      alt: "Wzgórza Toskanii z cyprysami – przykład dłuższej podróży z kilkoma bazami",
+      src: "/img/page-italy-tuscany-road.jpg",
+      alt: "Droga z cyprysami wśród wzgórz Toskanii o zachodzie słońca – przykład dłuższej podróży z kilkoma bazami",
     },
     blocks: [
       {
@@ -401,7 +401,7 @@ export const packagePages: readonly ContentPage[] = [
       {
         heading: "Jak przesłać plan",
         paragraphs: [
-          "W formularzu wybierz pakiet Sprawdzenie Twojego planu. Plan wyślij w odpowiedzi na mail z potwierdzeniem – może to być dokument, arkusz, lista w notatkach albo zrzuty ekranu. [UZUPEŁNIJ: czy dodać pole do załączenia pliku w formularzu].",
+          "W formularzu wybierz pakiet Sprawdzenie Twojego planu. Plan wyślij w odpowiedzi na mail z potwierdzeniem – może to być dokument, arkusz, lista w notatkach albo zrzuty ekranu. Możesz też wkleić link do dokumentu online z dostępem do odczytu. Listę poprawek odsyłam w ciągu 24 godzin w dni robocze od otrzymania planu.",
         ],
       },
       {

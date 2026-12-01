@@ -18,8 +18,8 @@ export const servicePages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      src: "/img/seashore.jpg",
-      alt: "Wybrzeże z widokiem na morze – ilustracja cennika planów podróży",
+      src: "/img/page-rocky-coastline-aerial.jpg",
+      alt: "Skaliste wybrzeże z turkusową wodą z lotu ptaka – ilustracja cennika planów podróży",
     },
     blocks: [
       {
@@ -195,8 +195,8 @@ export const servicePages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      src: "/img/golden.jpg",
-      alt: "Zachód słońca nad oceanem – ilustracja procesu zamawiania planu podróży",
+      src: "/img/page-golden-sunset.jpg",
+      alt: "Złoty zachód słońca odbity w wodzie przy brzegu morza – ilustracja procesu zamawiania planu podróży",
     },
     blocks: [
       {
@@ -229,8 +229,8 @@ export const servicePages: readonly ContentPage[] = [
           "Jeśli czegoś brakuje – na przykład nie wiem, czy dzieci śpią w osobnym łóżku – piszę jedno konkretne pytanie. Wtedy 24 godziny liczę od Twojej odpowiedzi.",
         ],
         bullets: [
-          "Zamówienia w weekendy i święta: [UZUPEŁNIJ: czy termin 24 h obowiązuje także w weekendy].",
-          "Poprawki w cenie: [UZUPEŁNIJ: liczba rund poprawek w każdym zakresie].",
+          "Zamówienia w weekendy i święta: 24 godziny liczę w dni robocze, więc plan z zamówienia sobotniego lub niedzielnego dostajesz do końca poniedziałku.",
+          "Poprawki w cenie: 2 rundy w każdym zakresie. Plan to propozycja aktualna na dzień przygotowania.",
           "Pytania po wysyłce planu: odpowiadam mailowo pon.–pt. w godz. 9:00–18:00.",
         ],
       },
@@ -264,7 +264,7 @@ export const servicePages: readonly ContentPage[] = [
       {
         question: "Co, jeśli zamówię w weekend?",
         answer:
-          "[UZUPEŁNIJ: zasady realizacji zamówień złożonych w piątek po południu, w sobotę i w niedzielę].",
+          "24 godziny liczę w dni robocze (pon.–pt.). Zamówienie z piątku po południu, z soboty lub z niedzieli realizuję do końca poniedziałku, a gdy poniedziałek jest świętem – do końca kolejnego dnia roboczego.",
       },
       {
         question: "Czy rezerwujesz loty i hotele?",
@@ -304,8 +304,8 @@ export const servicePages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      src: "/img/clearsea.jpg",
-      alt: "Turkusowe morze przy plaży – ilustracja pakietów planów podróży",
+      src: "/img/page-tropical-beach-aerial.jpg",
+      alt: "Biała plaża z palmami nad turkusowym morzem z lotu ptaka – ilustracja pakietów planów podróży",
     },
     blocks: [
       {
@@ -405,8 +405,8 @@ export const servicePages: readonly ContentPage[] = [
       href: "/?pakiet=premium&zakres=full#zamow",
     },
     image: {
-      src: "/img/coconut.jpg",
-      alt: "Palmy kokosowe nad oceanem – inspiracja na podróż poślubną",
+      src: "/img/page-honeymoon-couple-beach.jpg",
+      alt: "Para trzymająca się za ręce na plaży na Bali, widziana od tyłu – inspiracja na podróż poślubną",
     },
     blocks: [
       {
@@ -485,7 +485,7 @@ export const servicePages: readonly ContentPage[] = [
       {
         heading: "Ile kosztuje podróż poślubna",
         paragraphs: [
-          "Koszt wyjazdu zależy od kierunku, terminu i standardu noclegów. [UZUPEŁNIJ: orientacyjne widełki budżetu dla 2 osób na 10–14 dni w 2–3 przykładowych kierunkach].",
+          "Koszt wyjazdu zależy od kierunku, terminu i standardu noclegów. Orientacyjnie, zależnie od terminu, 10–14 dni dla 2 osób z lotami, noclegami, jedzeniem i atrakcjami to: Włochy (Wybrzeże Amalfitańskie, Sycylia) ok. 10 000–22 000 zł, Bali ok. 13 000–26 000 zł, Mauritius ok. 16 000–35 000 zł. Malediwy z noclegiem w resorcie zwykle zaczynają się od ok. 35 000 zł.",
           "Sam plan kosztuje od 449 zł (Lot + nocleg) do od 1290 zł (Pełny plan dzień po dniu). W formularzu podajesz budżet, a ja dobieram noclegi i loty tak, żeby się w nim zmieścić.",
         ],
       },
@@ -574,8 +574,8 @@ export const servicePages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      src: "/img/sunset.jpg",
-      alt: "Zachód słońca nad oceanem – voucher na podróż jako prezent",
+      src: "/img/page-beach-sunset.jpg",
+      alt: "Zachód słońca nad oceanem na tropikalnej plaży w Kostaryce – voucher na podróż jako prezent",
     },
     blocks: [
       {
@@ -590,13 +590,13 @@ export const servicePages: readonly ContentPage[] = [
           {
             heading: "1. Wybierasz pakiet albo kwotę",
             paragraphs: [
-              "Voucher może dotyczyć konkretnego pakietu, na przykład tygodnia w pełnym zakresie, albo kwoty, którą obdarowany wykorzysta na dowolny pakiet. [UZUPEŁNIJ: minimalna kwota vouchera].",
+              "Voucher może dotyczyć konkretnego pakietu, na przykład tygodnia w pełnym zakresie, albo kwoty, którą obdarowany wykorzysta na dowolny pakiet. Voucher kwotowy kupisz od 349 zł.",
             ],
           },
           {
             heading: "2. Dostajesz voucher mailem",
             paragraphs: [
-              "Wysyłam PDF z kodem do wydrukowania lub przekazania online. [UZUPEŁNIJ: czy voucher może mieć imię obdarowanego i dedykację].",
+              "Wysyłam PDF z kodem do wydrukowania lub przekazania online. Na voucherze mogę wpisać imię obdarowanego i krótką dedykację – podaj je w odpowiedzi na mail z potwierdzeniem.",
             ],
           },
           {
@@ -610,9 +610,9 @@ export const servicePages: readonly ContentPage[] = [
       {
         heading: "Ważność i zasady",
         bullets: [
-          "Ważność vouchera: [UZUPEŁNIJ: liczba miesięcy].",
+          "Ważność vouchera: 12 miesięcy od daty zakupu.",
           "Jeśli plan kosztuje więcej niż wartość vouchera, obdarowany dopłaca różnicę online.",
-          "Jeśli kosztuje mniej: [UZUPEŁNIJ: czy różnica przepada, czy zostaje do wykorzystania].",
+          "Jeśli kosztuje mniej, niewykorzystana kwota zostaje na kodzie i można ją wykorzystać przy kolejnym zamówieniu do końca ważności vouchera.",
         ],
       },
       {
@@ -631,7 +631,7 @@ export const servicePages: readonly ContentPage[] = [
     faq: [
       {
         question: "Jak długo jest ważny voucher?",
-        answer: "[UZUPEŁNIJ: okres ważności] od daty zakupu. Data jest wpisana na voucherze.",
+        answer: "12 miesięcy od daty zakupu. Data ważności jest wpisana na voucherze.",
       },
       {
         question: "Czy obdarowany może wybrać dowolny kierunek?",
@@ -670,8 +670,8 @@ export const servicePages: readonly ContentPage[] = [
       href: "/?pakiet=biz#zamow",
     },
     image: {
-      src: "/img/florence.jpg",
-      alt: "Panorama Florencji z katedrą – przykład kierunku na wyjazd firmowy",
+      src: "/img/page-team-retreat-hiking.jpg",
+      alt: "Grupa wędrowców na górskim szlaku w Peru – przykład aktywnego wyjazdu firmowego",
     },
     blocks: [
       {
@@ -694,13 +694,13 @@ export const servicePages: readonly ContentPage[] = [
       {
         heading: "Jak wygląda wycena",
         paragraphs: [
-          "Wypełniasz formularz i wybierasz rodzaj wyjazdu „Wyjazd firmowy”. Nie płacisz od razu – po zapoznaniu się z formularzem wysyłam wycenę i zakres. Płatność następuje po akceptacji, a plan wysyłam w ciągu [UZUPEŁNIJ: termin realizacji wyjazdu firmowego].",
+          "Wypełniasz formularz i wybierasz rodzaj wyjazdu „Wyjazd firmowy”. Nie płacisz od razu – po zapoznaniu się z formularzem wysyłam wycenę i zakres. Płatność następuje po akceptacji, a plan wysyłam w ciągu 5 dni roboczych od akceptacji wyceny. Przy większych grupach i wyjazdach zagranicznych termin ustalamy w wycenie.",
         ],
       },
       {
-        heading: "Przykład",
+        heading: "Przykładowy scenariusz",
         paragraphs: [
-          "Zespół 14 osób, 3 dni, wrzesień: Kraków – Zakopane. Pociąg, pensjonat z salą, jeden dzień w górach z wariantem łatwiejszym i trudniejszym, kolacja integracyjna, kosztorys na osobę. [UZUPEŁNIJ: czy podawać przykład z realnej realizacji].",
+          "Zespół 14 osób, 3 dni, wrzesień: Kraków – Zakopane. Pociąg, pensjonat z salą, jeden dzień w górach z wariantem łatwiejszym i trudniejszym, kolacja integracyjna, kosztorys na osobę.",
         ],
       },
     ],
@@ -708,7 +708,7 @@ export const servicePages: readonly ContentPage[] = [
       {
         question: "Dla ilu osób planujesz wyjazdy firmowe?",
         answer:
-          "[UZUPEŁNIJ: maksymalna liczba uczestników]. Przy większych grupach napisz – sprawdzę, czy dam radę przygotować plan.",
+          "Najczęściej dla zespołów od 8 do 30 osób. Przy większych grupach napisz – sprawdzę, czy dam radę przygotować plan.",
       },
       {
         question: "Czy wystawiasz fakturę na firmę?",
@@ -753,8 +753,8 @@ export const servicePages: readonly ContentPage[] = [
       download: true,
     },
     image: {
-      src: "/img/harbor.jpg",
-      alt: "Port z łodziami na wybrzeżu – ilustracja przykładowego planu podróży",
+      src: "/img/destination-portugal-lisbon-tram.jpg",
+      alt: "Żółty tramwaj w dzielnicy Baixa w Lizbonie – kierunek z przykładowego planu podróży",
     },
     blocks: [
       {
@@ -828,7 +828,8 @@ export const servicePages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      alt: "[UZUPEŁNIJ: zdjęcie autora/autorki planów] – portret",
+      src: "/img/illustrations/about-route-landscape.svg",
+      alt: "Ilustracja: trasa podróży z pinezkami prowadząca przez wzgórza ku górom",
     },
     blocks: [
       {
@@ -919,8 +920,8 @@ export const servicePages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      src: "/img/portofino.jpg",
-      alt: "Kolorowy port w Portofino – kierunki, które planuję",
+      src: "/img/page-italy-portofino-harbor.jpg",
+      alt: "Kolorowe kamienice wokół portu z jachtami w Portofino – kierunki, które planuję",
     },
     blocks: [
       {
@@ -1113,7 +1114,7 @@ export const servicePages: readonly ContentPage[] = [
       {
         question: "Jak szybko dostanę plan i co, jeśli zamówię w weekend?",
         answer:
-          "Plan wysyłam w ciągu 24 godzin od płatności i kompletnego formularza. Jeśli muszę o coś dopytać, czas liczę od Twojej odpowiedzi. Weekendy: [UZUPEŁNIJ: zasady].",
+          "Plan wysyłam w ciągu 24 godzin od płatności i kompletnego formularza. Jeśli muszę o coś dopytać, czas liczę od Twojej odpowiedzi. Termin 24 godzin liczę w dni robocze. Zamówienia złożone w sobotę, w niedzielę lub w święto realizuję do końca najbliższego dnia roboczego – zwykle w poniedziałek.",
       },
       {
         question: "Jakie metody płatności przyjmujesz?",
@@ -1128,7 +1129,7 @@ export const servicePages: readonly ContentPage[] = [
       {
         question: "Czy mogę poprosić o poprawki?",
         answer:
-          "Tak. W cenie jest [UZUPEŁNIJ: liczba] rund poprawek. Wystarczy odpisać na maila z planem i napisać, co zmienić.",
+          "Tak. W cenie każdego pakietu są 2 rundy poprawek. Wystarczy odpisać na maila z planem i napisać, co zmienić – poprawioną wersję wysyłam w ciągu 24 godzin w dni robocze.",
       },
       {
         question: "Czy plan zadziała na telefonie i offline?",
@@ -1148,7 +1149,7 @@ export const servicePages: readonly ContentPage[] = [
       {
         question: "Jak działa voucher i jak długo jest ważny?",
         answer:
-          "Voucher kupujesz na pakiet albo kwotę. Obdarowany wpisuje kod w ostatnim kroku formularza. Voucher jest ważny [UZUPEŁNIJ: okres ważności].",
+          "Voucher kupujesz na pakiet albo kwotę. Obdarowany wpisuje kod w ostatnim kroku formularza. Voucher jest ważny 12 miesięcy od daty zakupu.",
       },
       {
         question: "Czy sprawdzisz plan, który przygotowałem sam?",

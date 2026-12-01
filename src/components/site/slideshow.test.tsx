@@ -5,9 +5,9 @@ import { Slideshow } from "@/components/site/slideshow";
 import type { Slide } from "@/content/home";
 
 const slides: readonly Slide[] = [
-  { id: "a", src: "/img/a.jpg", place: "Positano, Włochy" },
-  { id: "b", src: "/img/b.jpg", place: "Rzym, Włochy" },
-  { id: "c", src: "/img/c.jpg", place: "Toskania, Włochy" },
+  { id: "a", src: "/img/a.jpg", place: "Positano, Włochy", alt: "Domy Positano nad morzem" },
+  { id: "b", src: "/img/b.jpg", place: "Rzym, Włochy", alt: "Skutery na rzymskiej uliczce" },
+  { id: "c", src: "/img/c.jpg", place: "Toskania, Włochy", alt: "Droga wśród wzgórz Toskanii" },
 ];
 
 const pauseAnimations = vi.fn();
@@ -59,11 +59,11 @@ describe("Slideshow", () => {
     renderHero();
     fireEvent.animationEnd(screen.getByTestId("slideshow-timer"));
     expect(screen.getByText("02 / 03")).toBeInTheDocument();
-    expect(screen.getByRole("img", { name: "Rzym, Włochy" })).not.toHaveAttribute(
+    expect(screen.getByRole("img", { name: "Skutery na rzymskiej uliczce" })).not.toHaveAttribute(
       "aria-hidden",
       "true",
     );
-    expect(screen.getByAltText("Positano, Włochy")).toHaveAttribute("aria-hidden", "true");
+    expect(screen.getByAltText("Domy Positano nad morzem")).toHaveAttribute("aria-hidden", "true");
   });
 
   it("wraca do pierwszego zdjęcia po ostatnim", () => {
@@ -101,7 +101,7 @@ describe("Slideshow", () => {
     mockReducedMotion(true);
     renderHero();
     expect(screen.getByRole("button", { name: "Odtwórz film" })).toBeInTheDocument();
-    expect(screen.getByRole("img", { name: "Positano, Włochy" })).not.toHaveClass(
+    expect(screen.getByRole("img", { name: "Domy Positano nad morzem" })).not.toHaveClass(
       "animate-ken-burns",
     );
   });

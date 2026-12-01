@@ -1,6 +1,7 @@
 import { render } from "@testing-library/react";
 import { ContentPageView } from "@/components/content/content-page-view";
-import { LegalPageView } from "@/components/content/legal-page-view";
+import { draftNotice, LegalPageView } from "@/components/content/legal-page-view";
+import { getLegalDocument } from "@/content/legal";
 import { NotFoundView } from "@/components/content/not-found-view";
 import { PricingScope } from "@/components/site/pricing-scope";
 import { contentPages, legalPages } from "@/content/pages";
@@ -39,6 +40,23 @@ describe("szablony podstron", () => {
     const { container } = render(<LegalPageView page={page} />);
     expectSingleH1AndNoSkippedLevels(container);
   });
+
+  it.each(legalPages.map((page) => [page.path, page] as const))(
+    "%s ma treść z MDX, datę aktualizacji i notę wersji roboczej",
+    (_path, page) => {
+      const document = getLegalDocument(page.slug);
+      if (!document) throw new Error("brak treści");
+      expect(document.frontmatter.draft).toBe(true);
+      const { container, getByRole } = render(<LegalPageView page={page} />);
+      expect(getByRole("note")).toHaveTextContent(draftNotice);
+      expect(container.querySelectorAll("h2").length).toBeGreaterThan(1);
+      expect(container.querySelector("time")).toHaveAttribute(
+        "datetime",
+        document.frontmatter.updatedAt,
+      );
+      expect(container.textContent).not.toMatch(/Treść do uzupełnienia|\[data\]/);
+    },
+  );
 
   it("404 ma jeden H1", () => {
     const { container } = render(<NotFoundView />);

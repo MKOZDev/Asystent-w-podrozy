@@ -7,7 +7,6 @@ const sectionHeadings = [
   "Zamów plan podróży",
   "Jak wygląda plan podróży – przykładowy PDF",
   "Asystent podróży online, biuro czy planowanie samemu?",
-  "Opinie klientów z Google",
   "Pytania o plan podróży na zamówienie",
   "Gdzie lecimy?",
 ];
@@ -32,13 +31,45 @@ test.describe("strona główna", () => {
       await expect(page.getByRole("heading", { level: 2, name, exact: true })).toBeAttached();
     }
 
-    await expect(page.getByRole("contentinfo")).toContainText("NIP:");
+    await expect(page.getByRole("contentinfo")).toContainText("NIP ");
     await expect(
       page.getByRole("contentinfo").getByRole("link", { name: "Regulamin" }),
     ).toHaveAttribute("href", "/regulamin");
-    await expect(page.getByRole("contentinfo").getByText("Social media")).toHaveCount(0);
+    await expect(
+      page.getByRole("contentinfo").getByRole("list", { name: "Social media" }),
+    ).toHaveCount(0);
 
     expect(errors).toEqual([]);
+  });
+
+  test("nie pokazuje sekcji opinii ani śladów ocen", async ({ page }) => {
+    await page.goto("/");
+    await expect(page.locator("#opinie")).toHaveCount(0);
+    await expect(page.getByRole("heading", { name: /opinie/i })).toHaveCount(0);
+    await expect(page.getByRole("link", { name: "Opinie", exact: true })).toHaveCount(0);
+    await expect(page.locator('a[href$="#opinie"]')).toHaveCount(0);
+    await expect(page.locator("body")).not.toContainText(/opinie google|★/i);
+
+    const jsonLd = await page.locator('script[type="application/ld+json"]').allTextContents();
+    expect(jsonLd.join("")).not.toMatch(/AggregateRating|"Review"/);
+    await expect(page.locator('meta[name="description"]')).not.toHaveAttribute(
+      "content",
+      /opini|★|5\.0/i,
+    );
+  });
+
+  test("porównanie przechodzi bezpośrednio w FAQ bez pustej sekcji", async ({ page }) => {
+    await page.goto("/");
+    const faq = page.locator("#faq");
+    const previous = faq.locator("xpath=preceding-sibling::*[1]");
+    await expect(previous.getByRole("heading", { level: 2 })).toHaveText(
+      "Asystent podróży online, biuro czy planowanie samemu?",
+    );
+    const gap = await faq.evaluate((section) => {
+      const prev = section.previousElementSibling;
+      return prev ? section.getBoundingClientRect().top - prev.getBoundingClientRect().bottom : -1;
+    });
+    expect(gap).toBe(0);
   });
 
   test("bez NEXT_PUBLIC_SITE_INDEXABLE blokuje indeksowanie", async ({ page, request }) => {

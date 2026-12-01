@@ -23,8 +23,8 @@ export const destinationPages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      src: "/img/positano.jpg",
-      alt: "Kolorowe domy Positano na zboczu nad morzem, wybrzeże Amalfi",
+      src: "/img/destination-italy-positano.jpg",
+      alt: "Kolorowe domy Positano na stromym zboczu nad Morzem Śródziemnym, Wybrzeże Amalfitańskie",
     },
     blocks: [
       {
@@ -139,7 +139,7 @@ export const destinationPages: readonly ContentPage[] = [
       {
         heading: "Ile kosztuje wyjazd do Włoch orientacyjnie",
         paragraphs: [
-          "[UZUPEŁNIJ: orientacyjne koszty wyjazdu do Włoch dla 2 osób na 7 dni – loty, noclegi, transport, jedzenie, atrakcje].",
+          "Orientacyjnie, zależnie od terminu: tydzień we Włoszech dla 2 osób to ok. 6 000–13 500 zł. Składa się na to: loty z Polski 600–2000 zł, noclegi na 7 nocy 2800–6000 zł, pociągi i transport lokalny 400–1000 zł, jedzenie 2000–3500 zł, bilety do muzeów i atrakcje 400–1000 zł. Najtaniej jest w marcu, kwietniu (poza Wielkanocą), październiku i listopadzie; najdrożej w sierpniu i na Wybrzeżu Amalfitańskim.",
           "Plan wyjazdu na tydzień kosztuje od 249 zł (Lot + nocleg) do 649 zł (Pełny plan dzień po dniu) za cały wyjazd do 4 osób. City break do 4 dni – od 149 zł.",
         ],
       },
@@ -206,7 +206,8 @@ export const destinationPages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      alt: "[UZUPEŁNIJ: zdjęcie] – Alhambra w Grenadzie z górami Sierra Nevada w tle",
+      src: "/img/destination-spain-granada-alhambra.jpg",
+      alt: "Pałac Alhambra w Grenadzie na zalesionym wzgórzu, w tle ośnieżone szczyty Sierra Nevada",
     },
     blocks: [
       {
@@ -313,7 +314,7 @@ export const destinationPages: readonly ContentPage[] = [
       {
         heading: "Ile kosztuje wyjazd do Hiszpanii orientacyjnie",
         paragraphs: [
-          "[UZUPEŁNIJ: orientacyjne koszty wyjazdu do Hiszpanii dla 2 osób na 7 dni – loty, noclegi, transport, jedzenie, atrakcje].",
+          "Orientacyjnie, zależnie od terminu: tydzień w Hiszpanii dla 2 osób to ok. 5 500–12 500 zł. Składa się na to: loty z Polski 600–2000 zł, noclegi na 7 nocy 2500–5500 zł, pociągi, autobusy lub auto 300–900 zł, jedzenie 1800–3200 zł, bilety i atrakcje 300–800 zł. Andaluzja i Walencja są zwykle tańsze niż Barcelona i Baleary w lipcu i sierpniu.",
           "Plan wyjazdu na tydzień kosztuje od 249 zł (Lot + nocleg) do 649 zł (Pełny plan dzień po dniu) za cały wyjazd do 4 osób. City break do 4 dni – od 149 zł.",
         ],
       },
@@ -382,7 +383,8 @@ export const destinationPages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      alt: "[UZUPEŁNIJ: zdjęcie] – żółty tramwaj na stromej uliczce w Lizbonie",
+      src: "/img/destination-portugal-lisbon-tram.jpg",
+      alt: "Żółty zabytkowy tramwaj wśród kamienic dzielnicy Baixa w Lizbonie w słoneczny dzień",
     },
     blocks: [
       {
@@ -488,7 +490,7 @@ export const destinationPages: readonly ContentPage[] = [
       {
         heading: "Ile kosztuje wyjazd do Portugalii orientacyjnie",
         paragraphs: [
-          "[UZUPEŁNIJ: orientacyjne koszty wyjazdu do Portugalii dla 2 osób na 7 dni – loty, noclegi, transport, jedzenie, atrakcje].",
+          "Orientacyjnie, zależnie od terminu: tydzień w Portugalii dla 2 osób to ok. 5 000–11 500 zł. Składa się na to: loty z Polski 800–2200 zł, noclegi na 7 nocy 2200–5000 zł, pociągi i transport lokalny 300–800 zł, jedzenie 1500–2800 zł, bilety i atrakcje 200–600 zł. Jedzenie poza ścisłym centrum Lizbony i Porto jest wyraźnie tańsze niż w zachodniej Europie, a najdroższe noclegi są latem w Algarve.",
           "Plan wyjazdu na tydzień kosztuje od 249 zł (Lot + nocleg) do 649 zł (Pełny plan dzień po dniu) za cały wyjazd do 4 osób. City break do 4 dni – od 149 zł.",
         ],
       },
@@ -565,7 +567,8 @@ export const destinationPages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      alt: "[UZUPEŁNIJ: zdjęcie] – szlak wzdłuż lewady wśród zielonych zboczy Madery",
+      src: "/img/destination-portugal-madeira-levada.jpg",
+      alt: "Wąska ścieżka wzdłuż lewady w gęstym, zielonym lesie wawrzynowym na Maderze",
     },
     blocks: [
       {
@@ -670,7 +673,7 @@ export const destinationPages: readonly ContentPage[] = [
       {
         heading: "Ile kosztuje wyjazd na Maderę orientacyjnie",
         paragraphs: [
-          "[UZUPEŁNIJ: orientacyjne koszty wyjazdu na Maderę dla 2 osób na 7 dni – loty, noclegi, transport, jedzenie, atrakcje].",
+          "Orientacyjnie, zależnie od terminu: tydzień na Maderze dla 2 osób to ok. 6 000–13 500 zł. Składa się na to: loty z Polski 1200–3000 zł, noclegi na 7 nocy 2000–4500 zł, wynajem auta z paliwem 1000–2500 zł, jedzenie 1600–2800 zł, opłaty za szlaki, kolejki i wycieczki 200–600 zł. Najwięcej zależy od lotu: bezpośrednie połączenia z Polski są sezonowe, poza nimi lecisz z przesiadką, zwykle w Lizbonie.",
           "Plan wyjazdu na tydzień kosztuje od 249 zł (Lot + nocleg) do 649 zł (Pełny plan dzień po dniu) za cały wyjazd do 4 osób. City break do 4 dni – od 149 zł.",
         ],
       },
@@ -698,7 +701,8 @@ export const destinationPages: readonly ContentPage[] = [
       },
       {
         question: "Ile kosztuje wynajem auta na Maderze?",
-        answer: "[UZUPEŁNIJ: orientacyjna cena wynajmu auta na dzień w sezonie i poza nim].",
+        answer:
+          "Orientacyjnie, zależnie od terminu: małe auto to ok. 120–200 zł za dzień poza sezonem i 200–350 zł w lipcu, sierpniu i w okresie świąt. Do tego paliwo i ubezpieczenie bez udziału własnego – na krętych drogach Madery warto je wykupić.",
       },
     ],
     related: [
@@ -746,7 +750,8 @@ export const destinationPages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      alt: "[UZUPEŁNIJ: zdjęcie] – białe domy i niebieskie kopuły na Cykladach nad morzem",
+      src: "/img/destination-greece-santorini-oia.jpg",
+      alt: "Białe domy i niebieskie kopuły kościołów w Oia na Santorini nad lazurowym morzem",
     },
     blocks: [
       {
@@ -855,7 +860,7 @@ export const destinationPages: readonly ContentPage[] = [
       {
         heading: "Ile kosztuje wyjazd do Grecji orientacyjnie",
         paragraphs: [
-          "[UZUPEŁNIJ: orientacyjne koszty wyjazdu do Grecji dla 2 osób na 7 dni – loty, noclegi, transport, jedzenie, atrakcje].",
+          "Orientacyjnie, zależnie od terminu: tydzień w Grecji dla 2 osób to ok. 5 500–13 000 zł. Składa się na to: loty z Polski 800–2500 zł, noclegi na 7 nocy 2200–5500 zł, promy, autobusy lub auto 300–1200 zł, jedzenie 1800–3200 zł, bilety do stanowisk archeologicznych i atrakcje 300–800 zł. Santorini i Mykonos w szczycie sezonu potrafią podwoić koszt noclegów; Kreta, Rodos i Peloponez są zwykle tańsze.",
           "Plan wyjazdu na tydzień kosztuje od 249 zł (Lot + nocleg) do 649 zł (Pełny plan dzień po dniu) za cały wyjazd do 4 osób. City break do 4 dni – od 149 zł.",
         ],
       },
@@ -924,7 +929,8 @@ export const destinationPages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      alt: "[UZUPEŁNIJ: zdjęcie] – mury i dachy starego miasta w Dubrowniku nad Adriatykiem",
+      src: "/img/destination-croatia-dubrovnik.jpg",
+      alt: "Mury obronne i pomarańczowe dachy starego miasta w Dubrowniku nad Adriatykiem",
     },
     blocks: [
       {
@@ -1031,7 +1037,7 @@ export const destinationPages: readonly ContentPage[] = [
       {
         heading: "Ile kosztuje wyjazd do Chorwacji orientacyjnie",
         paragraphs: [
-          "[UZUPEŁNIJ: orientacyjne koszty wyjazdu do Chorwacji dla 2 osób na 7 dni – loty, noclegi, transport, jedzenie, atrakcje].",
+          "Orientacyjnie, zależnie od terminu: tydzień w Chorwacji dla 2 osób to ok. 5 300–12 500 zł. Składa się na to: loty z Polski 800–2200 zł, noclegi na 7 nocy 2200–5500 zł, promy i transport lokalny 300–900 zł, jedzenie 1800–3200 zł, parki narodowe i atrakcje 200–700 zł. Jeśli jedziesz autem z Polski, zamiast lotów licz paliwo, winiety i opłaty za autostrady – zwykle ok. 1000–1600 zł w obie strony.",
           "Plan wyjazdu na tydzień kosztuje od 249 zł (Lot + nocleg) do 649 zł (Pełny plan dzień po dniu) za cały wyjazd do 4 osób. City break do 4 dni – od 149 zł.",
         ],
       },
@@ -1104,7 +1110,8 @@ export const destinationPages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      alt: "[UZUPEŁNIJ: zdjęcie] – wulkan Teide nad chmurami na Teneryfie",
+      src: "/img/destination-spain-tenerife-teide.jpg",
+      alt: "Ośnieżony szczyt wulkanu Teide wśród chmur nad wulkanicznym krajobrazem Teneryfy",
     },
     blocks: [
       {
@@ -1213,7 +1220,7 @@ export const destinationPages: readonly ContentPage[] = [
       {
         heading: "Ile kosztuje wyjazd na Wyspy Kanaryjskie orientacyjnie",
         paragraphs: [
-          "[UZUPEŁNIJ: orientacyjne koszty wyjazdu na Wyspy Kanaryjskie dla 2 osób na 7 dni – loty, noclegi, transport, jedzenie, atrakcje].",
+          "Orientacyjnie, zależnie od terminu: tydzień na Wyspach Kanaryjskich dla 2 osób to ok. 6 000–13 000 zł. Składa się na to: loty z Polski 1000–3000 zł, noclegi na 7 nocy 2200–5000 zł, wynajem auta z paliwem 700–1500 zł, jedzenie 1600–2800 zł, atrakcje (np. kolejka na Teide) 300–800 zł. Najdrożej jest w ferie zimowe, święta i Wielkanoc, kiedy na Kanary leci najwięcej osób z Polski.",
           "Plan wyjazdu na tydzień kosztuje od 249 zł (Lot + nocleg) do 649 zł (Pełny plan dzień po dniu) za cały wyjazd do 4 osób. City break do 4 dni – od 149 zł.",
         ],
       },
@@ -1289,7 +1296,8 @@ export const destinationPages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      alt: "[UZUPEŁNIJ: zdjęcie] – wodospad Skógafoss na południu Islandii",
+      src: "/img/destination-iceland-skogafoss.jpg",
+      alt: "Wodospad Skógafoss spadający z zielonego klifu na południu Islandii",
     },
     blocks: [
       {
@@ -1393,7 +1401,7 @@ export const destinationPages: readonly ContentPage[] = [
       {
         heading: "Ile kosztuje wyjazd na Islandię orientacyjnie",
         paragraphs: [
-          "[UZUPEŁNIJ: orientacyjne koszty wyjazdu na Islandię dla 2 osób na 7 dni – loty, noclegi, transport, jedzenie, atrakcje].",
+          "Orientacyjnie, zależnie od terminu: tydzień na Islandii dla 2 osób to ok. 12 000–26 000 zł. Składa się na to: loty z Polski 1000–2500 zł, noclegi na 7 nocy 4500–10 000 zł, wynajem auta z paliwem 3300–7200 zł, jedzenie 2500–4500 zł, baseny geotermalne, rejsy i wycieczki z przewodnikiem 600–1500 zł. Islandia należy do najdroższych kierunków w Europie; oszczędzasz, gotując część posiłków i rezerwując noclegi z dużym wyprzedzeniem.",
           "Plan wyjazdu na tydzień kosztuje od 249 zł (Lot + nocleg) do 649 zł (Pełny plan dzień po dniu) za cały wyjazd do 4 osób. City break do 4 dni – od 149 zł.",
         ],
       },
@@ -1475,7 +1483,8 @@ export const destinationPages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      alt: "[UZUPEŁNIJ: zdjęcie] – czerwone bramy torii w świątyni Fushimi Inari w Kioto",
+      src: "/img/destination-japan-kyoto-fushimi-inari.jpg",
+      alt: "Rząd pomarańczowych bram torii z czarnymi napisami w świątyni Fushimi Inari w Kioto",
     },
     blocks: [
       {
@@ -1580,7 +1589,7 @@ export const destinationPages: readonly ContentPage[] = [
       {
         heading: "Ile kosztuje wyjazd do Japonii orientacyjnie",
         paragraphs: [
-          "[UZUPEŁNIJ: orientacyjne koszty wyjazdu do Japonii dla 2 osób na 7 dni – loty, noclegi, transport, jedzenie, atrakcje].",
+          "Orientacyjnie, zależnie od terminu: tydzień w Japonii dla 2 osób to ok. 11 000–24 000 zł. Składa się na to: loty z Polski 4000–8000 zł, noclegi na 7 nocy 3500–8000 zł, pociągi i komunikacja miejska 1000–3000 zł, jedzenie 2000–3500 zł, bilety do świątyń, muzeów i atrakcje 400–1200 zł. Najdrożej jest w sezonie kwitnienia wiśni (koniec marca – początek kwietnia), w Złotym Tygodniu na przełomie kwietnia i maja oraz w sierpniu.",
           "Plan na 9–14 dni kosztuje od 349 zł (Lot + nocleg) do 990 zł (Pełny plan dzień po dniu) za cały wyjazd do 4 osób. Przy podróży poślubnej – od 449 zł.",
         ],
       },
@@ -1598,7 +1607,8 @@ export const destinationPages: readonly ContentPage[] = [
       },
       {
         question: "Ile kosztuje nocleg w Tokio?",
-        answer: "[UZUPEŁNIJ: orientacyjna cena noclegu za noc w hotelu 3★ w Tokio].",
+        answer:
+          "Orientacyjnie, zależnie od terminu: pokój dwuosobowy w hotelu trzygwiazdkowym to ok. 350–800 zł za noc. Pokoje w Tokio są małe, a w sezonie kwitnienia wiśni i w Złotym Tygodniu ceny wyraźnie rosną.",
       },
       {
         question: "Ile dni na Japonię na pierwszy raz?",
@@ -1656,7 +1666,8 @@ export const destinationPages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      alt: "[UZUPEŁNIJ: zdjęcie] – łodzie long-tail przy wapiennych skałach w prowincji Krabi",
+      src: "/img/destination-thailand-krabi-railay.jpg",
+      alt: "Łódź long-tail na turkusowej wodzie u stóp wapiennej skały przy plaży Railay w Krabi",
     },
     blocks: [
       {
@@ -1761,7 +1772,7 @@ export const destinationPages: readonly ContentPage[] = [
       {
         heading: "Ile kosztuje wyjazd do Tajlandii orientacyjnie",
         paragraphs: [
-          "[UZUPEŁNIJ: orientacyjne koszty wyjazdu do Tajlandii dla 2 osób na 7 dni – loty, noclegi, transport, jedzenie, atrakcje].",
+          "Orientacyjnie, zależnie od terminu: tydzień w Tajlandii dla 2 osób to ok. 7 500–17 000 zł. Składa się na to: loty z Polski 4000–7000 zł, noclegi na 7 nocy 1500–4500 zł, promy, loty krajowe i transport lokalny 600–1800 zł, jedzenie 1000–2500 zł, wycieczki i atrakcje 300–1000 zł. Na miejscu jest tanio, więc o koszcie decyduje głównie lot – przy wyjeździe na 2 tygodnie koszt na dzień wyraźnie spada.",
           "Plan na 9–14 dni kosztuje od 349 zł (Lot + nocleg) do 990 zł (Pełny plan dzień po dniu) za cały wyjazd do 4 osób. Przy podróży poślubnej – od 449 zł.",
         ],
       },
@@ -1838,7 +1849,8 @@ export const destinationPages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      alt: "[UZUPEŁNIJ: zdjęcie] – tarasy ryżowe Tegallalang koło Ubud na Bali",
+      src: "/img/destination-indonesia-bali-tegallalang.jpg",
+      alt: "Zielone tarasy ryżowe Tegallalang wśród palm koło Ubud na Bali",
     },
     blocks: [
       {
@@ -1951,7 +1963,7 @@ export const destinationPages: readonly ContentPage[] = [
       {
         heading: "Ile kosztuje wyjazd na Bali orientacyjnie",
         paragraphs: [
-          "[UZUPEŁNIJ: orientacyjne koszty wyjazdu na Bali dla 2 osób na 7 dni – loty, noclegi, transport, jedzenie, atrakcje].",
+          "Orientacyjnie, zależnie od terminu: tydzień na Bali dla 2 osób to ok. 8 500–19 000 zł. Składa się na to: loty z Polski 5000–9000 zł, noclegi na 7 nocy 1500–5000 zł, kierowca lub skuter 500–1500 zł, jedzenie 1000–2500 zł, opłata turystyczna, świątynie i wycieczki 400–1200 zł. Przy tak długim locie tydzień to minimum – na 10–14 dni koszt lotu rozkłada się na więcej dni.",
           "Plan na 9–14 dni kosztuje od 349 zł (Lot + nocleg) do 990 zł (Pełny plan dzień po dniu) za cały wyjazd do 4 osób. Przy podróży poślubnej – od 449 zł.",
         ],
       },
@@ -2134,7 +2146,7 @@ export const destinationPages: readonly ContentPage[] = [
       {
         heading: "Ile kosztuje wyjazd na Malediwy orientacyjnie",
         paragraphs: [
-          "[UZUPEŁNIJ: orientacyjne koszty wyjazdu na Malediwy dla 2 osób na 7 dni – loty, noclegi, transport, jedzenie, atrakcje].",
+          "Orientacyjnie, zależnie od terminu: tydzień na Malediwach dla 2 osób z noclegiem w pensjonacie na lokalnej wyspie to ok. 11 000–23 000 zł. Składa się na to: loty z Polski 5000–10 000 zł, noclegi na 7 nocy 3000–6000 zł, transfery łodzią 600–2000 zł, jedzenie 1500–3000 zł, snorkeling i wycieczki 600–2000 zł. Tydzień w resorcie z transferem hydroplanem zwykle zaczyna się od ok. 25 000 zł.",
           "Plan na 9–14 dni kosztuje od 349 zł (Lot + nocleg) do 990 zł (Pełny plan dzień po dniu) za cały wyjazd do 4 osób. Przy podróży poślubnej – od 449 zł.",
         ],
       },
@@ -2210,7 +2222,8 @@ export const destinationPages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      alt: "[UZUPEŁNIJ: zdjęcie] – góra Le Morne Brabant nad laguną na Mauritiusie",
+      src: "/img/destination-mauritius-le-morne.jpg",
+      alt: "Turkusowa laguna i rafa u stóp półwyspu Le Morne na Mauritiusie z lotu ptaka",
     },
     blocks: [
       {
@@ -2310,7 +2323,7 @@ export const destinationPages: readonly ContentPage[] = [
       {
         heading: "Ile kosztuje wyjazd na Mauritius orientacyjnie",
         paragraphs: [
-          "[UZUPEŁNIJ: orientacyjne koszty wyjazdu na Mauritius dla 2 osób na 7 dni – loty, noclegi, transport, jedzenie, atrakcje].",
+          "Orientacyjnie, zależnie od terminu: tydzień na Mauritiusie dla 2 osób to ok. 11 000–25 000 zł. Składa się na to: loty z Polski 5000–9000 zł, noclegi na 7 nocy 3000–9000 zł, wynajem auta z paliwem 1000–2000 zł, jedzenie 1800–3500 zł, wycieczki i atrakcje 400–1200 zł. Najwięcej zależy od noclegu: apartamenty i małe hotele są kilka razy tańsze niż resorty all inclusive.",
           "Plan na 9–14 dni kosztuje od 349 zł (Lot + nocleg) do 990 zł (Pełny plan dzień po dniu) za cały wyjazd do 4 osób. Przy podróży poślubnej – od 449 zł.",
         ],
       },

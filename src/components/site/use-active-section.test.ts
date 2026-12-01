@@ -65,6 +65,19 @@ describe("useActiveSection", () => {
     expect(result.current).toBe("jak-to-dziala");
   });
 
+  it("pomija sekcje, których nie ma na stronie (np. ukryte opinie)", () => {
+    const withHidden = ["jak-to-dziala", "opinie", "faq"] as const;
+    const { result } = renderHook(() => useActiveSection(withHidden, true));
+    expect(observe).toHaveBeenCalledTimes(2);
+    emit(entry("faq", true));
+    expect(result.current).toBe("faq");
+  });
+
+  it("dostaje z menu tylko sekcje widoczne przy wyłączonych opiniach", async () => {
+    const { mainNav } = await import("@/content/navigation");
+    expect(mainNav.map((item) => item.section)).not.toContain("opinie");
+  });
+
   it("jest wyłączony poza stroną główną", () => {
     const { result } = renderHook(() => useActiveSection(ids, false));
     expect(observe).not.toHaveBeenCalled();

@@ -21,6 +21,7 @@ Next.js 16 (App Router), TypeScript strict, Tailwind CSS 4 (@theme w src/styles/
 - NIE uruchamiaj serwera deweloperskiego (pnpm dev, next dev, pnpm start). Serwer uruchamiam sam i działa na http://localhost:3000 – do weryfikacji przez Playwright MCP używaj tego adresu. Jeśli strona nie odpowiada, napisz mi, żebym uruchomił pnpm dev, i czekaj.
 - Przed użyciem API biblioteki sprawdź aktualną dokumentację (Context7).
 - Plan i decyzje: docs/. Po każdym etapie dopisz krótkie podsumowanie do docs/changelog.md.
+- W nazwach commitów, opisach PR, kodzie i plikach repo nie wspominaj o AI, Claude ani Claude Code. Nie dodawaj stopek typu „Generated with…” ani „Co-Authored-By”.
 
 ## Komendy
 

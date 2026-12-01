@@ -58,6 +58,7 @@
   --color-star-500: #d39a2c;
   --color-paper-bg: #e9e4da;
   --color-paper-line: #eadfcc;
+  --color-teal-700: #2e5a6b;
 
   --font-serif: var(--font-newsreader), Georgia, serif;
   --font-sans: var(--font-figtree), system-ui, sans-serif;
@@ -84,6 +85,17 @@
   --text-h2-content: clamp(1.875rem, 3.6vw, 2.75rem);
   --text-h2-content--line-height: 1.08;
   --text-h2-content--letter-spacing: -0.016em;
+  --text-h2-related: clamp(1.625rem, 3vw, 2.125rem);
+  --text-h2-related--line-height: 1.1;
+  --text-h1-legal: clamp(2.5rem, 6vw, 3.75rem);
+  --text-h1-legal--line-height: 1.04;
+  --text-h1-legal--letter-spacing: -0.02em;
+  --text-h1-404: clamp(2.25rem, 5vw, 3.5rem);
+  --text-h1-404--line-height: 1.05;
+  --text-h1-404--letter-spacing: -0.02em;
+  --text-display-404: clamp(4.5rem, 12vw, 8.75rem);
+  --text-display-404--line-height: 1;
+  --text-display-404--letter-spacing: -0.04em;
   --text-h3-band: clamp(1.875rem, 3.4vw, 2.75rem);
   --text-h3-band--line-height: 1.08;
   --text-h3-band--letter-spacing: -0.015em;

@@ -1,4 +1,5 @@
 import { render, screen } from "@testing-library/react";
+import Link from "next/link";
 import { describe, expect, it } from "vitest";
 import { Button } from "@/components/ui/button";
 
@@ -26,7 +27,7 @@ describe("Button", () => {
   it("przekazuje style do linku przy asChild", () => {
     render(
       <Button asChild variant="outline">
-        <a href="/cennik">Zobacz cennik</a>
+        <Link href="/cennik">Zobacz cennik</Link>
       </Button>,
     );
     const link = screen.getByRole("link", { name: "Zobacz cennik" });

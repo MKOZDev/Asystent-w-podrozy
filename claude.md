@@ -17,7 +17,8 @@ Next.js 16 (App Router), TypeScript strict, Tailwind CSS 4 (@theme w src/styles/
 - Po zakończeniu zadania uruchom: pnpm lint && pnpm typecheck && pnpm test.
 - NIE rób git add, git commit, git push ani PR – robię to sam. Po każdym zakończonym zadaniu podaj mi gotową nazwę commita w Conventional Commits (typ(zakres): opis po polsku, np. feat(checkout): obsługa płatności P24) i listę zmienionych plików. Jeśli zmiany dotyczą kilku obszarów, zaproponuj podział na kilka commitów.
 - Jedna gałąź na etap (możesz ją utworzyć przez git switch -c).
-- Nie czytaj plików .env\*. Nowe zmienne dopisuj do .env.example.
+- Nie czytaj plików .env, .env.local, .env.development*, .env.production*. Plik .env.example tworzysz i aktualizujesz SAM (bez wartości, z krótkim opisem w nazwie zmiennej) – nie każ mi go tworzyć.
+- NIE uruchamiaj serwera deweloperskiego (pnpm dev, next dev, pnpm start). Serwer uruchamiam sam i działa na http://localhost:3000 – do weryfikacji przez Playwright MCP używaj tego adresu. Jeśli strona nie odpowiada, napisz mi, żebym uruchomił pnpm dev, i czekaj.
 - Przed użyciem API biblioteki sprawdź aktualną dokumentację (Context7).
 - Plan i decyzje: docs/. Po każdym etapie dopisz krótkie podsumowanie do docs/changelog.md.
 

@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm *)",
+      "Bash(npx shadcn@latest *)",
+      "Bash(git status)",
+      "Bash(git diff *)",
+      "Bash(git switch *)",
+      "Bash(git log *)",
+      "Bash(stripe listen *)",
+      "Bash(stripe trigger *)"
+    ],
+    "ask": ["Bash(pnpm db:migrate)", "Bash(docker *)", "Bash(ssh *)"],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Edit(./.env*)",
+      "Bash(cat *.env*)",
+      "Bash(rm -rf *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(git reset *)",
+      "Bash(git rebase *)",
+      "Bash(gh pr *)"
+    ]
+  }
+}

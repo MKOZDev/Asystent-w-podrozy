@@ -1,0 +1,1 @@
+Przejrzyj niezacommitowane zmiany (git status, git diff). Nie wykonuj git add ani git commit. Zaproponuj nazwy commitów w Conventional Commits (typ(zakres): opis po polsku, max 72 znaki), w razie potrzeby podział na kilka commitów z listą plików do każdego. Podaj gotowe komendy PowerShell do skopiowania, każda w osobnej linii (bez &&).

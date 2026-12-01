@@ -1,0 +1,1 @@
+Przeprowadź audyt SEO dla $ARGUMENTS (ścieżka lub cała strona): unikalne title (50–60 znaków) i description (140–155), canonical, jeden H1, hierarchia H2/H3, JSON-LD (poprawność), linki wewnętrzne, alt obrazów, next/image, noindex na stronach transakcyjnych, sitemap i robots. Wypisz problemy i je napraw.

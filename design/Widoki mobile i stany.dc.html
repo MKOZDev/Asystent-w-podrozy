@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet><meta name="design_doc_mode" content="canvas"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=Figtree:wght@400;600&display=swap"><style>body{margin:0;background:#ECE6DB;font-family:Figtree,system-ui,sans-serif}a{color:#12304A}a:hover{color:#BF4D33}</style></helmet>
+<section id="t1" style="padding:48px 56px 56px">
+  <div style="display:grid;gap:8px;margin-bottom:32px;max-width:900px">
+    <span style="font:600 12px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7A5C30">Asystent w Podróży · etap 1b</span>
+    <h1 style="margin:0;font:500 44px/1.05 Newsreader,Georgia,serif;color:#12304A">Widoki mobile i stany formularza</h1>
+    <p style="margin:0;font:400 16px/1.5 Figtree,sans-serif;color:#46525E">Każdy ekran to żywy podgląd strony <a href="Strona glowna.dc.html">Strona glowna</a> w szerokości 390 px – można w nim klikać i przewijać.</p>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:36px 28px;align-items:flex-start">
+    <sc-for list="{{ frames }}" as="fr" hint-placeholder-count="12">
+      <div id="{{ fr.id }}" style="display:grid;gap:10px;flex:none">
+        <div style="display:flex;align-items:baseline;gap:8px"><a href="#{{ fr.id }}" style="font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:#12304A;color:#fff;border-radius:5px;text-decoration:none">{{ fr.id }}</a><span style="font:600 14px/1.3 Figtree,sans-serif;color:#1B2733">{{ fr.label }}</span></div>
+        <div style="width:390px;height:844px;border-radius:44px;background:#0C2236;padding:10px;box-shadow:0 30px 60px -30px rgba(12,34,54,.6)">
+          <iframe src="{{ fr.src }}" title="{{ fr.label }}" loading="lazy" style="width:370px;height:824px;border:0;border-radius:36px;background:#FBF7F0;display:block"></iframe>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const B='Strona%20glowna.dc.html';
+const FR=[
+ ['1a','Strona główna – hero','?cookies=0'],
+ ['1b','Baner cookies','?cookies=1'],
+ ['1c','Rodzaje wyjazdów + pływający przycisk','?cookies=0&at=rodzaje'],
+ ['1d','Cennik – przełącznik zakresu (pełny plan)','?cookies=0&at=cennik'],
+ ['1d2','Cennik – wariant „Lot + nocleg”','?cookies=0&at=cennik&demo=scope'],
+ ['1e','Krok 1 – wybrane chipy','?cookies=0&at=formularz&demo=chip'],
+ ['1f','Krok 1 – „Inny” i „Nie wiem” + pole aktywne','?cookies=0&at=formularz&demo=focus'],
+ ['1g','Krok 1 – błąd walidacji','?cookies=0&at=formularz&demo=errors'],
+ ['1h','Krok 2 – szczegóły, pole aktywne','?cookies=0&at=formularz&step=2&demo=focus'],
+ ['1h2','Krok 2 – zakres „Lot + nocleg”: wyżywienie i nocleg','?cookies=0&at=zakres&step=2&demo=scope'],
+ ['1h3','Krok 2 – „Pełny plan”: tempo i zainteresowania','?cookies=0&at=zakres&step=2&demo=scopefull'],
+ ['1i','Krok 2 – błędy walidacji','?cookies=0&at=formularz&step=2&demo=errors'],
+ ['1j','Krok 3 – pakiet i płatność','?cookies=0&at=formularz&step=3'],
+ ['1k','Krok 3 – błędy walidacji','?cookies=0&at=formularz&step=3&demo=errors'],
+ ['1l','Ładowanie płatności','?cookies=0&at=podsumowanie&step=3&demo=loading'],
+ ['1m','Ekran po płatności','?cookies=0&view=thanks'],
+ ['1n','Przykładowy plan – podgląd PDF','?cookies=0&at=przyklad'],
+ ['1s','Podstrona – Cennik (tabela)','?cookies=0&p=cennik'],
+ ['1t','Landing – Włochy','?cookies=0&p=kierunki/wlochy'],
+ ['1u','Strona 404','?cookies=0&p=nie-ma'],
+ ['1q','PDF – pełny plan','PDF_FULL'],
+ ['1r','PDF – lot + nocleg','PDF_SHORT'],
+ ['1o','FAQ','?cookies=0&at=faq'],
+ ['1p','Podstrona – Regulamin','?cookies=0&view=regulamin']
+];
+class Component extends DCLogic {
+  renderVals(){ return { frames: FR.map(([id,label,q])=>({id,label,src:q==='PDF_FULL'?'PlanPelny.dc.html':q==='PDF_SHORT'?'PlanLotNocleg.dc.html':B+q})) }; }
+}
+</script>
+</body>
+</html>

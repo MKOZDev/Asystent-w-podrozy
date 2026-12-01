@@ -1,0 +1,1 @@
+Nie wykonuj git push ani gh pr. Przygotuj dla mnie: tytuł PR w Conventional Commits i opis po polsku (co zrobiono, jak przetestować – checklista, uwagi). Podaj komendy do skopiowania: git push -u origin <gałąź> oraz gh pr create z tym tytułem i opisem.

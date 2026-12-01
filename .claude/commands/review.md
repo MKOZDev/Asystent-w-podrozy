@@ -1,0 +1,1 @@
+Zrób przegląd zmian względem main (git diff main...HEAD). Sprawdź: bezpieczeństwo (walidacja wejścia, webhooki, sekrety, autoryzacja panelu), idempotencję płatności, dostępność (a11y), SEO (metadata, H1, JSON-LD), zgodność z tokenami z design/, brak komentarzy w kodzie, brak any, testy. Wypisz problemy wg priorytetu i od razu napraw krytyczne.

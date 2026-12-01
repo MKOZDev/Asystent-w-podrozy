@@ -1,0 +1,1478 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<meta name="ext-resource-dependency" content="img/clearsea.jpg" data-resource-id="img_clearsea">
+<meta name="ext-resource-dependency" content="img/rialto.jpg" data-resource-id="img_rialto">
+<meta name="ext-resource-dependency" content="img/coconut.jpg" data-resource-id="img_coconut">
+<meta name="ext-resource-dependency" content="img/florence.jpg" data-resource-id="img_florence">
+<meta name="ext-resource-dependency" content="img/manarola.jpg" data-resource-id="img_manarola">
+<meta name="ext-resource-dependency" content="img/venice.jpg" data-resource-id="img_venice">
+<meta name="ext-resource-dependency" content="img/cliffbay.jpg" data-resource-id="img_cliffbay">
+<meta name="ext-resource-dependency" content="img/portofino.jpg" data-resource-id="img_portofino">
+<meta name="ext-resource-dependency" content="img/positano.jpg" data-resource-id="img_positano">
+<meta name="ext-resource-dependency" content="img/scooter.jpg" data-resource-id="img_scooter">
+<meta name="ext-resource-dependency" content="img/palm.jpg" data-resource-id="img_palm">
+<meta name="ext-resource-dependency" content="img/tuscany.jpg" data-resource-id="img_tuscany">
+<meta name="ext-resource-dependency" content="img/venicetw.jpg" data-resource-id="img_venicetw">
+<meta name="ext-resource-dependency" content="img/golden.jpg" data-resource-id="img_golden">
+<meta name="ext-resource-dependency" content="img/sunset.jpg" data-resource-id="img_sunset">
+<meta name="ext-resource-dependency" content="img/seashore.jpg" data-resource-id="img_seashore">
+<meta name="ext-resource-dependency" content="img/colosseum.jpg" data-resource-id="img_colosseum">
+<meta name="ext-resource-dependency" content="img/village.jpg" data-resource-id="img_village">
+<meta name="ext-resource-dependency" content="img/tropical.jpg" data-resource-id="img_tropical">
+<meta name="ext-resource-dependency" content="img/harbor.jpg" data-resource-id="img_harbor">
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" data-bg-color="#12304A"><rect width="200" height="200" fill="#12304A"></rect><g transform="translate(68 55) scale(1)"><path d="M32 72s-26-22-26-42a26 26 0 0 1 52 0c0 20-26 42-26 42z" fill="#E6D5B8"></path><path d="M18 36 C 24 22, 34 40, 44 24" stroke="#12304A" stroke-width="3" stroke-dasharray="3 4" stroke-linecap="round" fill="none"></path><circle cx="45" cy="23" r="5" fill="#BF4D33"></circle></g></svg></template>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<script src="./doc-page.js"></script>
+<script src="./tresci-uslugi.js"></script>
+<script src="./tresci-kierunki.js"></script>
+<script src="./tresci-rodzaje.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:#FBF7F0;color:#1B2733;font-family:Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#12304A}
+a:hover{color:#BF4D33}
+button{font-family:inherit}
+input,select,textarea{font-family:inherit}
+@keyframes awpspin{to{transform:rotate(360deg)}}
+@keyframes awpkb{from{transform:scale(1.16) translate3d(-1.5%,1%,0)}to{transform:scale(1.02) translate3d(0,0,0)}}
+@keyframes awpbar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes awppulse{0%{r:5;opacity:.9}100%{r:22;opacity:0}}
+@keyframes awpup{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+</style>
+</helmet>
+
+<header data-screen-label="Header" style="position:sticky;top:0;z-index:40;background:#FBF7F0;border-bottom:1px solid #ECE3D3">
+  <div style="max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px);height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px">
+    <a href="#top" onClick="{{ nav }}" aria-label="Asystent w Podróży – strona główna" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#12304A">
+      <svg width="30" height="36" viewBox="0 0 64 76" fill="none" style="flex:none"><path d="M32 72s-26-22-26-42a26 26 0 0 1 52 0c0 20-26 42-26 42z" fill="#12304A"></path><path d="M18 36 C 24 22, 34 40, 44 24" stroke="#E6D5B8" stroke-width="2.6" stroke-dasharray="3 4" stroke-linecap="round"></path><circle cx="45" cy="23" r="4.4" fill="#F4B9A6"></circle></svg>
+      <span style="display:grid;gap:3px"><span style="font:700 10px/1 Figtree,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#7A5C30">Asystent</span><span style="font:500 23px/1 Newsreader,Georgia,serif;letter-spacing:-.015em;white-space:nowrap;color:#12304A"><em style="font-style:italic;color:#BF4D33">w</em> Podróży</span></span>
+    </a>
+    <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">
+      <div style="display:flex;align-items:center;gap:32px">
+        <nav style="display:flex;gap:24px;align-items:center;font:500 15px/1 Figtree,sans-serif;white-space:nowrap">
+          <a href="#/jak-to-dziala" onClick="{{ nav }}" style="color:#1B2733;text-decoration:none" style-hover="color:#BF4D33">Jak to działa</a>
+          <a href="#/cennik" onClick="{{ nav }}" style="color:#1B2733;text-decoration:none" style-hover="color:#BF4D33">Cennik</a>
+          <a href="#/przykladowy-plan" onClick="{{ nav }}" style="color:#1B2733;text-decoration:none" style-hover="color:#BF4D33">Przykładowy plan</a>
+          <a href="#opinie" onClick="{{ nav }}" style="color:#1B2733;text-decoration:none" style-hover="color:#BF4D33">Opinie</a>
+          <a href="#/faq" onClick="{{ nav }}" style="color:#1B2733;text-decoration:none" style-hover="color:#BF4D33">FAQ</a>
+          <a href="#kontakt" onClick="{{ nav }}" style="color:#1B2733;text-decoration:none" style-hover="color:#BF4D33">Kontakt</a>
+        </nav>
+        <a href="#zamow" onClick="{{ nav }}" style="display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 22px;border-radius:999px;background:#BF4D33;color:#fff;font:600 15px/1 Figtree,sans-serif;text-decoration:none;white-space:nowrap" style-hover="background:#A8412A;color:#fff">Zamów plan</a>
+      </div>
+    </sc-if>
+    <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}">
+      <div style="display:flex;align-items:center;gap:8px">
+        <a href="#zamow" onClick="{{ nav }}" style="display:inline-flex;align-items:center;height:44px;padding:0 16px;border-radius:999px;background:#BF4D33;color:#fff;font:600 14px/1 Figtree,sans-serif;text-decoration:none">Zamów plan</a>
+        <button onClick="{{ toggleMenu }}" aria-label="Menu" style="width:44px;height:44px;border-radius:50%;border:1.5px solid #DED3C1;background:#fff;color:#12304A;display:grid;place-items:center;cursor:pointer;padding:0">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="{{ menuIcon }}"></path></svg>
+        </button>
+      </div>
+    </sc-if>
+  </div>
+  <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+    <nav style="display:grid;padding:8px 16px 20px;border-top:1px solid #ECE3D3;background:#FBF7F0;font:500 18px/1 Figtree,sans-serif">
+      <a href="#/jak-to-dziala" onClick="{{ nav }}" style="padding:16px 4px;border-bottom:1px solid #ECE3D3;color:#1B2733;text-decoration:none">Jak to działa</a>
+      <a href="#/cennik" onClick="{{ nav }}" style="padding:16px 4px;border-bottom:1px solid #ECE3D3;color:#1B2733;text-decoration:none">Cennik</a>
+      <a href="#/przykladowy-plan" onClick="{{ nav }}" style="padding:16px 4px;border-bottom:1px solid #ECE3D3;color:#1B2733;text-decoration:none">Przykładowy plan</a>
+      <a href="#opinie" onClick="{{ nav }}" style="padding:16px 4px;border-bottom:1px solid #ECE3D3;color:#1B2733;text-decoration:none">Opinie</a>
+      <a href="#/faq" onClick="{{ nav }}" style="padding:16px 4px;border-bottom:1px solid #ECE3D3;color:#1B2733;text-decoration:none">FAQ</a>
+      <a href="#kontakt" onClick="{{ nav }}" style="padding:16px 4px;color:#1B2733;text-decoration:none">Kontakt</a>
+    </nav>
+  </sc-if>
+</header>
+
+<sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
+<main>
+
+<section id="top" data-screen-label="Hero" style="background:#12304A;color:#fff">
+  <div style="position:relative;min-height:min(calc(100svh - 190px),760px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:#12304A">
+    {{ heroFilm }}
+    <div style="position:absolute;inset:0;background:{{ heroOverlay }};pointer-events:none;z-index:1"></div>
+    <div style="position:relative;z-index:2;max-width:1240px;width:100%;margin:0 auto;padding:clamp(110px,16vh,180px) clamp(16px,4vw,40px) clamp(40px,6vw,72px)">
+      <div style="display:flex;flex-direction:column;gap:26px;align-items:flex-start;max-width:740px">
+        <h1 style="margin:0;font:500 clamp(42px,6.2vw,88px)/1 Newsreader,Georgia,serif;letter-spacing:-.025em;color:#FFFFFF;text-wrap:balance">Indywidualny plan podróży – <em style="font-style:italic;color:#FFFFFF">Ty tylko się pakujesz</em></h1>
+        <p style="margin:0;max-width:580px;font:400 clamp(18px,1.5vw,20px)/1.6 Figtree,sans-serif;color:#FFFFFF;text-wrap:pretty">Indywidualny plan podróży przygotowuję w ciągu 24 godzin od płatności: loty, noclegi, atrakcje i kosztorys w jednym PDF z klikalnymi linkami. Rezerwujesz sam, bez marży pośrednika. Od 149 zł za cały wyjazd do 4 osób.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;width:100%">
+          <a href="#zamow" onClick="{{ nav }}" style="display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 30px;border-radius:999px;background:#BF4D33;color:#FFFFFF;font:600 17px/1 Figtree,sans-serif;text-decoration:none;flex:1 1 auto;max-width:290px" style-hover="background:#A8412A;color:#fff">Zamów plan podróży
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+          </a>
+          <a href="#cennik" onClick="{{ nav }}" style="display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 28px;border-radius:999px;border:2px solid #FFFFFF;background:#12304A;color:#FFFFFF;font:600 17px/1 Figtree,sans-serif;text-decoration:none;flex:0 1 auto" style-hover="background:#fff;color:#12304A">Zobacz cennik</a>
+        </div>
+        <a href="#cennik" onClick="{{ pickFlightScope }}" style="font:400 17px/1.5 Figtree,sans-serif;color:#FFFFFF;text-decoration:none" style-hover="color:#F4B9A6">Nie potrzebujesz planu na każdą godzinę? <span style="font-weight:600;text-decoration:underline;text-underline-offset:4px">Wybierz samą organizację lotu i noclegu – od 149 zł</span></a>
+      </div>
+    </div>
+  </div>
+  <div style="position:relative;z-index:2;background:#0C2236;border-top:1px solid #23415C">
+    <div style="max-width:1240px;margin:0 auto;padding:6px clamp(16px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 32px">
+      <div style="display:flex;gap:14px;align-items:flex-start;padding:22px clamp(0px,2vw,24px) 22px 0">
+        <span style="color:#F4B9A6;flex:none;margin-top:1px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span>
+        <div style="display:grid;gap:6px"><strong style="font:600 17px/1.25 Figtree,sans-serif;color:#fff">Plan PDF w 24 godziny</strong><span style="font:400 15px/1.5 Figtree,sans-serif;color:#D5DDE4">Liczę od płatności i kompletnego formularza.</span></div>
+      </div>
+      <div style="display:flex;gap:14px;align-items:flex-start;padding:22px clamp(0px,2vw,24px) 22px 0">
+        <span style="color:#F4B9A6;flex:none;margin-top:1px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"></rect><path d="M3 10h18M7 15h3"></path></svg></span>
+        <div style="display:grid;gap:6px"><strong style="font:600 17px/1.25 Figtree,sans-serif;color:#fff">Płatność od razu online</strong><span style="font:400 15px/1.5 Figtree,sans-serif;color:#D5DDE4">BLIK, karta, Przelewy24, Apple Pay lub Google Pay.</span></div>
+      </div>
+      <div style="display:flex;gap:14px;align-items:flex-start;padding:22px clamp(0px,2vw,24px) 22px 0">
+        <span style="color:#F4B9A6;flex:none;margin-top:1px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8.5" r="3"></circle><path d="M3.5 19c.8-3 3-4.5 5.5-4.5s4.7 1.5 5.5 4.5"></path><circle cx="17" cy="9.5" r="2.3"></circle><path d="M16 14.6c2.2.2 3.8 1.6 4.5 4.4"></path></svg></span>
+        <div style="display:grid;gap:6px"><strong style="font:600 17px/1.25 Figtree,sans-serif;color:#fff">Cena za wyjazd, nie za osobę</strong><span style="font:400 15px/1.5 Figtree,sans-serif;color:#D5DDE4">Jedna cena za cały wyjazd do 4 osób.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="jak-to-dziala" data-screen-label="Jak to działa" style="background:#fff;scroll-margin-top:72px">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(64px,8vw,112px) clamp(16px,4vw,40px)">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:clamp(36px,5vw,56px)">
+      <div style="display:grid;gap:14px;max-width:640px">
+        <span style="font:600 13px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7A5C30">Jak to działa</span>
+        <h2 data-reveal="0" style="margin:0;font:500 clamp(34px,4.2vw,54px)/1.06 Newsreader,Georgia,serif;letter-spacing:-.018em;color:#12304A;text-wrap:balance">Jak zamówić plan podróży: trzy kroki po Twojej stronie</h2>
+      </div>
+      <p style="margin:0;max-width:360px;font:400 16px/1.55 Figtree,sans-serif;color:#5B6672">Wybierasz, wypełniasz, płacisz. Plan podróży w 24 godziny przygotowuję ja – bez maili w tę i z powrotem i bez drugiej płatności. <a href="#/jak-to-dziala" onClick="{{ nav }}" style="font-weight:600">Cały proces krok po kroku</a></p>
+    </div>
+    <ol style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:clamp(28px,3vw,20px) 20px">
+      <li data-reveal="0" style="display:flex;flex-direction:column;gap:16px">
+        <div style="position:relative;height:172px;border-radius:20px;background:#FBF7F0;border:1px solid #F0E7D8;display:grid;place-items:center;padding:16px;overflow:hidden"><div style="display:grid;gap:8px;width:100%;max-width:210px"><div style="display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-radius:12px;background:#fff;border:1px solid #EFE4D2;font:500 13px/1 Figtree,sans-serif;color:#66717C"><span>City break</span><span>349 zł</span></div><div style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-radius:12px;background:#12304A;color:#fff;font:600 14px/1 Figtree,sans-serif;box-shadow:0 12px 22px -12px rgba(18,48,74,.8);transform:scale(1.05)"><span>✓ Tydzień</span><span>649 zł</span></div><div style="display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-radius:12px;background:#fff;border:1px solid #EFE4D2;font:500 13px/1 Figtree,sans-serif;color:#66717C"><span>Dłuższa podróż</span><span>990 zł</span></div></div></div>
+        <div style="display:grid;gap:8px;padding:0 4px">
+          <span style="font:500 italic 18px/1 Newsreader,Georgia,serif;color:#BF4D33">01</span>
+          <strong style="font:600 18px/1.25 Figtree,sans-serif;color:#12304A">Wybierasz pakiet</strong>
+          <span style="font:400 15px/1.55 Figtree,sans-serif;color:#5B6672">Ceny są jawne, od 149 zł za cały wyjazd. Wybierasz długość i zakres planu.</span>
+        </div>
+      </li>
+      <li data-reveal="90" style="display:flex;flex-direction:column;gap:16px">
+        <div style="position:relative;height:172px;border-radius:20px;background:#FBF7F0;border:1px solid #F0E7D8;display:grid;place-items:center;padding:16px;overflow:hidden"><div style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;max-width:220px"><span style="display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 12px;border-radius:999px;background:#12304A;color:#fff;font:600 13px/1 Figtree,sans-serif">✓ Portugalia</span><span style="display:inline-flex;align-items:center;height:32px;padding:0 12px;border-radius:999px;background:#fff;border:1.5px solid #DED3C1;color:#1B2733;font:500 13px/1 Figtree,sans-serif">Hiszpania</span><span style="display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 12px;border-radius:999px;background:#12304A;color:#fff;font:600 13px/1 Figtree,sans-serif">✓ Wakacje</span><span style="display:inline-flex;align-items:center;height:32px;padding:0 12px;border-radius:999px;background:#fff;border:1.5px solid #DED3C1;color:#1B2733;font:500 13px/1 Figtree,sans-serif">maj 2027</span><span style="display:inline-flex;align-items:center;height:32px;padding:0 12px;border-radius:999px;background:#fff;border:1.5px solid #DED3C1;color:#1B2733;font:500 13px/1 Figtree,sans-serif">2 osoby</span></div></div>
+        <div style="display:grid;gap:8px;padding:0 4px">
+          <span style="font:500 italic 18px/1 Newsreader,Georgia,serif;color:#BF4D33">02</span>
+          <strong style="font:600 18px/1.25 Figtree,sans-serif;color:#12304A">Wypełniasz formularz w 3 krokach</strong>
+          <span style="font:400 15px/1.55 Figtree,sans-serif;color:#5B6672">Kierunek i termin, Wy i Wasz styl, pakiet ze zgodami. To ok. 5 minut.</span>
+        </div>
+      </li>
+      <li data-reveal="180" style="display:flex;flex-direction:column;gap:16px">
+        <div style="position:relative;height:172px;border-radius:20px;background:#FBF7F0;border:1px solid #F0E7D8;display:grid;place-items:center;padding:16px;overflow:hidden"><div style="display:grid;gap:10px;justify-items:center"><span style="font:800 13px/1 Figtree,sans-serif;letter-spacing:.04em;color:#1B2733">BLIK</span><div style="display:flex;gap:4px"><span style="width:26px;height:34px;border-radius:8px;background:#fff;border:1.5px solid #DED3C1;display:grid;place-items:center;font:700 15px/1 Figtree,sans-serif;color:#12304A">4</span><span style="width:26px;height:34px;border-radius:8px;background:#fff;border:1.5px solid #DED3C1;display:grid;place-items:center;font:700 15px/1 Figtree,sans-serif;color:#12304A">8</span><span style="width:26px;height:34px;border-radius:8px;background:#fff;border:1.5px solid #DED3C1;display:grid;place-items:center;font:700 15px/1 Figtree,sans-serif;color:#12304A">2</span><span style="width:26px;height:34px;border-radius:8px;background:#fff;border:1.5px solid #DED3C1;display:grid;place-items:center;font:700 15px/1 Figtree,sans-serif;color:#12304A">9</span><span style="width:26px;height:34px;border-radius:8px;background:#fff;border:1.5px solid #DED3C1;display:grid;place-items:center;font:700 15px/1 Figtree,sans-serif;color:#12304A">1</span><span style="width:26px;height:34px;border-radius:8px;background:#fff;border:1.5px solid #DED3C1;display:grid;place-items:center;font:700 15px/1 Figtree,sans-serif;color:#12304A">5</span></div><span style="display:inline-flex;align-items:center;height:36px;padding:0 18px;border-radius:999px;background:#BF4D33;color:#fff;font:600 13px/1 Figtree,sans-serif">Zapłać 649 zł</span></div></div>
+        <div style="display:grid;gap:8px;padding:0 4px">
+          <span style="font:500 italic 18px/1 Newsreader,Georgia,serif;color:#BF4D33">03</span>
+          <strong style="font:600 18px/1.25 Figtree,sans-serif;color:#12304A">Płacisz od razu na stronie</strong>
+          <span style="font:400 15px/1.55 Figtree,sans-serif;color:#5B6672">BLIK, karta, Przelewy24, Apple Pay lub Google Pay.</span>
+        </div>
+      </li>
+      <li data-reveal="270" style="display:flex;flex-direction:column;gap:16px">
+        <div style="position:relative;height:172px;border-radius:20px;background:#FBF7F0;border:1px solid #F0E7D8;display:grid;place-items:center;padding:16px;overflow:hidden"><div style="display:grid;gap:10px;width:100%;max-width:220px"><div style="display:flex;gap:8px;align-items:flex-end"><span style="width:28px;height:28px;border-radius:50%;background:#12304A;color:#E6D5B8;display:grid;place-items:center;font:500 14px/1 Newsreader,serif;flex:none">A</span><span style="padding:10px 12px;border-radius:14px 14px 14px 4px;background:#fff;border:1px solid #EFE4D2;font:400 13px/1.4 Figtree,sans-serif;color:#1B2733">Twój plan „Lizbona, 5 dni” jest gotowy – PDF w załączniku.</span></div><span style="justify-self:end;display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 10px;border-radius:999px;background:#F6DDD5;color:#8E3420;font:600 12px/1 Figtree,sans-serif"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>w ciągu 24 h</span></div></div>
+        <div style="display:grid;gap:8px;padding:0 4px">
+          <span style="font:500 italic 18px/1 Newsreader,Georgia,serif;color:#BF4D33">04</span>
+          <strong style="font:600 18px/1.25 Figtree,sans-serif;color:#12304A">Wysyłam plan w ciągu 24 h</strong>
+          <span style="font:400 15px/1.55 Figtree,sans-serif;color:#5B6672">Liczę od płatności i kompletnego formularza. Jeśli czegoś brakuje, dopytam jednym mailem.</span>
+        </div>
+      </li>
+      <li data-reveal="360" style="display:flex;flex-direction:column;gap:16px">
+        <div style="position:relative;height:172px;border-radius:20px;background:#FBF7F0;border:1px solid #F0E7D8;display:grid;place-items:center;padding:16px;overflow:hidden"><div style="width:132px;padding:14px;border-radius:10px;background:#fff;box-shadow:0 14px 26px -16px rgba(18,48,74,.6);transform:rotate(-4deg);display:grid;gap:7px"><div style="display:flex;justify-content:space-between;align-items:center"><span style="font:500 13px/1 Newsreader,serif;color:#12304A">Lizbona</span><span style="padding:3px 5px;border-radius:4px;background:#BF4D33;color:#fff;font:700 9px/1 Figtree,sans-serif">PDF</span></div><span style="height:5px;border-radius:3px;background:#E6DDCC;width:90%"></span><span style="height:5px;border-radius:3px;background:#E6DDCC;width:70%"></span><span style="height:5px;border-radius:3px;background:#E6DDCC;width:80%"></span><span style="height:34px;border-radius:6px;background:#E8EEF1"></span><span style="height:5px;border-radius:3px;background:#E6DDCC;width:60%"></span><span style="height:5px;border-radius:3px;background:#E6DDCC;width:75%"></span></div></div>
+        <div style="display:grid;gap:8px;padding:0 4px">
+          <span style="font:500 italic 18px/1 Newsreader,Georgia,serif;color:#BF4D33">05</span>
+          <strong style="font:600 18px/1.25 Figtree,sans-serif;color:#12304A">Rezerwujesz sam z linków w PDF</strong>
+          <span style="font:400 15px/1.55 Figtree,sans-serif;color:#5B6672">Bez marży pośrednika. Gdy coś się zmieni, piszesz do mnie – odpowiadam mailowo.</span>
+        </div>
+      </li>
+    </ol>
+    <div data-reveal="0" style="margin-top:clamp(48px,6vw,72px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(28px,4vw,56px);align-items:center;padding:clamp(26px,4.5vw,52px);border-radius:32px;background:#12304A;color:#fff;position:relative;overflow:hidden">
+      <svg width="100%" height="100%" viewBox="0 0 1200 360" fill="none" preserveAspectRatio="none" style="position:absolute;inset:0;opacity:.18;pointer-events:none"><path d="M-20 300 C 240 180, 420 340, 640 220 S 1000 60, 1240 110" stroke="#E6D5B8" stroke-width="1.5" stroke-dasharray="6 8"></path></svg>
+      <div style="position:relative;display:grid;gap:14px">
+        <span style="font:600 13px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#E6D5B8">Na czym polega różnica</span>
+        <h3 style="margin:0;font:500 clamp(30px,3.4vw,44px)/1.08 Newsreader,Georgia,serif;letter-spacing:-.015em;color:#fff;text-wrap:balance">Jedna płatność na starcie, <em style="color:#F4B9A6">cena za cały wyjazd do 4 osób</em></h3>
+      </div>
+      <div style="position:relative;display:grid;gap:22px">
+        <div style="display:grid;gap:10px">
+          <span style="font:600 12px/1 Figtree,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#AEBBC7">Zwykle</span>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center"><span style="padding:8px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.22);color:#C9D3DC;font:500 14px/1 Figtree,sans-serif">Formularz</span><span style="color:#6F8396">→</span><span style="padding:8px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.22);color:#C9D3DC;font:500 14px/1 Figtree,sans-serif">Mail</span><span style="color:#6F8396">→</span><span style="padding:8px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.22);color:#C9D3DC;font:500 14px/1 Figtree,sans-serif">Link do płatności</span><span style="color:#6F8396">→</span><span style="padding:8px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.22);color:#C9D3DC;font:500 14px/1 Figtree,sans-serif">Plan wstępny</span><span style="color:#6F8396">→</span><span style="padding:8px 12px;border-radius:999px;border:1px dashed #F4B9A6;color:#F4B9A6;font:500 14px/1 Figtree,sans-serif;text-decoration:line-through">Druga płatność</span></div>
+        </div>
+        <div style="height:1px;background:rgba(255,255,255,.14)"></div>
+        <div style="display:grid;gap:10px">
+          <span style="font:600 12px/1 Figtree,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#E6D5B8">U mnie</span>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center"><span style="padding:9px 14px;border-radius:999px;background:#fff;color:#12304A;font:600 14px/1 Figtree,sans-serif">Pakiet</span><span style="color:#E6D5B8">→</span><span style="padding:9px 14px;border-radius:999px;background:#fff;color:#12304A;font:600 14px/1 Figtree,sans-serif">Formularz</span><span style="color:#E6D5B8">→</span><span style="padding:9px 14px;border-radius:999px;background:#fff;color:#12304A;font:600 14px/1 Figtree,sans-serif">Płatność</span><span style="color:#E6D5B8">→</span><span style="padding:9px 14px;border-radius:999px;background:#BF4D33;color:#fff;font:600 14px/1 Figtree,sans-serif">Gotowy plan</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="rodzaje" data-screen-label="Rodzaje wyjazdów" style="scroll-margin-top:72px">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(64px,8vw,112px) clamp(16px,4vw,40px)">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:clamp(32px,4vw,48px)">
+      <div style="display:grid;gap:14px;max-width:620px">
+        <span style="font:600 13px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7A5C30">Rodzaje wyjazdów</span>
+        <h2 data-reveal="0" style="margin:0;font:500 clamp(34px,4.2vw,54px)/1.06 Newsreader,Georgia,serif;letter-spacing:-.018em;color:#12304A;text-wrap:balance">Plan podróży na zamówienie – dla par, rodzin, solo i firm</h2>
+      </div>
+      <p style="margin:0;max-width:360px;font:400 16px/1.55 Figtree,sans-serif;color:#5B6672">Kliknij kafelek – zaznaczę ten rodzaj wyjazdu w formularzu. Więcej o każdym: <a href="#/rodzaje" onClick="{{ nav }}" style="font-weight:600">rodzaje wyjazdów</a>.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,250px),1fr));gap:clamp(10px,1.6vw,20px)">
+      <sc-for list="{{ tiles }}" as="t" hint-placeholder-count="8">
+        <button data-reveal="{{ t.delay }}" onClick="{{ t.pick }}" style="position:relative;display:block;aspect-ratio:3/4;border:0;padding:0;border-radius:24px;overflow:hidden;cursor:pointer;text-align:left;background-color:{{ t.tone }};box-shadow:0 20px 40px -28px rgba(18,48,74,.6)">
+          <img src="{{ t.img }}" alt="{{ t.photo }}" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)" style-hover="transform:scale(1.08)">
+          <span style="position:absolute;inset:0;background:linear-gradient(to top,rgba(8,20,32,.82),rgba(8,20,32,.05) 55%);pointer-events:none"></span>
+          <span style="position:absolute;left:0;right:0;bottom:0;display:grid;gap:8px;padding:18px;pointer-events:none">
+            <span style="font:500 clamp(19px,2vw,25px)/1.1 Newsreader,Georgia,serif;color:#fff">{{ t.name }}</span>
+            <span style="display:inline-flex;align-items:center;gap:6px;font:600 13px/1 Figtree,sans-serif;color:#F1E7D6">Zaplanuj <span style="font-size:15px">→</span></span>
+          </span>
+        </button>
+      </sc-for>
+    </div>
+    <div data-reveal="0" style="margin-top:clamp(24px,3vw,36px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;border-radius:22px;background:#fff;border:1px solid #EFE4D2">
+      <div style="display:flex;align-items:center;gap:14px;flex:1 1 300px"><span style="width:46px;height:46px;border-radius:50%;background:#F1E7D6;color:#12304A;display:grid;place-items:center;flex:none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3z"></path><path d="M10 13l4.5-4.5"></path></svg></span><span style="font:500 17px/1.4 Figtree,sans-serif;color:#1B2733">Nie potrzebujesz planu na każdą godzinę? <strong style="color:#12304A">Wybierz samą organizację lotu i noclegu – od 149 zł</strong></span></div>
+      <a href="#cennik" onClick="{{ pickFlightScope }}" style="display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;border:1.5px solid #12304A;color:#12304A;font:600 15px/1 Figtree,sans-serif;text-decoration:none;white-space:nowrap" style-hover="background:#12304A;color:#fff">Zobacz wariant</a>
+    </div>
+  </div>
+</section>
+
+<section id="cennik" data-screen-label="Cennik" style="background:#fff;scroll-margin-top:72px">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(64px,8vw,112px) clamp(16px,4vw,40px)">
+    <div style="display:grid;gap:14px;max-width:680px;margin:0 auto clamp(36px,5vw,56px);text-align:center;justify-items:center">
+      <span style="font:600 13px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7A5C30">Cennik</span>
+      <h2 data-reveal="0" style="margin:0;font:500 clamp(34px,4.2vw,54px)/1.06 Newsreader,Georgia,serif;letter-spacing:-.018em;color:#12304A;text-wrap:balance">Ile kosztuje zaplanowanie podróży</h2>
+      <p style="margin:0;font:400 17px/1.55 Figtree,sans-serif;color:#5B6672">Płacisz raz, za cały wyjazd do 4 osób. Plan na tydzień w pełnym zakresie to 649 zł, czyli ok. 81 zł za dzień planowania. <a href="#/cennik" onClick="{{ nav }}" style="font-weight:600">Pełny cennik w tabeli</a></p>
+    </div>
+    <div style="display:grid;justify-items:center;gap:14px;margin-bottom:clamp(28px,4vw,40px)">
+      <span style="font:600 14px/1 Figtree,sans-serif;color:#46525E">Wybierz zakres planu</span>
+      <div role="tablist" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:min(100%,760px);padding:6px;border-radius:999px;background:#F3ECE0;gap:4px">
+        <sc-for list="{{ scopeTabs }}" as="t" hint-placeholder-count="3">
+          <button role="tab" onClick="{{ t.pick }}" style="min-height:54px;padding:6px 10px;border:0;border-radius:999px;background:{{ t.bg }};color:{{ t.fg }};box-shadow:{{ t.sh }};font:600 clamp(13px,1.5vw,15px)/1.15 Figtree,sans-serif;cursor:pointer;transition:background .25s,color .25s,box-shadow .25s">{{ t.short }}</button>
+        </sc-for>
+      </div>
+      <p style="margin:0;max-width:580px;text-align:center;font:400 16px/1.5 Figtree,sans-serif;color:#46525E;text-wrap:pretty">{{ scope.desc }}</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:16px;align-items:stretch">
+      <sc-for list="{{ lenCards }}" as="p" hint-placeholder-count="4">
+        <div data-reveal="{{ p.delay }}" style="position:relative;display:flex;flex-direction:column;gap:14px;padding:24px;border-radius:24px;background:{{ p.bg }};color:{{ p.fg }};border:1px solid {{ p.bd }};box-shadow:{{ p.sh }}">
+          <sc-if value="{{ p.popular }}">
+            <span style="font:700 12px/1 Figtree,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#F4B9A6">Najczęściej wybierany</span>
+          </sc-if>
+          <div style="display:grid;gap:5px">
+            <strong style="font:500 23px/1.15 Newsreader,Georgia,serif">{{ p.name }}</strong>
+            <span style="font:500 14px/1.3 Figtree,sans-serif;color:{{ p.mut }}">{{ p.sub }}</span>
+          </div>
+          <div style="display:grid;gap:6px;padding:14px 0;border-top:1px solid {{ p.line }};border-bottom:1px solid {{ p.line }}">
+            <span style="font:500 34px/1 Newsreader,Georgia,serif;letter-spacing:-.015em">{{ p.priceLabel }}</span>
+            <span style="font:500 13px/1.3 Figtree,sans-serif;color:{{ p.mut }}">{{ scope.short }} · za cały wyjazd</span>
+          </div>
+          <button onClick="{{ p.choose }}" style="margin-top:auto;min-height:52px;border-radius:999px;border:1.5px solid {{ p.btnBd }};background:{{ p.btnBg }};color:{{ p.btnFg }};font:600 16px/1 Figtree,sans-serif;cursor:pointer">Wybieram</button>
+        </div>
+      </sc-for>
+    </div>
+    <div data-reveal="0" style="margin-top:24px;border-radius:24px;border:1px solid #EFE4D2;overflow:hidden;background:#fff">
+      <div style="display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));background:#FBF7F0">
+        <div style="padding:16px clamp(12px,2vw,22px);display:flex;align-items:center;font:600 13px/1.2 Figtree,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7A5C30">Co dostajesz</div>
+        <sc-for list="{{ scopeTabs }}" as="t" hint-placeholder-count="3">
+          <button onClick="{{ t.pick }}" style="padding:14px 6px;border:0;background:{{ t.colHead }};color:{{ t.colHeadFg }};font:600 clamp(12px,1.3vw,14px)/1.2 Figtree,sans-serif;cursor:pointer;text-align:center">{{ t.short }}</button>
+        </sc-for>
+      </div>
+      <sc-for list="{{ compRows }}" as="r" hint-placeholder-count="9">
+        <div style="display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));border-top:1px solid #F0E8DA">
+          <div style="padding:13px clamp(12px,2vw,22px);font:500 clamp(13px,1.3vw,15px)/1.35 Figtree,sans-serif;color:#1B2733">{{ r.label }}</div>
+          <sc-for list="{{ r.cells }}" as="c">
+            <div style="display:grid;place-items:center;padding:10px 4px;background:{{ c.bg }}">
+              <sc-if value="{{ c.yes }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="{{ c.color }}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if>
+              <sc-if value="{{ c.no }}"><span style="font:500 18px/1 Figtree,sans-serif;color:#C9BCA5">—</span></sc-if>
+            </div>
+          </sc-for>
+        </div>
+      </sc-for>
+      <div style="display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));border-top:1px solid #F0E8DA">
+        <div style="padding:14px clamp(12px,2vw,22px);font:400 13px/1.35 Figtree,sans-serif;color:#66717C">Zobacz, jak wygląda gotowy dokument</div>
+        <div style="display:grid;place-items:center;padding:10px 4px;background:{{ colBg.flight }}"><a href="#plan-lot-nocleg" onClick="{{ openDocShort }}" style="font:600 13px/1.25 Figtree,sans-serif;color:#BF4D33;text-align:center">Zobacz przykład ↗</a></div>
+        <div style="background:{{ colBg.tips }}"></div>
+        <div style="display:grid;place-items:center;padding:10px 4px;background:{{ colBg.full }}"><a href="#plan-pelny" onClick="{{ openDocFull }}" style="font:600 13px/1.25 Figtree,sans-serif;color:#BF4D33;text-align:center">Pobierz przykładowy PDF ↗</a></div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px;margin-top:24px">
+      <sc-for list="{{ otherPkgs }}" as="o" hint-placeholder-count="2">
+        <div data-reveal="{{ o.delay }}" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 20px;padding:22px 24px;border-radius:22px;background:#FBF7F0;border:1px solid #EFE4D2">
+          <div style="display:grid;gap:6px;flex:1 1 220px">
+            <strong style="font:500 22px/1.15 Newsreader,Georgia,serif;color:#12304A">{{ o.name }}</strong>
+            <span style="font:400 14px/1.45 Figtree,sans-serif;color:#5B6672">{{ o.desc }}</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:14px">
+            <span style="font:500 26px/1 Newsreader,Georgia,serif;color:#12304A;white-space:nowrap">{{ o.priceLabel }}</span>
+            <button onClick="{{ o.choose }}" style="min-height:48px;padding:0 18px;border-radius:999px;border:1.5px solid #12304A;background:transparent;color:#12304A;font:600 15px/1 Figtree,sans-serif;cursor:pointer;white-space:nowrap">{{ o.cta }}</button>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+    <p style="margin:24px 0 clamp(36px,5vw,56px);text-align:center;font:500 15px/1.4 Figtree,sans-serif;color:#46525E">Cena za cały wyjazd do 4 osób · Sprzedawca zwolniony z VAT</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,4vw,48px);align-items:center;padding:clamp(24px,4vw,44px);border-radius:28px;background:#F1E7D6">
+      <div style="display:grid;gap:14px;align-content:start">
+        <span style="font:600 13px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7A5C30">Pomysł na prezent</span>
+        <h3 style="margin:0;font:500 clamp(30px,3.4vw,42px)/1.08 Newsreader,Georgia,serif;color:#12304A">Voucher prezentowy</h3>
+        <p style="margin:0;font:400 16px/1.55 Figtree,sans-serif;color:#46525E;max-width:440px">Prezent dla podróżnika na ślub, urodziny albo rocznicę – na wybrany pakiet lub kwotę. Obdarowani sami wybiorą kierunek i termin.</p>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px 20px;margin-top:6px">
+          <a href="#/vouchery" onClick="{{ nav }}" style="display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:999px;background:#12304A;color:#fff;font:600 16px/1 Figtree,sans-serif;text-decoration:none" style-hover="background:#0C2236;color:#fff">Kup voucher</a>
+          <span style="font:500 16px/1 Figtree,sans-serif;color:#12304A">od <strong style="font:500 26px/1 Newsreader,serif">349 zł</strong></span>
+        </div>
+      </div>
+      <div style="justify-self:center;width:min(100%,380px);aspect-ratio:1.6;border-radius:22px;background:#12304A;color:#F1E7D6;padding:24px;display:flex;flex-direction:column;justify-content:space-between;transform:rotate(-3deg);box-shadow:0 30px 50px -28px rgba(12,34,54,.8);position:relative;overflow:hidden">
+        <svg width="100%" height="100%" viewBox="0 0 380 238" fill="none" preserveAspectRatio="none" style="position:absolute;inset:0;opacity:.35"><path d="M-10 190 C80 120, 140 220, 230 140 S 350 60, 400 90" stroke="#E6D5B8" stroke-width="1.4" stroke-dasharray="5 6"></path></svg>
+        <div style="display:flex;justify-content:space-between;align-items:center;position:relative"><span style="font:500 18px/1 Newsreader,serif">Asystent w Podróży</span><span style="font:700 11px/1 Figtree,sans-serif;letter-spacing:.18em">VOUCHER</span></div>
+        <div style="position:relative;display:grid;gap:6px"><span style="font:500 13px/1 Figtree,sans-serif;color:#C9D3DC">Plan podróży dla</span><span style="font:italic 500 28px/1 Newsreader,serif;color:#fff">Ani i Tomka</span></div>
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;position:relative"><span style="font:500 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.1em">AWP-XXXX-XXXX</span><span style="font:500 30px/1 Newsreader,serif;color:#fff">349 zł</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="zamow" data-screen-label="Formularz zamówienia" style="background:#F3ECE0;scroll-margin-top:72px">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(56px,8vw,112px) clamp(12px,4vw,40px)">
+    <div style="display:grid;gap:14px;max-width:680px;margin:0 auto clamp(28px,4vw,44px);text-align:center;justify-items:center;padding:0 8px">
+      <span style="font:600 13px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7A5C30">Zamówienie</span>
+      <h2 data-reveal="0" style="margin:0;font:500 clamp(34px,4.2vw,54px)/1.06 Newsreader,Georgia,serif;letter-spacing:-.018em;color:#12304A">Zamów plan podróży</h2>
+      <p style="margin:0;font:400 17px/1.55 Figtree,sans-serif;color:#46525E;text-wrap:pretty">Trzy kroki, ok. 5 minut. Płacisz od razu, a gotowy plan PDF wysyłam w ciągu 24 godzin od płatności i kompletnego formularza.</p>
+    </div>
+
+    <div id="formularz" style="position:relative;max-width:880px;margin:0 auto;background:#fff;border-radius:clamp(22px,3vw,32px);padding:clamp(20px,4.5vw,48px);box-shadow:0 1px 2px rgba(18,48,74,.06),0 30px 70px -40px rgba(18,48,74,.45);scroll-margin-top:84px">
+
+      <div style="display:grid;gap:14px;margin-bottom:clamp(28px,4vw,40px)">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
+          <span style="font:600 13px/1 Figtree,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7A5C30">Krok {{ step }} z 3</span>
+          <span style="font:500 14px/1 Figtree,sans-serif;color:#66717C">{{ stepHint }}</span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px">
+          <sc-for list="{{ stepsUI }}" as="s" hint-placeholder-count="3">
+            <div style="display:grid;gap:10px">
+              <div style="height:6px;border-radius:99px;background:{{ s.bar }}"></div>
+              <div style="display:flex;gap:8px;align-items:center;min-width:0">
+                <span style="width:24px;height:24px;border-radius:50%;flex:none;display:grid;place-items:center;background:{{ s.dotBg }};color:{{ s.dotFg }};font:700 12px/1 Figtree,sans-serif">{{ s.dotTxt }}</span>
+                <span style="font:600 14px/1.2 Figtree,sans-serif;color:{{ s.fg }};overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ s.label }}</span>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+
+      <sc-if value="{{ isStep1 }}" hint-placeholder-val="{{ true }}">
+        <div style="display:grid;gap:22px">
+          <div style="display:grid;gap:8px">
+            <h3 style="margin:0;font:500 clamp(26px,3vw,34px)/1.1 Newsreader,Georgia,serif;color:#12304A">Kierunek i termin</h3>
+            <p style="margin:0;font:400 16px/1.5 Figtree,sans-serif;color:#5B6672">Dokąd i kiedy jedziesz? Możesz zaznaczyć kilka kierunków.</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px">
+            <sc-for list="{{ destChips }}" as="c" hint-placeholder-count="17">
+              <button onClick="{{ c.toggle }}" style="display:inline-flex;align-items:center;gap:7px;min-height:46px;padding:0 18px;border-radius:999px;border-width:1.5px;border-style:solid;border-color:{{ c.bd }};background:{{ c.bg }};color:{{ c.fg }};font:500 15px/1 Figtree,sans-serif;cursor:pointer">
+                <sc-if value="{{ c.on }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if>
+                {{ c.label }}
+              </button>
+            </sc-for>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;padding-top:18px;border-top:1px solid #EFE7D9">
+            <sc-for list="{{ specialChips }}" as="c" hint-placeholder-count="2">
+              <button onClick="{{ c.toggle }}" style="display:inline-flex;align-items:center;gap:7px;min-height:46px;padding:0 18px;border-radius:999px;border-width:1.5px;border-style:{{ c.bs }};border-color:{{ c.bd }};background:{{ c.bg }};color:{{ c.fg }};font:600 15px/1 Figtree,sans-serif;cursor:pointer">
+                <sc-if value="{{ c.on }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if>
+                {{ c.label }}
+              </button>
+            </sc-for>
+          </div>
+          <sc-if value="{{ has.dest }}">
+            <div role="alert" style="display:flex;gap:10px;align-items:flex-start;padding:14px 16px;border-radius:14px;background:#FBEAE8;color:#8C1D17;font:500 15px/1.4 Figtree,sans-serif"><span style="width:20px;height:20px;border-radius:50%;background:#B3261E;color:#fff;display:grid;place-items:center;font:700 13px/1 Figtree;flex:none">!</span>{{ err.dest }}</div>
+          </sc-if>
+          <sc-if value="{{ f.other }}">
+            <label style="display:grid;gap:8px">
+              <span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Wpisz kierunek</span>
+              <input type="text" value="{{ f.otherText }}" onChange="{{ on.otherText }}" onFocus="{{ fo.otherText }}" onBlur="{{ blur }}" placeholder="np. Gruzja, Madera, Wietnam" style="width:100%;height:54px;padding:0 16px;border-radius:14px;border-width:1.5px;border-style:solid;border-color:{{ fb.otherText }};box-shadow:{{ fs.otherText }};background:#fff;font:400 16px Figtree,sans-serif;color:#1B2733;outline:none">
+              <sc-if value="{{ has.otherText }}"><span style="font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.otherText }}</span></sc-if>
+            </label>
+          </sc-if>
+          <sc-if value="{{ f.unsure }}">
+            <label style="display:grid;gap:8px">
+              <span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Opisz, czego szukasz</span>
+              <textarea rows="3" value="{{ f.unsureText }}" onChange="{{ on.unsureText }}" onFocus="{{ fo.unsureText }}" onBlur="{{ blur }}" placeholder="plaża, zwiedzanie, góry, egzotyka…" style="width:100%;padding:14px 16px;border-radius:14px;border-width:1.5px;border-style:solid;border-color:{{ fb.unsureText }};box-shadow:{{ fs.unsureText }};background:#fff;font:400 16px/1.5 Figtree,sans-serif;color:#1B2733;outline:none;resize:vertical"></textarea>
+              <sc-if value="{{ has.unsureText }}"><span style="font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.unsureText }}</span></sc-if>
+            </label>
+          </sc-if>
+        <div style="display:grid;gap:12px">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px">
+              <span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Termin</span>
+              <div style="display:inline-flex;padding:4px;border-radius:999px;background:#F3ECE0">
+                <button onClick="{{ setExact }}" style="min-height:40px;padding:0 16px;border:0;border-radius:999px;background:{{ seg.exactBg }};color:{{ seg.exactFg }};box-shadow:{{ seg.exactSh }};font:600 14px/1 Figtree,sans-serif;cursor:pointer">Konkretne daty</button>
+                <button onClick="{{ setFlex }}" style="min-height:40px;padding:0 16px;border:0;border-radius:999px;background:{{ seg.flexBg }};color:{{ seg.flexFg }};box-shadow:{{ seg.flexSh }};font:600 14px/1 Figtree,sans-serif;cursor:pointer">Elastyczne daty</button>
+              </div>
+            </div>
+            <sc-if value="{{ isExact }}">
+              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px">
+                <label style="display:grid;gap:8px">
+                  <span style="font:500 14px/1.2 Figtree,sans-serif;color:#5B6672">Wylot</span>
+                  <input type="date" value="{{ f.from }}" onChange="{{ on.from }}" onFocus="{{ fo.from }}" onBlur="{{ blur }}" style="width:100%;height:54px;padding:0 16px;border-radius:14px;border-width:1.5px;border-style:solid;border-color:{{ fb.from }};box-shadow:{{ fs.from }};background:#fff;font:400 16px Figtree,sans-serif;color:#1B2733;outline:none">
+                  <sc-if value="{{ has.from }}"><span style="font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.from }}</span></sc-if>
+                </label>
+                <label style="display:grid;gap:8px">
+                  <span style="font:500 14px/1.2 Figtree,sans-serif;color:#5B6672">Powrót</span>
+                  <input type="date" value="{{ f.to }}" onChange="{{ on.to }}" onFocus="{{ fo.to }}" onBlur="{{ blur }}" style="width:100%;height:54px;padding:0 16px;border-radius:14px;border-width:1.5px;border-style:solid;border-color:{{ fb.to }};box-shadow:{{ fs.to }};background:#fff;font:400 16px Figtree,sans-serif;color:#1B2733;outline:none">
+                  <sc-if value="{{ has.to }}"><span style="font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.to }}</span></sc-if>
+                </label>
+              </div>
+            </sc-if>
+            <sc-if value="{{ isFlex }}">
+              <label style="display:grid;gap:8px">
+                <span style="font:500 14px/1.2 Figtree,sans-serif;color:#5B6672">Przybliżony miesiąc wyjazdu</span>
+                <select value="{{ f.month }}" onChange="{{ on.month }}" onFocus="{{ fo.month }}" onBlur="{{ blur }}" style="width:100%;height:54px;padding:0 16px;border-radius:14px;border-width:1.5px;border-style:solid;border-color:{{ fb.month }};box-shadow:{{ fs.month }};background:#fff;font:400 16px Figtree,sans-serif;color:#1B2733;outline:none">
+                  <option value="">Wybierz miesiąc</option>
+                  <sc-for list="{{ months }}" as="m"><option value="{{ m }}">{{ m }}</option></sc-for>
+                </select>
+                <sc-if value="{{ has.month }}"><span style="font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.month }}</span></sc-if>
+              </label>
+            </sc-if>
+          </div>
+          <div style="display:grid;gap:12px">
+            <span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Długość wyjazdu</span>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(46%,140px),1fr));gap:10px">
+              <sc-for list="{{ lenChips }}" as="c" hint-placeholder-count="4">
+                <button onClick="{{ c.toggle }}" style="min-height:52px;padding:0 14px;border-radius:14px;border-width:1.5px;border-style:solid;border-color:{{ c.bd }};background:{{ c.bg }};color:{{ c.fg }};font:600 15px/1 Figtree,sans-serif;cursor:pointer">{{ c.label }}</button>
+              </sc-for>
+            </div>
+            <sc-if value="{{ has.len }}"><span style="font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.len }}</span></sc-if>
+          </div>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ isStep2 }}" hint-placeholder-val="{{ false }}">
+        <div style="display:grid;gap:32px">
+          <div style="display:grid;gap:8px">
+            <h3 style="margin:0;font:500 clamp(26px,3vw,34px)/1.1 Newsreader,Georgia,serif;color:#12304A">Wy i Wasz styl</h3>
+            <p style="margin:0;font:400 16px/1.5 Figtree,sans-serif;color:#5B6672">Kierunek: <strong style="color:#12304A">{{ destSummary }}</strong></p>
+          </div>
+          <div style="display:grid;gap:12px">
+            <span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Rodzaj wyjazdu</span>
+            <div style="display:flex;flex-wrap:wrap;gap:10px">
+              <sc-for list="{{ typeChips }}" as="c" hint-placeholder-count="9">
+                <button onClick="{{ c.toggle }}" style="display:inline-flex;align-items:center;gap:7px;min-height:46px;padding:0 18px;border-radius:999px;border-width:1.5px;border-style:solid;border-color:{{ c.bd }};background:{{ c.bg }};color:{{ c.fg }};font:500 15px/1 Figtree,sans-serif;cursor:pointer">
+                  <sc-if value="{{ c.on }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if>
+                  {{ c.label }}
+                </button>
+              </sc-for>
+            </div>
+            <sc-if value="{{ has.type }}"><span style="font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.type }}</span></sc-if>
+          </div>
+          
+          <div id="zakres" style="display:grid;gap:12px;scroll-margin-top:90px">
+            <div style="display:grid;gap:4px"><span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Zakres planu</span><span style="font:400 14px/1.4 Figtree,sans-serif;color:#66717C">Ile mam dla Ciebie przygotować?</span></div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px">
+              <sc-for list="{{ scopeCards }}" as="c" hint-placeholder-count="3">
+                <button onClick="{{ c.pick }}" style="position:relative;display:grid;gap:10px;align-content:start;text-align:left;padding:18px;border-radius:18px;border-width:{{ c.bw }};border-style:solid;border-color:{{ c.bd }};background:{{ c.bg }};cursor:pointer;min-height:168px;transition:border-color .2s,background .2s">
+                  <span style="width:44px;height:44px;border-radius:12px;background:{{ c.iconBg }};color:{{ c.iconFg }};display:grid;place-items:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="{{ c.icon }}"></path></svg></span>
+                  <strong style="font:600 16px/1.25 Figtree,sans-serif;color:#12304A">{{ c.name }}</strong>
+                  <span style="font:400 14px/1.45 Figtree,sans-serif;color:#5B6672">{{ c.desc }}</span>
+                  <span style="font:600 13px/1 Figtree,sans-serif;color:#7A5C30">{{ c.price }}</span>
+                  <sc-if value="{{ c.on }}"><span style="position:absolute;top:14px;right:14px;width:26px;height:26px;border-radius:50%;background:#12304A;color:#fff;display:grid;place-items:center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></sc-if>
+                </button>
+              </sc-for>
+            </div>
+            <sc-if value="{{ has.scope }}"><span style="font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.scope }}</span></sc-if>
+          </div>
+          <sc-if value="{{ showStay }}">
+            <div style="display:grid;gap:22px;padding:clamp(16px,3vw,24px);border-radius:20px;background:#FBF7F0;border:1px solid #EFE4D2">
+              <span style="font:600 12px/1 Figtree,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#7A5C30">Nocleg i wyżywienie</span>
+              <div style="display:grid;gap:10px"><span style="font:600 14px/1.2 Figtree,sans-serif;color:#1B2733">Wyżywienie</span><div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ boardChips }}" as="c"><button onClick="{{ c.toggle }}" style="display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:999px;border-width:1.5px;border-style:solid;border-color:{{ c.bd }};background:{{ c.bg }};color:{{ c.fg }};font:500 15px/1 Figtree,sans-serif;cursor:pointer"><sc-if value="{{ c.on }}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if>{{ c.label }}</button></sc-for></div></div>
+              <div style="display:grid;gap:10px"><span style="font:600 14px/1.2 Figtree,sans-serif;color:#1B2733">Rodzaj noclegu <span style="font-weight:400;color:#66717C">(możesz wybrać kilka)</span></span><div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ stayChips }}" as="c"><button onClick="{{ c.toggle }}" style="display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:999px;border-width:1.5px;border-style:solid;border-color:{{ c.bd }};background:{{ c.bg }};color:{{ c.fg }};font:500 15px/1 Figtree,sans-serif;cursor:pointer"><sc-if value="{{ c.on }}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if>{{ c.label }}</button></sc-for></div></div>
+              <div style="display:grid;gap:10px"><span style="font:600 14px/1.2 Figtree,sans-serif;color:#1B2733">Standard</span><div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ stdChips }}" as="c"><button onClick="{{ c.toggle }}" style="display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:999px;border-width:1.5px;border-style:solid;border-color:{{ c.bd }};background:{{ c.bg }};color:{{ c.fg }};font:500 15px/1 Figtree,sans-serif;cursor:pointer"><sc-if value="{{ c.on }}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if>{{ c.label }}</button></sc-for></div></div>
+              <div style="display:grid;gap:10px"><span style="font:600 14px/1.2 Figtree,sans-serif;color:#1B2733">Lokalizacja <span style="font-weight:400;color:#66717C">(opcjonalnie)</span></span><div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ locChips }}" as="c"><button onClick="{{ c.toggle }}" style="display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:999px;border-width:1.5px;border-style:solid;border-color:{{ c.bd }};background:{{ c.bg }};color:{{ c.fg }};font:500 15px/1 Figtree,sans-serif;cursor:pointer"><sc-if value="{{ c.on }}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if>{{ c.label }}</button></sc-for></div></div>
+            </div>
+          </sc-if>
+          <sc-if value="{{ showFull }}">
+            <div style="display:grid;gap:22px;padding:clamp(16px,3vw,24px);border-radius:20px;background:#FBF7F0;border:1px solid #EFE4D2">
+              <span style="font:600 12px/1 Figtree,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#7A5C30">Plan zwiedzania</span>
+              <div style="display:grid;gap:10px"><span style="font:600 14px/1.2 Figtree,sans-serif;color:#1B2733">Tempo zwiedzania</span><div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ paceChips }}" as="c"><button onClick="{{ c.toggle }}" style="display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:999px;border-width:1.5px;border-style:solid;border-color:{{ c.bd }};background:{{ c.bg }};color:{{ c.fg }};font:500 15px/1 Figtree,sans-serif;cursor:pointer"><sc-if value="{{ c.on }}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if>{{ c.label }}</button></sc-for></div></div>
+              <div style="display:grid;gap:10px"><span style="font:600 14px/1.2 Figtree,sans-serif;color:#1B2733">Zainteresowania <span style="font-weight:400;color:#66717C">(możesz wybrać kilka)</span></span><div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ interestChips }}" as="c"><button onClick="{{ c.toggle }}" style="display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:999px;border-width:1.5px;border-style:solid;border-color:{{ c.bd }};background:{{ c.bg }};color:{{ c.fg }};font:500 15px/1 Figtree,sans-serif;cursor:pointer"><sc-if value="{{ c.on }}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if>{{ c.label }}</button></sc-for></div></div>
+            </div>
+          </sc-if>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 12px 12px 18px;border-radius:16px;border:1.5px solid #DED3C1">
+              <div style="display:grid;gap:4px"><span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Dorośli</span><span style="font:400 13px/1.2 Figtree,sans-serif;color:#66717C">od 18 lat</span></div>
+              <div style="display:flex;align-items:center;gap:6px">
+                <button onClick="{{ decA }}" aria-label="Mniej dorosłych" style="width:44px;height:44px;border-radius:50%;border:1.5px solid #DED3C1;background:#fff;color:#12304A;font:500 22px/1 Figtree;cursor:pointer">−</button>
+                <span style="min-width:32px;text-align:center;font:600 18px/1 Figtree,sans-serif;color:#12304A">{{ f.adults }}</span>
+                <button onClick="{{ incA }}" aria-label="Więcej dorosłych" style="width:44px;height:44px;border-radius:50%;border:1.5px solid #12304A;background:#12304A;color:#fff;font:500 22px/1 Figtree;cursor:pointer">+</button>
+              </div>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 12px 12px 18px;border-radius:16px;border:1.5px solid #DED3C1">
+              <div style="display:grid;gap:4px"><span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Dzieci</span><span style="font:400 13px/1.2 Figtree,sans-serif;color:#66717C">do 17 lat</span></div>
+              <div style="display:flex;align-items:center;gap:6px">
+                <button onClick="{{ decK }}" aria-label="Mniej dzieci" style="width:44px;height:44px;border-radius:50%;border:1.5px solid #DED3C1;background:#fff;color:#12304A;font:500 22px/1 Figtree;cursor:pointer">−</button>
+                <span style="min-width:32px;text-align:center;font:600 18px/1 Figtree,sans-serif;color:#12304A">{{ f.kids }}</span>
+                <button onClick="{{ incK }}" aria-label="Więcej dzieci" style="width:44px;height:44px;border-radius:50%;border:1.5px solid #12304A;background:#12304A;color:#fff;font:500 22px/1 Figtree;cursor:pointer">+</button>
+              </div>
+            </div>
+          </div>
+          <sc-if value="{{ overFour }}">
+            <p style="margin:-18px 0 0;font:500 14px/1.45 Figtree,sans-serif;color:#7A5C30">Powyżej 4 osób przygotuję indywidualną wycenę – napiszę o niej w pierwszej odpowiedzi.</p>
+          </sc-if>
+          <div style="display:grid;gap:14px">
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap">
+              <span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Orientacyjny budżet na cały wyjazd</span>
+              <span style="font:500 24px/1 Newsreader,Georgia,serif;color:#12304A">{{ budgetLabel }}</span>
+            </div>
+            <input type="range" min="1000" max="40000" step="500" value="{{ f.budget }}" onChange="{{ on.budget }}" style="width:100%;height:28px;accent-color:#12304A;cursor:pointer">
+            <div style="display:flex;justify-content:space-between;font:500 13px/1 Figtree,sans-serif;color:#66717C"><span>1 000 zł</span><span>loty, noclegi, atrakcje</span><span>40 000+ zł</span></div>
+          </div>
+          <label style="display:grid;gap:8px">
+            <span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Miasto wylotu</span>
+            <input type="text" value="{{ f.city }}" onChange="{{ on.city }}" onFocus="{{ fo.city }}" onBlur="{{ blur }}" placeholder="np. Warszawa, Kraków, Gdańsk" style="width:100%;height:54px;padding:0 16px;border-radius:14px;border-width:1.5px;border-style:solid;border-color:{{ fb.city }};box-shadow:{{ fs.city }};background:#fff;font:400 16px Figtree,sans-serif;color:#1B2733;outline:none">
+            <sc-if value="{{ has.city }}"><span style="font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.city }}</span></sc-if>
+          </label>
+          <label style="display:grid;gap:8px">
+            <span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Dodatkowe uwagi <span style="font-weight:400;color:#66717C">(opcjonalnie)</span></span>
+            <textarea rows="4" value="{{ f.notes }}" onChange="{{ on.notes }}" onFocus="{{ fo.notes }}" onBlur="{{ blur }}" placeholder="Np. nie lubimy długich przejazdów, podróżujemy z wózkiem, ważna jest dobra kuchnia…" style="width:100%;padding:14px 16px;border-radius:14px;border-width:1.5px;border-style:solid;border-color:{{ fb.notes }};box-shadow:{{ fs.notes }};background:#fff;font:400 16px/1.5 Figtree,sans-serif;color:#1B2733;outline:none;resize:vertical"></textarea>
+          </label>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ isStep3 }}" hint-placeholder-val="{{ false }}">
+        <div style="display:grid;gap:34px">
+          <div style="display:grid;gap:8px">
+            <h3 style="margin:0;font:500 clamp(26px,3vw,34px)/1.1 Newsreader,Georgia,serif;color:#12304A">Pakiet, podsumowanie i zgody</h3>
+            <p style="margin:0;font:400 16px/1.5 Figtree,sans-serif;color:#5B6672">{{ destSummary }} · {{ f.type }} · {{ peopleSummary }}</p>
+          </div>
+
+          <div style="display:grid;gap:12px">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;border-radius:20px;background:#12304A;color:#fff">
+              <div style="display:grid;gap:6px">
+                <span style="font:600 12px/1 Figtree,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#E6D5B8">{{ pkgKicker }}</span>
+                <strong style="font:500 24px/1.15 Newsreader,Georgia,serif">{{ pkg.name }}</strong>
+                <span style="font:400 14px/1.3 Figtree,sans-serif;color:#C9D3DC">{{ pkgSubFull }}</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:16px">
+                <span style="font:500 28px/1 Newsreader,Georgia,serif">{{ pkg.priceLabel }}</span>
+                <button onClick="{{ togglePkg }}" style="min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.5);background:transparent;color:#fff;font:600 14px/1 Figtree,sans-serif;cursor:pointer">{{ pkgToggleLabel }}</button>
+              </div>
+            </div>
+            <sc-if value="{{ pkgOpen }}">
+              <div style="display:grid;gap:8px">
+                <sc-for list="{{ pkgRows }}" as="r" hint-placeholder-count="6">
+                  <button onClick="{{ r.choose }}" style="display:flex;align-items:center;gap:14px;min-height:60px;padding:10px 18px;border-radius:16px;border-width:1.5px;border-style:solid;border-color:{{ r.bd }};background:{{ r.bg }};text-align:left;cursor:pointer">
+                    <span style="width:22px;height:22px;border-radius:50%;flex:none;border:2px solid {{ r.ring }};display:grid;place-items:center"><span style="width:10px;height:10px;border-radius:50%;background:{{ r.dot }}"></span></span>
+                    <span style="flex:1;display:grid;gap:3px"><strong style="font:600 15px/1.25 Figtree,sans-serif;color:#1B2733">{{ r.name }}</strong><span style="font:400 13px/1.2 Figtree,sans-serif;color:#66717C">{{ r.sub }}</span></span>
+                    <span style="font:500 20px/1 Newsreader,serif;color:#12304A;white-space:nowrap">{{ r.priceLabel }}</span>
+                  </button>
+                </sc-for>
+              </div>
+            </sc-if>
+          </div>
+
+          <div style="display:grid;gap:16px">
+            <span style="font:600 13px/1 Figtree,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#7A5C30">Dane kontaktowe</span>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px">
+              <label style="display:grid;gap:8px;align-content:start">
+                <span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Imię</span>
+                <input type="text" autocomplete="given-name" value="{{ f.name }}" onChange="{{ on.name }}" onFocus="{{ fo.name }}" onBlur="{{ blur }}" placeholder="Anna" style="width:100%;height:54px;padding:0 16px;border-radius:14px;border-width:1.5px;border-style:solid;border-color:{{ fb.name }};box-shadow:{{ fs.name }};background:#fff;font:400 16px Figtree,sans-serif;color:#1B2733;outline:none">
+                <sc-if value="{{ has.name }}"><span style="font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.name }}</span></sc-if>
+              </label>
+              <label style="display:grid;gap:8px;align-content:start">
+                <span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">E-mail</span>
+                <input type="email" autocomplete="email" value="{{ f.email }}" onChange="{{ on.email }}" onFocus="{{ fo.email }}" onBlur="{{ blur }}" placeholder="anna@gmail.com" style="width:100%;height:54px;padding:0 16px;border-radius:14px;border-width:1.5px;border-style:solid;border-color:{{ fb.email }};box-shadow:{{ fs.email }};background:#fff;font:400 16px Figtree,sans-serif;color:#1B2733;outline:none">
+                <sc-if value="{{ has.email }}"><span style="font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.email }}</span></sc-if>
+              </label>
+              <label style="display:grid;gap:8px;align-content:start">
+                <span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Telefon</span>
+                <input type="tel" autocomplete="tel" value="{{ f.phone }}" onChange="{{ on.phone }}" onFocus="{{ fo.phone }}" onBlur="{{ blur }}" placeholder="+48 600 000 000" style="width:100%;height:54px;padding:0 16px;border-radius:14px;border-width:1.5px;border-style:solid;border-color:{{ fb.phone }};box-shadow:{{ fs.phone }};background:#fff;font:400 16px Figtree,sans-serif;color:#1B2733;outline:none">
+                <sc-if value="{{ has.phone }}"><span style="font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.phone }}</span></sc-if>
+              </label>
+            </div>
+            <button onClick="{{ toggleInvoice }}" style="display:flex;align-items:center;gap:12px;min-height:44px;padding:0;border:0;background:none;cursor:pointer;text-align:left;font:500 15px/1.3 Figtree,sans-serif;color:#1B2733">
+              <span style="width:24px;height:24px;border-radius:7px;flex:none;display:grid;place-items:center;border:2px solid {{ inv.bd }};background:{{ inv.bg }};color:#fff"><sc-if value="{{ f.invoice }}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if></span>
+              Potrzebuję faktury (np. wyjazd firmowy)
+            </button>
+            <sc-if value="{{ f.invoice }}">
+              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;padding:18px;border-radius:18px;background:#FBF7F0">
+                <label style="display:grid;gap:8px;align-content:start">
+                  <span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Nazwa firmy</span>
+                  <input type="text" value="{{ f.company }}" onChange="{{ on.company }}" onFocus="{{ fo.company }}" onBlur="{{ blur }}" style="width:100%;height:54px;padding:0 16px;border-radius:14px;border-width:1.5px;border-style:solid;border-color:{{ fb.company }};box-shadow:{{ fs.company }};background:#fff;font:400 16px Figtree,sans-serif;color:#1B2733;outline:none">
+                  <sc-if value="{{ has.company }}"><span style="font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.company }}</span></sc-if>
+                </label>
+                <label style="display:grid;gap:8px;align-content:start">
+                  <span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">NIP</span>
+                  <input type="text" inputmode="numeric" value="{{ f.nip }}" onChange="{{ on.nip }}" onFocus="{{ fo.nip }}" onBlur="{{ blur }}" placeholder="0000000000" style="width:100%;height:54px;padding:0 16px;border-radius:14px;border-width:1.5px;border-style:solid;border-color:{{ fb.nip }};box-shadow:{{ fs.nip }};background:#fff;font:400 16px Figtree,sans-serif;color:#1B2733;outline:none">
+                  <sc-if value="{{ has.nip }}"><span style="font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.nip }}</span></sc-if>
+                </label>
+                <label style="display:grid;gap:8px;align-content:start">
+                  <span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Adres firmy</span>
+                  <input type="text" value="{{ f.addr }}" onChange="{{ on.addr }}" onFocus="{{ fo.addr }}" onBlur="{{ blur }}" style="width:100%;height:54px;padding:0 16px;border-radius:14px;border-width:1.5px;border-style:solid;border-color:{{ fb.addr }};box-shadow:{{ fs.addr }};background:#fff;font:400 16px Figtree,sans-serif;color:#1B2733;outline:none">
+                </label>
+              </div>
+            </sc-if>
+          </div>
+
+          <div style="display:grid;gap:10px">
+            <span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Kod rabatowy lub voucher</span>
+            <div style="display:flex;gap:10px">
+              <input type="text" value="{{ code }}" onChange="{{ onCode }}" onFocus="{{ fo.code }}" onBlur="{{ blur }}" placeholder="Wpisz kod" style="flex:1;min-width:0;height:54px;padding:0 16px;border-radius:14px;border-width:1.5px;border-style:solid;border-color:{{ fb.code }};box-shadow:{{ fs.code }};background:#fff;font:500 16px Figtree,sans-serif;color:#1B2733;outline:none;text-transform:uppercase;letter-spacing:.04em">
+              <button onClick="{{ applyCode }}" style="height:54px;padding:0 20px;border-radius:14px;border:1.5px solid #12304A;background:#fff;color:#12304A;font:600 15px/1 Figtree,sans-serif;cursor:pointer" style-hover="background:#12304A;color:#fff">Zastosuj</button>
+            </div>
+            <sc-if value="{{ hasCodeMsg }}"><span style="font:500 14px/1.35 Figtree,sans-serif;color:{{ codeColor }}">{{ codeMsg }}</span></sc-if>
+          </div>
+
+          <sc-if value="{{ needsPay }}">
+            <div style="display:grid;gap:12px">
+              <span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Metoda płatności</span>
+              <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,140px),1fr));gap:10px">
+                <sc-for list="{{ payTiles }}" as="m" hint-placeholder-count="5">
+                  <button onClick="{{ m.choose }}" style="position:relative;display:grid;gap:4px;justify-items:center;align-content:center;min-height:72px;padding:10px;border-radius:16px;border-width:{{ m.bw }};border-style:solid;border-color:{{ m.bd }};background:{{ m.bg }};cursor:pointer">
+                    <strong style="font:{{ m.font }};color:#12304A;letter-spacing:-.01em">{{ m.label }}</strong>
+                    <span style="font:500 12px/1.2 Figtree,sans-serif;color:#66717C">{{ m.sub }}</span>
+                  </button>
+                </sc-for>
+              </div>
+              <sc-if value="{{ has.pay }}"><span style="font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.pay }}</span></sc-if>
+            </div>
+          </sc-if>
+
+          <div style="display:grid;gap:14px">
+            <button onClick="{{ cons.terms.toggle }}" style="display:flex;gap:12px;align-items:flex-start;padding:0;border:0;background:none;text-align:left;cursor:pointer;font:400 15px/1.5 Figtree,sans-serif;color:#1B2733;min-height:28px">
+              <span style="width:24px;height:24px;border-radius:7px;flex:none;margin-top:1px;display:grid;place-items:center;border:2px solid {{ cons.terms.bd }};background:{{ cons.terms.bg }};color:#fff"><sc-if value="{{ f.terms }}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if></span>
+              <span>Akceptuję <a href="#regulamin" onClick="{{ legalRegulamin }}" style="color:#12304A;font-weight:600">Regulamin</a> usługi. <span style="color:#B3261E">*</span></span>
+            </button>
+            <sc-if value="{{ has.terms }}"><span style="margin:-6px 0 0 36px;font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.terms }}</span></sc-if>
+            <button onClick="{{ cons.start.toggle }}" style="display:flex;gap:12px;align-items:flex-start;padding:0;border:0;background:none;text-align:left;cursor:pointer;font:400 15px/1.5 Figtree,sans-serif;color:#1B2733;min-height:28px">
+              <span style="width:24px;height:24px;border-radius:7px;flex:none;margin-top:1px;display:grid;place-items:center;border:2px solid {{ cons.start.bd }};background:{{ cons.start.bg }};color:#fff"><sc-if value="{{ f.start }}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if></span>
+              <span style="display:grid;gap:6px"><span>Żądam rozpoczęcia świadczenia usługi przed upływem terminu do odstąpienia od umowy i przyjmuję do wiadomości, że po pełnym wykonaniu usługi utracę prawo odstąpienia od umowy. <span style="color:#B3261E">*</span></span><span style="font-size:14px;line-height:1.45;color:#5B6672">Pełne wykonanie usługi oznacza wysłanie gotowego planu. Dzięki tej zgodzie mogę zacząć od razu.</span></span>
+            </button>
+            <sc-if value="{{ has.start }}"><span style="margin:-6px 0 0 36px;font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.start }}</span></sc-if>
+            <button onClick="{{ cons.privacy.toggle }}" style="display:flex;gap:12px;align-items:flex-start;padding:0;border:0;background:none;text-align:left;cursor:pointer;font:400 15px/1.5 Figtree,sans-serif;color:#1B2733;min-height:28px">
+              <span style="width:24px;height:24px;border-radius:7px;flex:none;margin-top:1px;display:grid;place-items:center;border:2px solid {{ cons.privacy.bd }};background:{{ cons.privacy.bg }};color:#fff"><sc-if value="{{ f.privacy }}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if></span>
+              <span>Zapoznałem/-am się z <a href="#prywatnosc" onClick="{{ legalPrywatnosc }}" style="color:#12304A;font-weight:600">Polityką prywatności</a>. <span style="color:#B3261E">*</span></span>
+            </button>
+            <sc-if value="{{ has.privacy }}"><span style="margin:-6px 0 0 36px;font:500 14px/1.35 Figtree,sans-serif;color:#B3261E">{{ err.privacy }}</span></sc-if>
+          </div>
+
+          <div id="podsumowanie" style="display:grid;gap:14px;padding:clamp(18px,3vw,26px);border-radius:22px;background:#FBF7F0;border:1px solid #EFE4D2;scroll-margin-top:90px">
+            <span style="font:600 13px/1 Figtree,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#7A5C30">Podsumowanie zamówienia</span>
+            <div style="display:flex;justify-content:space-between;gap:12px;font:500 16px/1.35 Figtree,sans-serif;color:#1B2733"><span>{{ pkg.name }} <span style="color:#66717C;font-weight:400">· {{ pkgSubFull }}</span></span><span style="white-space:nowrap">{{ pkg.priceLabel }}</span></div>
+            <sc-if value="{{ hasDiscount }}"><div style="display:flex;justify-content:space-between;gap:12px;font:500 16px/1.35 Figtree,sans-serif;color:#2F6B4F"><span>Rabat (kod {{ codeApplied }})</span><span>{{ discountLabel }}</span></div></sc-if>
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:14px;border-top:1px solid #E6DAC6">
+              <span style="font:600 17px/1.2 Figtree,sans-serif;color:#12304A">{{ totalLabelTitle }}</span>
+              <span style="font:500 32px/1 Newsreader,Georgia,serif;color:#12304A;letter-spacing:-.02em;white-space:nowrap">{{ totalLabel }}</span>
+            </div>
+            <span style="font:400 14px/1.45 Figtree,sans-serif;color:#5B6672">{{ summaryNote }}</span>
+          </div>
+        </div>
+      </sc-if>
+
+      <div style="display:flex;flex-wrap:wrap-reverse;justify-content:space-between;align-items:center;gap:12px;margin-top:clamp(28px,4vw,40px);padding-top:24px;border-top:1px solid #EFE7D9">
+        <sc-if value="{{ canBack }}" hint-placeholder-val="{{ false }}">
+          <button onClick="{{ back }}" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:56px;padding:0 22px;border-radius:999px;border:1.5px solid #DED3C1;background:#fff;color:#12304A;font:600 16px/1 Figtree,sans-serif;cursor:pointer;flex:1 1 140px;max-width:220px">← Wstecz</button>
+        </sc-if>
+        <sc-if value="{{ isStep1 }}" hint-placeholder-val="{{ true }}"><span style="font:400 14px/1.4 Figtree,sans-serif;color:#66717C;flex:1 1 200px">Cały formularz zajmie Ci ok. 5 minut.</span></sc-if>
+        <sc-if value="{{ notLast }}" hint-placeholder-val="{{ true }}">
+          <button onClick="{{ next }}" style="display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;border-radius:999px;border:0;background:#12304A;color:#fff;font:600 17px/1 Figtree,sans-serif;cursor:pointer;flex:1 1 200px;max-width:320px" style-hover="background:#0C2236">Dalej
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+          </button>
+        </sc-if>
+        <sc-if value="{{ isStep3 }}" hint-placeholder-val="{{ false }}">
+          <button onClick="{{ pay }}" disabled="{{ loading }}" style="display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:0 30px;border-radius:999px;border:0;background:{{ payBg }};color:#fff;font:600 17px/1 Figtree,sans-serif;cursor:pointer;flex:1 1 260px;max-width:420px">
+            <sc-if value="{{ loading }}">{{ spinnerSm }}</sc-if>
+            {{ payLabel }}
+          </button>
+        </sc-if>
+      </div>
+      <sc-if value="{{ needsPayBar }}">
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:18px">
+          <span style="padding:6px 10px;border-radius:8px;border:1px solid #E6DDCC;font:800 12px/1 Figtree,sans-serif;color:#1B2733;letter-spacing:.02em">BLIK</span>
+          <span style="padding:6px 10px;border-radius:8px;border:1px solid #E6DDCC;font:italic 800 12px/1 Figtree,sans-serif;color:#1A1F71">VISA</span>
+          <span style="padding:6px 10px;border-radius:8px;border:1px solid #E6DDCC;font:700 12px/1 Figtree,sans-serif;color:#1B2733">Mastercard</span>
+          <span style="padding:6px 10px;border-radius:8px;border:1px solid #E6DDCC;font:700 12px/1 Figtree,sans-serif;color:#1B2733">Przelewy24</span>
+          <span style="padding:6px 10px;border-radius:8px;border:1px solid #E6DDCC;font:600 12px/1 Figtree,sans-serif;color:#1B2733"> Apple Pay</span>
+          <span style="padding:6px 10px;border-radius:8px;border:1px solid #E6DDCC;font:600 12px/1 Figtree,sans-serif;color:#1B2733">Google Pay</span>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ loading }}" hint-placeholder-val="{{ false }}">
+        <div style="position:absolute;inset:0;border-radius:inherit;background:rgba(255,255,255,.95);z-index:5">
+          <div style="position:sticky;top:30vh;display:grid;justify-items:center;gap:16px;padding:40px 24px;text-align:center">
+            {{ spinnerLg }}
+            <strong style="font:500 26px/1.15 Newsreader,Georgia,serif;color:#12304A">Łączę z bramką płatności…</strong>
+            <span style="font:400 15px/1.5 Figtree,sans-serif;color:#5B6672;max-width:320px">To potrwa kilka sekund. Nie zamykaj i nie odświeżaj tej strony.</span>
+          </div>
+        </div>
+      </sc-if>
+    </div>
+  </div>
+</section>
+
+<section id="przyklad" data-screen-label="Przykładowy plan" style="background:#fff;scroll-margin-top:72px;overflow:hidden">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(64px,8vw,112px) clamp(16px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(40px,6vw,80px);align-items:center">
+    <div style="display:grid;gap:20px;align-content:start">
+      <span style="font:600 13px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7A5C30">Przykładowy plan</span>
+      <h2 data-reveal="0" style="margin:0;font:500 clamp(34px,4.2vw,54px)/1.06 Newsreader,Georgia,serif;letter-spacing:-.018em;color:#12304A;text-wrap:balance">Jak wygląda plan podróży – przykładowy PDF</h2>
+      <p style="margin:0;font:400 17px/1.6 Figtree,sans-serif;color:#46525E;max-width:480px">Czytelny PDF, który otworzysz w telefonie także offline. Każda propozycja ma link do rezerwacji, a kosztorys pokazuje, ile wydasz na cały wyjazd.</p>
+      <ul style="list-style:none;margin:4px 0 8px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px">
+        <li style="display:flex;gap:10px;align-items:center;font:500 16px/1.3 Figtree,sans-serif;color:#1B2733"><span style="width:8px;height:8px;border-radius:50%;background:#BF4D33;flex:none"></span>Plan dzień po dniu</li>
+        <li style="display:flex;gap:10px;align-items:center;font:500 16px/1.3 Figtree,sans-serif;color:#1B2733"><span style="width:8px;height:8px;border-radius:50%;background:#BF4D33;flex:none"></span>Linki do Google Maps</li>
+        <li style="display:flex;gap:10px;align-items:center;font:500 16px/1.3 Figtree,sans-serif;color:#1B2733"><span style="width:8px;height:8px;border-radius:50%;background:#BF4D33;flex:none"></span>Noclegi i loty z linkami</li>
+        <li style="display:flex;gap:10px;align-items:center;font:500 16px/1.3 Figtree,sans-serif;color:#1B2733"><span style="width:8px;height:8px;border-radius:50%;background:#BF4D33;flex:none"></span>Kosztorys całego wyjazdu</li>
+      </ul>
+      <div style="display:flex;flex-wrap:wrap;gap:12px">
+        <a href="#plan-pelny" onClick="{{ openDocFull }}" style="display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 24px;border-radius:999px;background:#12304A;color:#fff;font:600 16px/1 Figtree,sans-serif;text-decoration:none" style-hover="background:#0C2236;color:#fff"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>Pobierz przykładowy plan (PDF)</a>
+        <a href="#plan-lot-nocleg" onClick="{{ openDocShort }}" style="display:inline-flex;align-items:center;min-height:54px;padding:0 24px;border-radius:999px;border:1.5px solid #12304A;color:#12304A;font:600 16px/1 Figtree,sans-serif;text-decoration:none" style-hover="background:#12304A;color:#fff">Zobacz przykład: lot + nocleg</a>
+      </div>
+    </div>
+    <div data-reveal="120" style="display:grid;justify-items:center;gap:14px">
+      <div style="position:relative;padding:12px;border-radius:32px;background:#0C2236;box-shadow:0 40px 80px -40px rgba(12,34,54,.75)">
+        <div style="position:relative;width:{{ tab.iw }};height:{{ tab.ih }};border-radius:22px;overflow:hidden;background:#E9E4DA">
+          <div style="position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch"><div style="width:860px;zoom:{{ tab.k }}"><dc-import name="PlanPelny" hint-size="860px,4000px"></dc-import></div></div>
+        </div>
+        <span style="position:absolute;top:50%;right:4px;width:4px;height:36px;margin-top:-18px;border-radius:2px;background:#2A4560"></span>
+      </div>
+      <span style="font:500 13px/1.3 Figtree,sans-serif;color:#66717C">Przewiń dokument w podglądzie · 10 stron</span>
+    </div>
+  </div>
+</section>
+
+<section id="dlaczego" data-screen-label="Porównanie" style="background:#12304A;color:#fff;scroll-margin-top:72px">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(64px,8vw,112px) clamp(16px,4vw,40px)">
+    <div style="display:grid;gap:14px;max-width:700px;margin-bottom:clamp(32px,4vw,52px)">
+      <span style="font:600 13px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#E6D5B8">Dlaczego ja</span>
+      <h2 data-reveal="0" style="margin:0;font:500 clamp(34px,4.2vw,54px)/1.06 Newsreader,Georgia,serif;letter-spacing:-.018em;color:#fff;text-wrap:balance">Asystent podróży online, biuro czy planowanie samemu?</h2>
+    </div>
+    <div style="overflow-x:auto;margin:0 calc(-1 * clamp(16px,4vw,40px));padding:0 clamp(16px,4vw,40px)">
+      <table style="width:100%;min-width:680px;border-collapse:separate;border-spacing:0;font:400 16px/1.45 Figtree,sans-serif">
+        <thead>
+          <tr>
+            <th style="width:20%;text-align:left;padding:0 16px 18px 0"></th>
+            <th style="width:28%;text-align:left;padding:20px 20px 18px;background:#1C4363;border-radius:20px 20px 0 0;font:500 22px/1.15 Newsreader,serif;color:#fff">Asystent w Podróży</th>
+            <th style="width:26%;text-align:left;padding:20px 20px 18px;font:500 20px/1.15 Newsreader,serif;color:#C9D3DC">Biuro podróży</th>
+            <th style="width:26%;text-align:left;padding:20px 20px 18px;font:500 20px/1.15 Newsreader,serif;color:#C9D3DC">Planowanie samemu</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:18px 16px 18px 0;border-top:1px solid rgba(255,255,255,.14);font-weight:600;color:#E6D5B8">Cena</td>
+            <td style="padding:18px 20px;border-top:1px solid rgba(255,255,255,.14);background:#1C4363;color:#fff">Stała cena za cały wyjazd, od 149 zł</td>
+            <td style="padding:18px 20px;border-top:1px solid rgba(255,255,255,.14);color:#C9D3DC">Marża wliczona w pakiet, zwykle liczona za osobę</td>
+            <td style="padding:18px 20px;border-top:1px solid rgba(255,255,255,.14);color:#C9D3DC">0 zł, ale łatwo przepłacić</td>
+          </tr>
+          <tr>
+            <td style="padding:18px 16px 18px 0;border-top:1px solid rgba(255,255,255,.14);font-weight:600;color:#E6D5B8">Elastyczność</td>
+            <td style="padding:18px 20px;border-top:1px solid rgba(255,255,255,.14);background:#1C4363;color:#fff">Trasa ułożona pod Ciebie</td>
+            <td style="padding:18px 20px;border-top:1px solid rgba(255,255,255,.14);color:#C9D3DC">Gotowe pakiety i terminy</td>
+            <td style="padding:18px 20px;border-top:1px solid rgba(255,255,255,.14);color:#C9D3DC">Pełna</td>
+          </tr>
+          <tr>
+            <td style="padding:18px 16px 18px 0;border-top:1px solid rgba(255,255,255,.14);font-weight:600;color:#E6D5B8">Twój czas</td>
+            <td style="padding:18px 20px;border-top:1px solid rgba(255,255,255,.14);background:#1C4363;color:#fff">Kilka minut na formularz</td>
+            <td style="padding:18px 20px;border-top:1px solid rgba(255,255,255,.14);color:#C9D3DC">Wybór z katalogu</td>
+            <td style="padding:18px 20px;border-top:1px solid rgba(255,255,255,.14);color:#C9D3DC">Wiele godzin researchu</td>
+          </tr>
+          <tr>
+            <td style="padding:18px 16px 18px 0;border-top:1px solid rgba(255,255,255,.14);font-weight:600;color:#E6D5B8">Wsparcie</td>
+            <td style="padding:18px 20px;border-top:1px solid rgba(255,255,255,.14);background:#1C4363;color:#fff">Odpowiedzi mailem po wysyłce planu</td>
+            <td style="padding:18px 20px;border-top:1px solid rgba(255,255,255,.14);color:#C9D3DC">Rezydent lub infolinia</td>
+            <td style="padding:18px 20px;border-top:1px solid rgba(255,255,255,.14);color:#C9D3DC">Brak</td>
+          </tr>
+          <tr>
+            <td style="padding:18px 16px 18px 0;border-top:1px solid rgba(255,255,255,.14);font-weight:600;color:#E6D5B8">Rezerwacje</td>
+            <td style="padding:18px 20px 22px;border-top:1px solid rgba(255,255,255,.14);background:#1C4363;border-radius:0 0 20px 20px;color:#fff">Robisz sam, z gotowymi linkami</td>
+            <td style="padding:18px 20px;border-top:1px solid rgba(255,255,255,.14);color:#C9D3DC">Robi biuro</td>
+            <td style="padding:18px 20px;border-top:1px solid rgba(255,255,255,.14);color:#C9D3DC">Robisz sam, wszystko od zera</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="opinie" data-screen-label="Opinie" style="scroll-margin-top:72px">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(64px,8vw,112px) clamp(16px,4vw,40px)">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:clamp(32px,4vw,48px)">
+      <div style="display:grid;gap:14px">
+        <span style="font:600 13px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7A5C30">Opinie</span>
+        <h2 data-reveal="0" style="margin:0;font:500 clamp(34px,4.2vw,54px)/1.06 Newsreader,Georgia,serif;letter-spacing:-.018em;color:#12304A">Opinie klientów z Google</h2>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px;padding:10px 16px 10px 10px;border-radius:999px;background:#fff;border:1px solid #EFE4D2">
+        <span style="width:36px;height:36px;border-radius:50%;background:#F3ECE0;display:grid;place-items:center;font:700 17px/1 Figtree,sans-serif;color:#12304A">G</span>
+        <div style="display:grid;gap:3px"><span style="font:600 14px/1 Figtree,sans-serif;color:#1B2733">Opinie Google</span><span style="color:#D39A2C;font-size:14px;letter-spacing:2px;line-height:1">★★★★★</span></div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px">
+      <sc-for list="{{ reviews }}" as="r" hint-placeholder-count="3">
+        <figure data-reveal="{{ r.delay }}" style="margin:0;display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(18,48,74,.05),0 20px 40px -28px rgba(18,48,74,.4)">
+          <div style="position:relative;aspect-ratio:16/9;overflow:hidden;background-color:{{ r.tone }}"><img src="{{ r.img }}" alt="{{ r.photo }}" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
+          <div style="display:flex;flex-direction:column;gap:14px;padding:24px;flex:1">
+            <span style="color:#D39A2C;font-size:17px;letter-spacing:3px;line-height:1">★★★★★</span>
+            <blockquote style="margin:0;font:400 19px/1.45 Newsreader,Georgia,serif;color:#1B2733;flex:1;text-wrap:pretty">„{{ r.q }}”</blockquote>
+            <figcaption style="display:grid;gap:3px;font:600 15px/1.2 Figtree,sans-serif;color:#12304A">{{ r.who }}<span style="font:400 14px/1.2 Figtree,sans-serif;color:#66717C">{{ r.trip }}</span></figcaption>
+          </div>
+        </figure>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-screen-label="FAQ" style="background:#fff;scroll-margin-top:72px">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(64px,8vw,112px) clamp(16px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(32px,5vw,72px);align-items:start">
+    <div style="display:grid;gap:16px;align-content:start">
+      <span style="font:600 13px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7A5C30">FAQ</span>
+      <h2 data-reveal="0" style="margin:0;font:500 clamp(34px,4.2vw,54px)/1.06 Newsreader,Georgia,serif;letter-spacing:-.018em;color:#12304A">Pytania o plan podróży na zamówienie</h2>
+      <p style="margin:0;font:400 16px/1.55 Figtree,sans-serif;color:#5B6672;max-width:360px">Nie ma tu Twojego pytania? Napisz na <a href="mailto:kontakt@asystentwpodrozy.pl" style="font-weight:600">kontakt@asystentwpodrozy.pl</a> – odpowiem. <a href="#/faq" onClick="{{ nav }}" style="font-weight:600">Wszystkie pytania</a></p>
+    </div>
+    <div style="display:grid;border-top:1px solid #EFE7D9;grid-column:span 1">
+      <sc-for list="{{ faqItems }}" as="q" hint-placeholder-count="7">
+        <div style="border-bottom:1px solid #EFE7D9">
+          <button onClick="{{ q.toggle }}" style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:16px 0;border:0;background:none;text-align:left;cursor:pointer;font:600 17px/1.35 Figtree,sans-serif;color:#12304A">
+            {{ q.q }}
+            <span style="width:36px;height:36px;border-radius:50%;flex:none;display:grid;place-items:center;background:{{ q.iconBg }};color:{{ q.iconFg }};font:400 22px/1 Figtree,sans-serif">{{ q.sign }}</span>
+          </button>
+          <sc-if value="{{ q.open }}">
+            <p style="margin:0;padding:0 52px 22px 0;font:400 16px/1.6 Figtree,sans-serif;color:#46525E;text-wrap:pretty">{{ q.a }}</p>
+          </sc-if>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="CTA końcowe" style="position:relative;min-height:clamp(480px,62vw,660px);display:grid;place-items:center;background:#0C2236;overflow:hidden">
+  {{ ctaFilm }}
+  <div style="position:absolute;inset:0;z-index:1;background:rgba(18,48,74,.72)"></div>
+  <div data-reveal="0" style="position:relative;z-index:2;display:grid;justify-items:center;gap:22px;padding:80px 20px;text-align:center">
+    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#E6D5B8" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3z"></path><path d="M10 13l4.5-4.5"></path></svg>
+    <h2 style="margin:0;font:500 clamp(52px,8vw,110px)/1 Newsreader,Georgia,serif;letter-spacing:-.03em;color:#fff">Gdzie lecimy?</h2>
+    <p style="margin:0;max-width:460px;font:400 19px/1.55 Figtree,sans-serif;color:#FFFFFF">Wybierz pakiet i wypełnij formularz – to ok. 5 minut. Plan PDF dostaniesz w ciągu 24 godzin.</p>
+    <a href="#zamow" onClick="{{ nav }}" style="display:inline-flex;align-items:center;gap:10px;min-height:58px;padding:0 32px;border-radius:999px;background:#BF4D33;color:#fff;font:600 17px/1 Figtree,sans-serif;text-decoration:none;" style-hover="background:#A8412A;color:#fff">Zamów plan
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+    </a>
+  </div>
+</section>
+
+</main>
+</sc-if>
+
+<sc-if value="{{ isThanks }}" hint-placeholder-val="{{ false }}">
+  <main data-screen-label="Po płatności" style="max-width:780px;margin:0 auto;padding:clamp(40px,7vw,96px) clamp(16px,4vw,40px) clamp(64px,8vw,112px)">
+    <div style="display:grid;justify-items:center;text-align:center;gap:18px;margin-bottom:36px">
+      <span style="width:76px;height:76px;border-radius:50%;background:#2F6B4F;color:#fff;display:grid;place-items:center"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
+      <span style="margin-top:10px;font:600 15px/1 Figtree,sans-serif;color:#5E4724">Zamówienie nr {{ order }}</span>
+      <h1 style="margin:0;font:500 clamp(40px,6vw,64px)/1.02 Newsreader,Georgia,serif;letter-spacing:-.02em;color:#12304A">{{ thanksTitle }}</h1>
+      <p style="margin:0;max-width:540px;font:400 18px/1.6 Figtree,sans-serif;color:#46525E;text-wrap:pretty">{{ thanksLead }} <strong style="color:#12304A">{{ f.email }}</strong>. Jeśli w formularzu czegoś zabraknie, napiszę z jednym pytaniem – wtedy 24 godziny liczę od Twojej odpowiedzi. Sprawdź też folder SPAM.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:1px;background:#EFE4D2;border-radius:20px;overflow:hidden;border:1px solid #EFE4D2;margin-bottom:28px">
+      <div style="display:grid;gap:6px;padding:18px 20px;background:#fff"><span style="font:500 13px/1 Figtree,sans-serif;color:#66717C">Pakiet</span><strong style="font:600 15px/1.3 Figtree,sans-serif;color:#12304A">{{ pkg.name }}</strong></div>
+      <div style="display:grid;gap:6px;padding:18px 20px;background:#fff"><span style="font:500 13px/1 Figtree,sans-serif;color:#66717C">Kierunek</span><strong style="font:600 15px/1.3 Figtree,sans-serif;color:#12304A">{{ destSummary }}</strong></div>
+      <div style="display:grid;gap:6px;padding:18px 20px;background:#fff"><span style="font:500 13px/1 Figtree,sans-serif;color:#66717C">{{ thanksAmountLabel }}</span><strong style="font:600 15px/1.3 Figtree,sans-serif;color:#12304A">{{ totalLabel }}</strong></div>
+    </div>
+    <div style="padding:clamp(22px,4vw,34px);border-radius:24px;background:#fff;box-shadow:0 1px 2px rgba(18,48,74,.05),0 24px 50px -34px rgba(18,48,74,.45)">
+      <span style="display:block;margin-bottom:22px;font:600 13px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7A5C30">Co dalej</span>
+      <ol style="list-style:none;margin:0;padding:0;display:grid;gap:0">
+        <li style="display:grid;grid-template-columns:40px 1fr;gap:16px">
+          <div style="display:grid;justify-items:center;grid-template-rows:40px 1fr"><span style="width:40px;height:40px;border-radius:50%;background:#2F6B4F;color:#fff;display:grid;place-items:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span style="border-left:2px dashed #D9CBB2;min-height:22px"></span></div>
+          <div style="display:grid;gap:4px;padding:8px 0 24px"><strong style="font:600 16px/1.3 Figtree,sans-serif;color:#12304A">Teraz · potwierdzenie na e-mail</strong><span style="font:400 15px/1.5 Figtree,sans-serif;color:#5B6672">Dostajesz potwierdzenie zamówienia i dowód płatności.</span></div>
+        </li>
+        <li style="display:grid;grid-template-columns:40px 1fr;gap:16px">
+          <div style="display:grid;justify-items:center;grid-template-rows:40px 1fr"><span style="width:40px;height:40px;border-radius:50%;background:#12304A;color:#fff;display:grid;place-items:center;font:500 18px/1 Newsreader,serif">2</span><span style="border-left:2px dashed #D9CBB2;min-height:22px"></span></div>
+          <div style="display:grid;gap:4px;padding:8px 0 24px"><strong style="font:600 16px/1.3 Figtree,sans-serif;color:#12304A">Jeśli czegoś brakuje · jedno pytanie mailem</strong><span style="font:400 15px/1.5 Figtree,sans-serif;color:#5B6672">Wtedy 24 godziny liczę od Twojej odpowiedzi.</span></div>
+        </li>
+        <li style="display:grid;grid-template-columns:40px 1fr;gap:16px">
+          <div style="display:grid;justify-items:center;grid-template-rows:40px 1fr"><span style="width:40px;height:40px;border-radius:50%;background:#12304A;color:#fff;display:grid;place-items:center;font:500 18px/1 Newsreader,serif">3</span><span style="border-left:2px dashed #D9CBB2;min-height:22px"></span></div>
+          <div style="display:grid;gap:4px;padding:8px 0 24px"><strong style="font:600 16px/1.3 Figtree,sans-serif;color:#12304A">Do {{ deadline }} · gotowy plan PDF</strong><span style="font:400 15px/1.5 Figtree,sans-serif;color:#5B6672">Z linkami do rezerwacji, Google Maps i kosztorysem.</span></div>
+        </li>
+        <li style="display:grid;grid-template-columns:40px 1fr;gap:16px">
+          <div style="display:grid;justify-items:center;grid-template-rows:40px"><span style="width:40px;height:40px;border-radius:50%;background:#BF4D33;color:#fff;display:grid;place-items:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3z"></path><path d="M10 13l4.5-4.5"></path></svg></span></div>
+          <div style="display:grid;gap:4px;padding:8px 0 0"><strong style="font:600 16px/1.3 Figtree,sans-serif;color:#12304A">Poprawki i pytania</strong><span style="font:400 15px/1.5 Figtree,sans-serif;color:#5B6672">Odpisujesz na maila z planem. W pełnym planie odpowiadam też w trakcie wyjazdu.</span></div>
+        </li>
+      </ol>
+    </div>
+    <a href="#plan" onClick="{{ openDocScope }}" style="display:flex;align-items:center;gap:18px;margin-top:20px;padding:18px 22px;border-radius:22px;background:#F1E7D6;text-decoration:none;color:#12304A" style-hover="background:#EADBC0;color:#12304A">
+      <span style="position:relative;width:46px;height:58px;border-radius:6px;background:#fff;box-shadow:0 8px 16px -10px rgba(18,48,74,.6);flex:none;display:grid;align-content:end;padding:6px"><span style="justify-self:start;padding:2px 4px;border-radius:3px;background:#BF4D33;color:#fff;font:700 8px/1 Figtree,sans-serif">PDF</span></span>
+      <span style="display:grid;gap:4px;flex:1"><strong style="font:600 17px/1.25 Figtree,sans-serif">Tak będzie wyglądał Twój plan</strong><span style="font:400 14px/1.4 Figtree,sans-serif;color:#5E4724">{{ pdfLabel }}</span></span>
+      <span style="font:600 18px/1 Figtree,sans-serif">↗</span>
+    </a>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:32px">
+      <a href="#top" onClick="{{ nav }}" style="display:inline-flex;align-items:center;min-height:54px;padding:0 26px;border-radius:999px;border:1.5px solid #12304A;color:#12304A;font:600 16px/1 Figtree,sans-serif;text-decoration:none" style-hover="background:#12304A;color:#fff">Wróć na stronę główną</a>
+    </div>
+  </main>
+</sc-if>
+
+<sc-if value="{{ isLegal }}" hint-placeholder-val="{{ false }}">
+  <main data-screen-label="Podstrona prawna" style="max-width:780px;margin:0 auto;padding:clamp(40px,6vw,80px) clamp(16px,4vw,40px) clamp(64px,8vw,112px)">
+    <a href="#top" onClick="{{ nav }}" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;font:600 15px/1 Figtree,sans-serif;text-decoration:none">← Strona główna</a>
+    <h1 style="margin:18px 0 10px;font:500 clamp(40px,6vw,60px)/1.04 Newsreader,Georgia,serif;letter-spacing:-.02em;color:#12304A">{{ legal.t }}</h1>
+    <p style="margin:0 0 40px;font:500 14px/1 Figtree,sans-serif;color:#66717C">Ostatnia aktualizacja: [data]</p>
+    <div style="display:grid;gap:28px">
+      <sc-for list="{{ legal.h }}" as="h" hint-placeholder-count="5">
+        <section style="display:grid;gap:10px;padding-bottom:28px;border-bottom:1px solid #EFE7D9">
+          <h2 style="margin:0;font:600 19px/1.3 Figtree,sans-serif;color:#12304A">{{ h }}</h2>
+          <p style="margin:0;font:400 16px/1.6 Figtree,sans-serif;color:#66717C">[Treść do uzupełnienia]</p>
+        </section>
+      </sc-for>
+    </div>
+  </main>
+</sc-if>
+
+<sc-if value="{{ isPage }}" hint-placeholder-val="{{ false }}">
+  <main data-screen-label="Podstrona">
+    <section style="background:#FBF7F0">
+      <div style="max-width:1240px;margin:0 auto;padding:clamp(32px,5vw,64px) clamp(16px,4vw,40px) clamp(48px,6vw,80px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(32px,5vw,64px);align-items:center">
+        <div style="display:grid;gap:22px;align-content:start">
+          <nav aria-label="Ścieżka nawigacji" style="display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font:500 14px/1.4 Figtree,sans-serif;color:#66717C">
+            <a href="#top" onClick="{{ nav }}" style="color:#46525E;text-decoration:none" style-hover="color:#BF4D33">Strona główna</a>
+            <sc-for list="{{ pg.crumbs }}" as="c"><span aria-hidden="true">/</span><a href="{{ c.href }}" onClick="{{ nav }}" style="color:#46525E;text-decoration:none" style-hover="color:#BF4D33">{{ c.t }}</a></sc-for>
+            <span aria-hidden="true">/</span><span aria-current="page" style="color:#12304A;font-weight:600">{{ pg.self }}</span>
+          </nav>
+          <h1 style="margin:0;font:500 clamp(40px,5.2vw,68px)/1.03 Newsreader,Georgia,serif;letter-spacing:-.022em;color:#12304A;text-wrap:balance">{{ pg.h1 }}</h1>
+          <p style="margin:0;max-width:620px;font:400 clamp(18px,1.5vw,20px)/1.6 Figtree,sans-serif;color:#2E3A46;text-wrap:pretty">{{ pg.lead }}</p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px">
+            <a href="{{ pg.ctaHref }}" onClick="{{ nav }}" style="display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:999px;background:#BF4D33;color:#FFFFFF;font:600 17px/1.2 Figtree,sans-serif;text-decoration:none;text-align:center" style-hover="background:#A8412A;color:#fff">{{ pg.ctaLabel }}<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+            <sc-if value="{{ pg.has2 }}"><a href="{{ pg.cta2H }}" onClick="{{ nav }}" style="display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;border-radius:999px;border:1.5px solid #12304A;color:#12304A;font:600 17px/1.2 Figtree,sans-serif;text-decoration:none;text-align:center" style-hover="background:#12304A;color:#fff">{{ pg.cta2L }}</a></sc-if>
+            <sc-if value="{{ pg.no2 }}"><a href="#/cennik" onClick="{{ nav }}" style="display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;border-radius:999px;border:1.5px solid #12304A;color:#12304A;font:600 17px/1.2 Figtree,sans-serif;text-decoration:none;text-align:center" style-hover="background:#12304A;color:#fff">Zobacz cennik</a></sc-if>
+          </div>
+        </div>
+        <sc-if value="{{ pg.hasImg }}">
+          <figure style="margin:0;position:relative;aspect-ratio:4/3;border-radius:28px;overflow:hidden;background-color:#2E5A6B;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.06) 0 1px,transparent 1px 14px)">
+            <sc-if value="{{ pg.imgHasSrc }}"><img src="{{ pg.imgSrc }}" alt="{{ pg.imgAlt }}" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></sc-if>
+            <sc-if value="{{ pg.imgNoSrc }}"><figcaption style="position:absolute;left:18px;right:18px;bottom:16px;font:500 11px/1.5 ui-monospace,Menlo,monospace;letter-spacing:.05em;text-transform:uppercase;color:#FFFFFF">Zdjęcie · {{ pg.imgAlt }}</figcaption></sc-if>
+          </figure>
+        </sc-if>
+      </div>
+    </section>
+    <sc-for list="{{ pg.blocks }}" as="b">
+      <section style="background:{{ b.bg }}">
+        <div style="max-width:1240px;margin:0 auto;padding:clamp(48px,6vw,80px) clamp(16px,4vw,40px);display:grid;gap:22px;align-content:start">
+          <h2 style="margin:0;max-width:820px;font:500 clamp(30px,3.6vw,44px)/1.08 Newsreader,Georgia,serif;letter-spacing:-.016em;color:#12304A;text-wrap:balance">{{ b.h2 }}</h2>
+          <sc-for list="{{ b.ps }}" as="t"><p style="margin:0;max-width:760px;font:400 17px/1.7 Figtree,sans-serif;color:#2E3A46;text-wrap:pretty">{{ t }}</p></sc-for>
+          <sc-if value="{{ b.hasTbl }}">
+            <div style="overflow-x:auto;border-radius:24px;border:1px solid #EFE4D2;background:#fff">
+              <table style="width:100%;min-width:640px;border-collapse:collapse;font:400 15px/1.45 Figtree,sans-serif;color:#1B2733">
+                <thead><tr><sc-for list="{{ b.th }}" as="x"><th scope="col" style="text-align:left;padding:16px 18px;background:#12304A;color:#FFFFFF;font:600 14px/1.3 Figtree,sans-serif">{{ x }}</th></sc-for></tr></thead>
+                <tbody><sc-for list="{{ b.rows }}" as="r"><tr><sc-for list="{{ r.cells }}" as="c"><td style="padding:14px 18px;border-top:1px solid #F0E8DA;vertical-align:top;font-weight:{{ c.fw }};color:{{ c.fg }}">{{ c.c }}</td></sc-for></tr></sc-for></tbody>
+              </table>
+            </div>
+          </sc-if>
+          <sc-if value="{{ b.hasH3 }}">
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px">
+              <sc-for list="{{ b.h3s }}" as="x">
+                <div style="display:grid;gap:10px;align-content:start;padding:24px;border-radius:22px;background:{{ b.cardBg }};border:1px solid #EFE4D2">
+                  <h3 style="margin:0;font:500 23px/1.2 Newsreader,Georgia,serif;color:#12304A">{{ x.h }}</h3>
+                  <sc-for list="{{ x.ps }}" as="t"><p style="margin:0;font:400 16px/1.6 Figtree,sans-serif;color:#2E3A46">{{ t }}</p></sc-for>
+                </div>
+              </sc-for>
+            </div>
+          </sc-if>
+          <sc-if value="{{ b.hasUl }}">
+            <ul style="list-style:none;margin:0;padding:0;display:grid;gap:12px;max-width:820px">
+              <sc-for list="{{ b.ul }}" as="t"><li style="display:flex;gap:12px;align-items:flex-start;font:400 17px/1.55 Figtree,sans-serif;color:#1B2733"><span style="width:8px;height:8px;margin-top:9px;border-radius:50%;background:#BF4D33;flex:none"></span>{{ t }}</li></sc-for>
+            </ul>
+          </sc-if>
+          <sc-if value="{{ b.hasLinks }}">
+            <div style="display:flex;flex-wrap:wrap;gap:10px">
+              <sc-for list="{{ b.links }}" as="l"><a href="{{ l.href }}" target="{{ l.target }}" onClick="{{ nav }}" style="display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;border:1.5px solid #12304A;color:#12304A;font:600 15px/1.2 Figtree,sans-serif;text-decoration:none" style-hover="background:#12304A;color:#fff">{{ l.t }} <span aria-hidden="true">→</span></a></sc-for>
+            </div>
+          </sc-if>
+        </div>
+      </section>
+    </sc-for>
+    <sc-if value="{{ pg.hasFaq }}">
+      <section style="background:#fff;border-top:1px solid #EFE7D9">
+        <div style="max-width:1240px;margin:0 auto;padding:clamp(56px,7vw,96px) clamp(16px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(32px,5vw,72px);align-items:start">
+          <div style="display:grid;gap:16px;align-content:start">
+            <h2 style="margin:0;font:500 clamp(34px,4.2vw,54px)/1.06 Newsreader,Georgia,serif;letter-spacing:-.018em;color:#12304A">{{ pg.faqH }}</h2>
+            <p style="margin:0;font:400 16px/1.55 Figtree,sans-serif;color:#5B6672;max-width:360px">Nie ma tu Twojego pytania? Napisz na <a href="mailto:kontakt@asystentwpodrozy.pl" style="font-weight:600">kontakt@asystentwpodrozy.pl</a> – odpowiem.</p>
+          </div>
+          <div style="display:grid;border-top:1px solid #EFE7D9">
+            <sc-for list="{{ pg.faq }}" as="q">
+              <div style="border-bottom:1px solid #EFE7D9">
+                <button onClick="{{ q.toggle }}" style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:16px 0;border:0;background:none;text-align:left;cursor:pointer;font:600 17px/1.35 Figtree,sans-serif;color:#12304A">
+                  {{ q.q }}
+                  <span style="width:36px;height:36px;border-radius:50%;flex:none;display:grid;place-items:center;background:{{ q.iconBg }};color:{{ q.iconFg }};font:400 22px/1 Figtree,sans-serif">{{ q.sign }}</span>
+                </button>
+                <sc-if value="{{ q.open }}"><p style="margin:0;padding:0 52px 22px 0;font:400 16px/1.6 Figtree,sans-serif;color:#46525E;text-wrap:pretty">{{ q.a }}</p></sc-if>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </section>
+    </sc-if>
+    <sc-if value="{{ pg.hasRel }}">
+      <section style="background:#FBF7F0">
+        <div style="max-width:1240px;margin:0 auto;padding:clamp(48px,6vw,72px) clamp(16px,4vw,40px);display:grid;gap:20px">
+          <h2 style="margin:0;font:500 clamp(26px,3vw,34px)/1.1 Newsreader,Georgia,serif;color:#12304A">Zobacz też</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:10px">
+            <sc-for list="{{ pg.rel }}" as="l"><a href="{{ l.href }}" target="{{ l.target }}" onClick="{{ nav }}" style="display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;border:1.5px solid #12304A;color:#12304A;font:600 15px/1.2 Figtree,sans-serif;text-decoration:none" style-hover="background:#12304A;color:#fff">{{ l.t }} <span aria-hidden="true">→</span></a></sc-for>
+          </div>
+        </div>
+      </section>
+    </sc-if>
+    <section style="background:#12304A;color:#fff">
+      <div style="max-width:1240px;margin:0 auto;padding:clamp(56px,7vw,96px) clamp(16px,4vw,40px);display:grid;justify-items:center;text-align:center;gap:20px">
+        <h2 style="margin:0;max-width:820px;font:500 clamp(34px,4.6vw,58px)/1.05 Newsreader,Georgia,serif;letter-spacing:-.02em;color:#FFFFFF;text-wrap:balance">{{ pg.endH }}</h2>
+        <p style="margin:0;max-width:560px;font:400 18px/1.6 Figtree,sans-serif;color:#FFFFFF">{{ pg.endP }}</p>
+        <a href="{{ pg.ctaHref }}" onClick="{{ nav }}" style="display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:999px;background:#BF4D33;color:#FFFFFF;font:600 17px/1.2 Figtree,sans-serif;text-decoration:none;text-align:center" style-hover="background:#A8412A;color:#fff">{{ pg.ctaLabel }}<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+      </div>
+    </section>
+  </main>
+</sc-if>
+
+<sc-if value="{{ is404 }}" hint-placeholder-val="{{ false }}">
+  <main data-screen-label="404" style="max-width:780px;margin:0 auto;padding:clamp(56px,9vw,120px) clamp(16px,4vw,40px) clamp(64px,8vw,112px);display:grid;justify-items:center;text-align:center;gap:20px">
+    <span style="font:500 clamp(72px,12vw,140px)/1 Newsreader,Georgia,serif;letter-spacing:-.04em;color:#E3D3B6">404</span>
+    <h1 style="margin:0;font:500 clamp(36px,5vw,56px)/1.05 Newsreader,Georgia,serif;letter-spacing:-.02em;color:#12304A">Nie ma takiej strony</h1>
+    <p style="margin:0;max-width:520px;font:400 18px/1.6 Figtree,sans-serif;color:#2E3A46;text-wrap:pretty">Ta strona nie istnieje albo zmieniła adres. Sprawdź, czy link jest poprawny, albo zacznij od jednej z tych stron.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:8px">
+      <sc-for list="{{ nfLinks }}" as="l"><a href="{{ l.href }}" onClick="{{ nav }}" style="display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;border:1.5px solid #12304A;color:#12304A;font:600 15px/1.2 Figtree,sans-serif;text-decoration:none" style-hover="background:#12304A;color:#fff">{{ l.t }}</a></sc-for>
+    </div>
+    <a href="#top" onClick="{{ nav }}" style="display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:999px;background:#BF4D33;color:#FFFFFF;font:600 17px/1.2 Figtree,sans-serif;text-decoration:none;text-align:center;margin-top:12px" style-hover="background:#A8412A;color:#fff">Wróć na stronę główną</a>
+  </main>
+</sc-if>
+
+<footer id="kontakt" data-screen-label="Stopka" style="background:#0C2236;color:#C9D3DC;scroll-margin-top:72px">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(56px,7vw,88px) clamp(16px,4vw,40px) 28px">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:40px 32px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.12)">
+      <div style="display:grid;gap:16px;align-content:start;grid-column:span 1">
+        <span style="display:flex;align-items:center;gap:12px"><svg width="36" height="43" viewBox="0 0 64 76" fill="none" style="flex:none"><path d="M32 72s-26-22-26-42a26 26 0 0 1 52 0c0 20-26 42-26 42z" fill="#E6D5B8"></path><path d="M18 36 C 24 22, 34 40, 44 24" stroke="#12304A" stroke-width="2.6" stroke-dasharray="3 4" stroke-linecap="round"></path><circle cx="45" cy="23" r="4.4" fill="#BF4D33"></circle></svg><span style="display:grid;gap:3px"><span style="font:700 10px/1 Figtree,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#E6D5B8">Asystent</span><span style="font:500 26px/1 Newsreader,Georgia,serif;color:#fff;white-space:nowrap"><em style="font-style:italic;color:#F4B9A6">w</em> Podróży</span></span></span>
+        <p style="margin:0;font:400 14px/1.6 Figtree,sans-serif;color:#AEBBC7">Asystent w Podróży nie jest organizatorem turystyki – przygotowuję plan, rezerwacje dokonujesz samodzielnie.</p>
+      </div>
+      <div style="display:grid;gap:12px;align-content:start;font:400 15px/1.5 Figtree,sans-serif">
+        <span style="font:600 12px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#E6D5B8;margin-bottom:4px">Kontakt</span>
+        <a href="mailto:kontakt@asystentwpodrozy.pl" style="color:#fff;text-decoration:none" style-hover="color:#E6D5B8">kontakt@asystentwpodrozy.pl</a>
+        <span>Odpowiadam pon.–pt., 9:00–18:00</span>
+      </div>
+      <div style="display:grid;gap:6px;align-content:start;font:400 15px/1.5 Figtree,sans-serif">
+        <span style="font:600 12px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#E6D5B8;margin-bottom:10px">Dane firmy</span>
+        <span>[Nazwa firmy]</span>
+        <span>[ul. Przykładowa 1, 00-000 Miasto]</span>
+        <span>NIP: [000-000-00-00]</span>
+      </div>
+      <div style="display:grid;gap:12px;align-content:start;font:400 15px/1.5 Figtree,sans-serif">
+        <span style="font:600 12px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#E6D5B8;margin-bottom:4px">Usługi</span>
+        <a href="#/cennik" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Cennik</a>
+        <a href="#/jak-to-dziala" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Jak to działa</a>
+        <a href="#/pakiety" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Pakiety</a>
+        <a href="#/przykladowy-plan" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Przykładowy plan</a>
+        <a href="#/podroz-poslubna" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Podróż poślubna</a>
+        <a href="#/vouchery" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Vouchery</a>
+        <a href="#/wyjazd-firmowy" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Wyjazd firmowy</a>
+        <a href="#/o-mnie" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">O mnie</a>
+        <a href="#/faq" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">FAQ</a>
+      </div>
+      <div style="display:grid;gap:12px;align-content:start;font:400 15px/1.5 Figtree,sans-serif">
+        <span style="font:600 12px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#E6D5B8;margin-bottom:4px">Kierunki</span>
+        <a href="#/kierunki/wlochy" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Włochy</a>
+        <a href="#/kierunki/hiszpania" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Hiszpania</a>
+        <a href="#/kierunki/portugalia" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Portugalia</a>
+        <a href="#/kierunki/madera" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Madera</a>
+        <a href="#/kierunki/grecja" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Grecja</a>
+        <a href="#/kierunki/chorwacja" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Chorwacja</a>
+        <a href="#/kierunki/wyspy-kanaryjskie" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Wyspy Kanaryjskie</a>
+        <a href="#/kierunki/islandia" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Islandia</a>
+        <a href="#/kierunki/japonia" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Japonia</a>
+        <a href="#/kierunki/tajlandia" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Tajlandia</a>
+        <a href="#/kierunki/bali" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Bali</a>
+        <a href="#/kierunki/malediwy" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Malediwy</a>
+        <a href="#/kierunki/mauritius" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Mauritius</a>
+      </div>
+      <div style="display:grid;gap:12px;align-content:start;font:400 15px/1.5 Figtree,sans-serif">
+        <span style="font:600 12px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#E6D5B8;margin-bottom:4px">Rodzaje wyjazdów</span>
+        <a href="#/rodzaje/podroz-z-dziecmi" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Podróż z dziećmi</a>
+        <a href="#/rodzaje/roadtrip" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Roadtrip</a>
+        <a href="#/rodzaje/podroz-solo" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Podróż solo</a>
+        <a href="#/rodzaje/dlugi-weekend" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Długi weekend</a>
+        <a href="#/rodzaje/tani-wyjazd" onClick="{{ nav }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Tani wyjazd</a>
+      </div>
+      <div style="display:grid;gap:12px;align-content:start;font:400 15px/1.5 Figtree,sans-serif">
+        <span style="font:600 12px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#E6D5B8;margin-bottom:4px">Informacje</span>
+        <a href="#regulamin" onClick="{{ legalRegulamin }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Regulamin</a>
+        <a href="#prywatnosc" onClick="{{ legalPrywatnosc }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Polityka prywatności</a>
+        <a href="#cookies" onClick="{{ legalCookies }}" style="color:#C9D3DC;text-decoration:none" style-hover="color:#fff">Cookies</a>
+      </div>
+      <div style="display:grid;gap:12px;align-content:start">
+        <span style="font:600 12px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#E6D5B8;margin-bottom:4px">Social media</span>
+        <div style="display:flex;gap:10px">
+          <a href="#kontakt" aria-label="Instagram" style="width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);display:grid;place-items:center;color:#fff" style-hover="background:#fff;color:#0C2236"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.3" cy="6.7" r="1" fill="currentColor"></circle></svg></a>
+          <a href="#kontakt" aria-label="TikTok" style="width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);display:grid;place-items:center;color:#fff" style-hover="background:#fff;color:#0C2236"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 3c.5 2.8 2.3 4.5 5 4.8"></path></svg></a>
+          <a href="#kontakt" aria-label="Facebook" style="width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);display:grid;place-items:center;color:#fff" style-hover="background:#fff;color:#0C2236"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4h-2.5A3.5 3.5 0 0 0 9 7.5V21M6.5 11h7"></path></svg></a>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;font:400 13px/1.5 Figtree,sans-serif;color:#8C9BA9">
+      <span>© 2026 Asystent w Podróży</span>
+      <span>Sprzedawca zwolniony z VAT</span>
+    </div>
+  </div>
+</footer>
+
+<sc-if value="{{ showFab }}" hint-placeholder-val="{{ false }}">
+  <a href="#zamow" onClick="{{ nav }}" style="position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:45;display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 22px 0 18px;border-radius:999px;background:#BF4D33;color:#fff;font:600 16px/1 Figtree,sans-serif;text-decoration:none;box-shadow:0 14px 30px -10px rgba(12,34,54,.55);animation:awpup .3s ease-out">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3z"></path><path d="M10 13l4.5-4.5"></path></svg>
+    Zamów plan
+  </a>
+</sc-if>
+
+<sc-if value="{{ docOpen }}" hint-placeholder-val="{{ false }}">
+  <div role="dialog" aria-label="{{ docTitle }}" style="position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;background:#0C2236">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px clamp(12px,3vw,28px);background:#0C2236;color:#fff">
+      <strong style="font:500 clamp(16px,2vw,20px)/1.2 Newsreader,Georgia,serif">{{ docTitle }}</strong>
+      <button onClick="{{ closeDoc }}" aria-label="Zamknij" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.4);background:transparent;color:#fff;font:600 15px/1 Figtree,sans-serif;cursor:pointer">Zamknij ✕</button>
+    </div>
+    <div style="flex:1;overflow:auto;-webkit-overflow-scrolling:touch">
+      <div style="max-width:900px;margin:0 auto">
+        <sc-if value="{{ docFull }}"><dc-import name="PlanPelny" hint-size="100%,4000px"></dc-import></sc-if>
+        <sc-if value="{{ docShort }}"><dc-import name="PlanLotNocleg" hint-size="100%,2400px"></dc-import></sc-if>
+      </div>
+    </div>
+  </div>
+</sc-if>
+
+<sc-if value="{{ cookies }}" hint-placeholder-val="{{ false }}">
+  <div role="dialog" aria-label="Pliki cookies" style="position:fixed;left:clamp(12px,2vw,24px);right:clamp(12px,2vw,24px);bottom:clamp(12px,2vw,24px);z-index:50;max-width:460px;padding:22px;border-radius:24px;background:#fff;box-shadow:0 2px 6px rgba(12,34,54,.08),0 30px 60px -20px rgba(12,34,54,.45);display:grid;gap:16px">
+    <div style="display:grid;gap:8px">
+      <strong style="font:500 22px/1.15 Newsreader,Georgia,serif;color:#12304A">Pliki cookies</strong>
+      <p style="margin:0;font:400 15px/1.5 Figtree,sans-serif;color:#46525E">Strona używa cookies niezbędnych do działania, a za Twoją zgodą także analitycznych i marketingowych. Szczegóły znajdziesz w <a href="#cookies" onClick="{{ legalCookies }}" style="font-weight:600">polityce cookies</a>.</p>
+    </div>
+    <sc-if value="{{ ckOpen }}">
+      <div style="display:grid;gap:4px;padding:6px 0;border-top:1px solid #EFE7D9;border-bottom:1px solid #EFE7D9">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px"><span style="font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Niezbędne</span><span style="font:500 13px/1 Figtree,sans-serif;color:#66717C">zawsze aktywne</span></div>
+        <button onClick="{{ toggleAn }}" style="display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;padding:0;border:0;background:none;cursor:pointer;font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Analityczne<span style="width:46px;height:28px;border-radius:99px;background:{{ sw.anBg }};position:relative;flex:none"><span style="position:absolute;top:3px;left:{{ sw.anX }};width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25)"></span></span></button>
+        <button onClick="{{ toggleMk }}" style="display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;padding:0;border:0;background:none;cursor:pointer;font:600 15px/1.2 Figtree,sans-serif;color:#1B2733">Marketingowe<span style="width:46px;height:28px;border-radius:99px;background:{{ sw.mkBg }};position:relative;flex:none"><span style="position:absolute;top:3px;left:{{ sw.mkX }};width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25)"></span></span></button>
+      </div>
+    </sc-if>
+    <div style="display:flex;flex-wrap:wrap;gap:10px">
+      <button onClick="{{ ckAll }}" style="flex:1 1 150px;min-height:50px;padding:0 18px;border-radius:999px;border:0;background:#12304A;color:#fff;font:600 15px/1 Figtree,sans-serif;cursor:pointer">Akceptuję wszystkie</button>
+      <button onClick="{{ ckNecessary }}" style="flex:1 1 130px;min-height:50px;padding:0 18px;border-radius:999px;border:1.5px solid #12304A;background:#fff;color:#12304A;font:600 15px/1 Figtree,sans-serif;cursor:pointer">{{ ckSecondLabel }}</button>
+    </div>
+    <button onClick="{{ toggleCk }}" style="justify-self:start;min-height:32px;padding:0;border:0;background:none;color:#12304A;font:600 14px/1 Figtree,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer">{{ ckToggleLabel }}</button>
+  </div>
+</sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const DEST=['Włochy','Hiszpania','Portugalia','Grecja','Chorwacja','Francja','Islandia','Turcja','Egipt','Maroko','Tajlandia','Bali','Japonia','Malediwy','Zanzibar','USA','Meksyk'];
+const TYPES=['Wakacje','City break','Podróż poślubna','Wyjazd firmowy','Rodzinny z dziećmi','Romantyczny','Solo','Ze znajomymi','Inny'];
+const LENS=['do 4 dni','5–8 dni','9–14 dni','ponad 14 dni'];
+const MONTHS=['Grudzień 2026','Styczeń 2027','Luty 2027','Marzec 2027','Kwiecień 2027','Maj 2027','Czerwiec 2027','Lipiec 2027','Sierpień 2027','Wrzesień 2027','Październik 2027'];
+const PK=[
+ {id:'check',name:'Sprawdzenie Twojego planu',sub:'masz już plan',price:79,desc:'Zweryfikuję plan, który już masz, i dam konkretne poprawki.',feats:['Analiza trasy, terminów i noclegów','Lista konkretnych poprawek','Propozycje zamienników z linkami','1 runda pytań mailowo']},
+ {id:'city',name:'City break',sub:'do 4 dni',price:349,desc:'Krótki wyjazd do miasta, zaplanowany co do godziny.',feats:['Plan dzień po dniu','Propozycje noclegów i lotów z linkami','Kosztorys','Mapa trasy','Wsparcie mailowe w trakcie podróży','1 runda poprawek']},
+ {id:'week',name:'Tydzień',sub:'5–8 dni',price:649,popular:true,desc:'Klasyczny urlop – jedno lub dwa miejsca, spokojne tempo.',feats:['Plan dzień po dniu','Propozycje noclegów i lotów z linkami','Kosztorys','Mapa trasy','Wsparcie mailowe w trakcie podróży','2 rundy poprawek']},
+ {id:'long',name:'Dłuższa podróż',sub:'9–14 dni',price:990,desc:'Objazdówka lub kilka regionów z przejazdami.',feats:['Plan dzień po dniu','Noclegi, loty i przejazdy z linkami','Kosztorys','Mapa trasy','Wsparcie mailowe w trakcie podróży','2 rundy poprawek']},
+ {id:'premium',name:'Podróż poślubna / premium',sub:'do 14 dni, dalekie kierunki',price:1290,from:true,desc:'Daleki kierunek dopracowany w szczegółach, z przesiadkami i formalnościami.',feats:['Plan dzień po dniu','Noclegi, loty i przesiadki z linkami','Kosztorys','Mapa trasy','Checklista: wizy, szczepienia, ubezpieczenie','Wsparcie mailowe w trakcie podróży','2 rundy poprawek']},
+ {id:'biz',name:'Wyjazd firmowy',sub:'wycena po formularzu, faktura',price:890,from:true,desc:'Integracja lub wyjazd zespołu. Wycenę przygotuję po formularzu.',feats:['Program dla grupy dzień po dniu','Noclegi, transport i miejsca na integrację','Kosztorys całości i na osobę','Mapa trasy','Wsparcie mailowe w trakcie wyjazdu','2 rundy poprawek','Faktura']}
+];
+const SCOPES=[
+ {id:'flight',short:'Lot + nocleg',name:'Lot + nocleg',desc:'Znajduję najlepsze połączenie lotnicze i nocleg z wybranym wyżywieniem, wysyłam linki do rezerwacji. Bez planu zwiedzania.',card:'Najlepszy lot i nocleg z linkami do rezerwacji. Bez planu zwiedzania.',icon:'M21 3 3 10.5l7 2.5 2.5 7L21 3zM10 13l4.5-4.5'},
+ {id:'tips',short:'Lot + nocleg + propozycje',name:'Lot + nocleg + propozycje na miejscu',desc:'Do lotu i noclegu dodaję transfer z lotniska, wynajem auta i listę polecanych atrakcji, restauracji i plaż. Zwiedzasz w swoim tempie.',card:'Plus transfer, auto i polecane miejsca – zwiedzasz w swoim tempie.',icon:'M12 21s-6.5-5.6-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.4-6.5 11-6.5 11zM12 12.4a2.4 2.4 0 1 0 0-4.8 2.4 2.4 0 0 0 0 4.8z'},
+ {id:'full',short:'Pełny plan',name:'Pełny plan dzień po dniu',desc:'Kompletny harmonogram każdego dnia, trasa na mapie, bilety, transport lokalny, kosztorys i wsparcie mailowe w trakcie wyjazdu.',card:'Harmonogram każdego dnia, mapa, bilety, transport i kosztorys.',icon:'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4'}
+];
+const PRICES={city:{flight:149,tips:249,full:349},week:{flight:249,tips:449,full:649},long:{flight:349,tips:690,full:990},premium:{flight:449,tips:890,full:1290}};
+const COMP=[['Lot z linkiem do rezerwacji',['flight','tips','full']],['Nocleg z wybranym wyżywieniem',['flight','tips','full']],['Kosztorys',['flight','tips','full']],['Transfer z lotniska',['tips','full']],['Wynajem auta (opcjonalnie)',['tips','full']],['Polecane atrakcje, restauracje i plaże',['tips','full']],['Harmonogram dzień po dniu',['full']],['Trasa na mapie, bilety i transport lokalny',['full']],['Wsparcie mailowe w trakcie wyjazdu',['full']]];
+const BOARD=['Bez wyżywienia','Śniadania','HB','All inclusive','Bez znaczenia'],STAY=['Hotel','Apartament','Pensjonat','Resort'],STD=['3★','4★','5★'],LOC=['Blisko plaży','W centrum'],PACE=['Spokojne','Umiarkowane','Intensywne'],INTER=['Zabytki','Natura','Plaże','Jedzenie','Nocne życie','Zakupy','Atrakcje dla dzieci'];
+const IMG=(id)=>{ const R=typeof window!=='undefined'&&window.__resources; return (R&&R['img_'+id])||('img/'+id+'.jpg'); };
+const TILES=[
+ {name:'Wakacje',type:'Wakacje',photo:'Plaża z turkusowym morzem – wakacje nad morzem',tone:'#2E5A6B',id:'clearsea'},
+ {name:'City break',type:'City break',photo:'Most Rialto nad Canal Grande w Wenecji – city break',tone:'#5B4A3A',id:'rialto'},
+ {name:'Podróż poślubna',type:'Podróż poślubna',photo:'Palmy kokosowe nad oceanem – podróż poślubna',tone:'#7A4B3E',id:'coconut'},
+ {name:'Wyjazd firmowy / integracja',type:'Wyjazd firmowy',photo:'Panorama Florencji z katedrą – wyjazd firmowy',tone:'#34493F',id:'florence'},
+ {name:'Wyjazd rodzinny z dziećmi',type:'Rodzinny z dziećmi',photo:'Kolorowe domy Manaroli nad morzem – wyjazd z dziećmi',tone:'#3C5F78',id:'manarola'},
+ {name:'Romantyczny weekend',type:'Romantyczny',photo:'Canal Grande w Wenecji – romantyczny weekend',tone:'#4A3D52',id:'venice'},
+ {name:'Podróż solo',type:'Solo',photo:'Zatoka wśród klifów – podróż solo',tone:'#3F4F5A',id:'cliffbay'},
+ {name:'Wyjazd ze znajomymi',type:'Ze znajomymi',photo:'Port w Portofino – wyjazd ze znajomymi',tone:'#2F5E5A',id:'portofino'}
+];
+const HERO=[
+ {id:'positano',place:'Positano, Włochy'},
+ {id:'scooter',place:'Rzym, Włochy'},
+ {id:'palm',place:'Tropikalna plaża'},
+ {id:'tuscany',place:'Toskania, Włochy'},
+ {id:'venicetw',place:'Wenecja, Włochy',pos:'center 40%'}
+];
+const CTA=[{id:'golden',place:'Zachód słońca nad oceanem'},{id:'sunset',place:'Zachód słońca nad oceanem'},{id:'seashore',place:'Wybrzeże'}];
+const ROUTE='M-60 640 C 240 520, 420 720, 720 540 S 1160 260, 1520 170';
+function Film(props){
+  const h=React.createElement, slides=props.slides, dur=props.dur||6000;
+  const [st,setSt]=React.useState({i:0,prev:-1,n:0}); const [paused,setPaused]=React.useState(false);
+  const go=k=>setSt(s=>({i:k,prev:s.i,n:s.n+1}));
+  const next=()=>go((st.i+1)%slides.length);
+  const ps=paused?'paused':'running';
+  const layers=slides.map((s,k)=>h('img',{key:s.id,src:IMG(s.id,2000),alt:s.place,style:{position:'absolute',inset:0,width:'100%',height:'100%',objectFit:'cover',objectPosition:s.pos||'center',opacity:k===st.i?1:0,transition:'opacity 1.6s ease',animation:(k===st.i||k===st.prev)?('awpkb '+(dur+1800)+'ms ease-out forwards'):'none',animationPlayState:ps}}));
+  const timer=h('span',{key:'t'+st.n,onAnimationEnd:next,style:{position:'absolute',width:1,height:1,opacity:0,animation:'awpbar '+dur+'ms linear forwards',animationPlayState:ps}});
+  const kids=[h('div',{key:'l',style:{position:'absolute',inset:0}},layers),timer];
+  if(props.route){
+    kids.push(h('svg',{key:'r',viewBox:'0 0 1440 800',preserveAspectRatio:'xMidYMid slice',style:{position:'absolute',inset:0,width:'100%',height:'100%',zIndex:1,pointerEvents:'none'}},
+      h('path',{d:ROUTE,fill:'none',stroke:'rgba(255,255,255,.4)',strokeWidth:1.5,strokeDasharray:'6 10'}),
+      h('circle',{cx:720,cy:540,r:5,fill:'#F4B9A6'}),
+      h('circle',{cx:1180,cy:262,r:5,fill:'#fff'}),
+      h('g',null,h('path',{d:'M18 0 L-12 -11 L-6 0 L-12 11 Z',fill:'#fff'}),h('animateMotion',{dur:'16s',repeatCount:'indefinite',rotate:'auto',path:ROUTE}))));
+  }
+  if(props.controls){
+    const pauseI=h('svg',{width:14,height:14,viewBox:'0 0 24 24',fill:'currentColor'},h('rect',{x:6,y:4,width:4,height:16,rx:1}),h('rect',{x:14,y:4,width:4,height:16,rx:1}));
+    const playI=h('svg',{width:14,height:14,viewBox:'0 0 24 24',fill:'currentColor'},h('path',{d:'M7 4l13 8-13 8z'}));
+    kids.push(h('div',{key:'c',style:{position:'absolute',top:20,right:'clamp(16px,4vw,40px)',zIndex:3,display:'flex',alignItems:'center',gap:12,padding:'8px 14px 8px 8px',borderRadius:999,background:'#0C2236',border:'1px solid #23415C',color:'#fff',font:'600 13px/1 Figtree,sans-serif'}},
+      h('button',{onClick:()=>setPaused(!paused),'aria-label':paused?'Odtwórz film':'Zatrzymaj film',style:{width:36,height:36,borderRadius:'50%',border:0,background:'#fff',color:'#12304A',display:'grid',placeItems:'center',cursor:'pointer',padding:0,flex:'none'}},paused?playI:pauseI),
+      h('div',{style:{display:'grid',gap:8,width:'min(220px,52vw)'}},
+        h('div',{style:{display:'flex',justifyContent:'space-between',gap:10}},h('span',null,slides[st.i].place),h('span',{style:{opacity:.75,fontVariantNumeric:'tabular-nums'}},'0'+(st.i+1)+' / 0'+slides.length)),
+        h('div',{style:{display:'flex',gap:4}},slides.map((s,k)=>h('button',{key:k,onClick:()=>go(k),'aria-label':s.place,style:{flex:1,height:3,border:0,padding:0,borderRadius:2,background:'rgba(255,255,255,.3)',overflow:'hidden',cursor:'pointer',position:'relative'}},
+          h('span',{key:k===st.i?'a'+st.n:'x',style:{position:'absolute',inset:0,background:'#fff',transformOrigin:'left',transform:k<st.i?'scaleX(1)':'scaleX(0)',animation:k===st.i?('awpbar '+dur+'ms linear forwards'):'none',animationPlayState:ps}})))))));
+  }
+  return h('div',{style:{position:'absolute',inset:0,overflow:'hidden'}},kids);
+}
+const REVIEWS=[
+ {q:'[UZUPEŁNIJ: treść prawdziwej opinii z Google]',who:'[UZUPEŁNIJ: imię]',trip:'[UZUPEŁNIJ: kierunek · długość wyjazdu]',photo:'Koloseum w Rzymie o poranku',tone:'#7A5A3E',id:'colosseum'},
+ {q:'[UZUPEŁNIJ: treść prawdziwej opinii z Google]',who:'[UZUPEŁNIJ: imię]',trip:'[UZUPEŁNIJ: kierunek · długość wyjazdu]',photo:'Miasteczko na wzgórzu w Toskanii',tone:'#2F5E5A',id:'village'},
+ {q:'[UZUPEŁNIJ: treść prawdziwej opinii z Google]',who:'[UZUPEŁNIJ: imię]',trip:'[UZUPEŁNIJ: kierunek · długość wyjazdu]',photo:'Tropikalna zatoka z turkusową wodą',tone:'#3E5B3A',id:'tropical'}
+];
+const FAQ=[
+ {q:'Czym różnisz się od biura podróży?',a:'Biuro sprzedaje gotowe pakiety i samo organizuje wyjazd. Ja przygotowuję indywidualny plan podróży, a rezerwacje robisz sam, bez marży pośrednika. Nie jestem organizatorem turystyki.'},
+ {q:'Czy rezerwujesz loty i hotele?',a:'Nie. Dostajesz plan z linkami do rezerwacji i rezerwujesz sam, na swoje dane. Znasz wszystkie warunki i masz kontakt bezpośrednio z przewoźnikiem i obiektem.'},
+ {q:'Ile kosztuje plan i od czego zależy cena?',a:'Od 149 do 1290 zł za cały wyjazd do 4 osób. Cena zależy od długości wyjazdu i zakresu: Lot + nocleg, Lot + nocleg + propozycje albo Pełny plan dzień po dniu.'},
+ {q:'Jak szybko dostanę plan i co, jeśli zamówię w weekend?',a:'Plan wysyłam w ciągu 24 godzin od płatności i kompletnego formularza. Jeśli muszę o coś dopytać, czas liczę od Twojej odpowiedzi. Weekendy: [UZUPEŁNIJ: zasady].'},
+ {q:'Czy mogę poprosić o poprawki?',a:'Tak. W cenie jest [UZUPEŁNIJ: liczba] rund poprawek. Wystarczy odpisać na maila z planem i napisać, co zmienić.'}
+];
+const PAY=[{id:'blik',label:'BLIK',sub:'kod z aplikacji',font:'800 19px/1 Figtree,sans-serif'},{id:'card',label:'Karta',sub:'Visa · Mastercard',font:'700 17px/1 Figtree,sans-serif'},{id:'p24',label:'Przelewy24',sub:'szybki przelew',font:'700 16px/1 Figtree,sans-serif'},{id:'apple',label:' Apple Pay',sub:'iPhone, Mac',font:'600 16px/1 Figtree,sans-serif'},{id:'google',label:'Google Pay',sub:'Android',font:'600 16px/1 Figtree,sans-serif'}];
+const LEGAL={
+ regulamin:{t:'Regulamin',h:['§1. Postanowienia ogólne','§2. Zakres usługi','§3. Zamówienie i płatność','§4. Realizacja i poprawki','§5. Odstąpienie od umowy','§6. Reklamacje']},
+ prywatnosc:{t:'Polityka prywatności',h:['Administrator danych','Zakres i cel przetwarzania','Okres przechowywania danych','Twoje prawa','Kontakt w sprawie danych']},
+ cookies:{t:'Polityka cookies',h:['Czym są pliki cookies','Jakich cookies używam','Jak zmienić zgodę']}
+};
+const fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0')+'\u00a0zł';
+const F1={dest:['Portugalia'],dateMode:'exact',from:'2027-05-14',to:'2027-05-21',len:'5–8 dni'};
+const F2={scope:'full',board:'Śniadania',stay:['Hotel'],std:'4★',loc:['W centrum'],pace:'Umiarkowane',interests:['Zabytki','Jedzenie'],type:'Wakacje',dateMode:'exact',from:'2027-05-14',to:'2027-05-21',len:'5–8 dni',adults:2,kids:0,budget:9000,city:'Warszawa',notes:'Lubimy spokojne miejsca i dobrą kuchnię.'};
+const F3={name:'Anna Kowalska',email:'anna.kowalska@gmail.com',phone:'+48 600 123 456',terms:true,start:true,privacy:true,pay:'blik'};
+const FIELDS=['otherText','unsureText','from','to','month','city','notes','name','email','phone','company','nip','addr','code'];
+const ERR_KEYS=['scope','dest','otherText','unsureText','type','from','to','month','len','city','name','email','phone','company','nip','terms','start','privacy','pay'];
+const newOrder=()=>'AWP-'+String(Date.now()).slice(-4)+'-'+Math.floor(1000+Math.random()*9000);
+
+class Component extends DCLogic {
+  state={page:null,pfaq:0,deadline:0,w:typeof window!=='undefined'?window.innerWidth:1280,y:0,inForm:false,view:'home',legal:'regulamin',menu:false,step:1,errs:{},focus:null,cookies:true,ckOpen:false,ckAn:false,ckMk:false,faq:0,pkg:null,pkgOpen:false,loading:false,code:'',codeMsg:'',codeOk:false,codeApplied:'',discount:0,order:'',
+    priceScope:'full',doc:null,f:{scope:'',board:'',stay:[],std:'',loc:[],pace:'',interests:[],dest:[],other:false,unsure:false,otherText:'',unsureText:'',type:'',dateMode:'exact',from:'',to:'',month:'',len:'',adults:2,kids:0,budget:8000,city:'',notes:'',name:'',email:'',phone:'',invoice:false,company:'',nip:'',addr:'',terms:false,start:false,privacy:false,pay:''}};
+
+  componentDidMount(){ this.onHash=()=>this.route(); window.addEventListener('hashchange',this.onHash); window.addEventListener('popstate',this.onHash); this.route(); setTimeout(()=>this.applyMeta(),300);
+    this.onResize=()=>this.setState({w:window.innerWidth});
+    this.onScroll=()=>{ if(this.raf)return; this.raf=requestAnimationFrame(()=>{ this.raf=null; const el=document.getElementById('zamow'); let inForm=false; if(el){const r=el.getBoundingClientRect(); inForm=r.top<window.innerHeight*.7&&r.bottom>window.innerHeight*.3;} this.setState({y:window.scrollY,inForm}); }); };
+    window.addEventListener('resize',this.onResize); setTimeout(()=>this.setupReveal(),30); setTimeout(()=>this.setupReveal(),800); window.addEventListener('scroll',this.onScroll,{passive:true});
+    const p=new URLSearchParams(location.search); const st={}; let f={...this.state.f};
+    let ck=null; try{ck=localStorage.getItem('awp-cookies')}catch(_){}
+    if(ck||p.get('cookies')==='0')st.cookies=false;
+    if(p.get('cookies')==='1')st.cookies=true;
+    const step=Math.min(+p.get('step')||1,3), demo=p.get('demo'), view=p.get('view');
+    if(step>1||demo==='loading'||view==='thanks')f={...f,...F1};
+    if(step>2||demo==='loading'||view==='thanks')f={...f,...F2};
+    if(step>2&&demo!=='errors'&&demo!=='focus')f={...f,...F3,terms:false,start:false,privacy:false,pay:''};
+    st.step=step;
+    if(view==='thanks'){f={...f,...F3};st.view='thanks';st.order='AWP-2611-0427';st.deadline=Date.now()+86400000;}
+    if(view&&LEGAL[view]){st.view='legal';st.legal=view;}
+    if(demo==='scope'){f={...f,...F2,scope:'flight',board:'HB',stay:['Hotel','Resort'],std:'4★',loc:['Blisko plaży'],pace:'',interests:[]};st.priceScope='flight';}
+    if(demo==='scopefull'){f={...f,...F2};}
+    if(demo==='chip')f={...f,dest:['Portugalia','Hiszpania','Maroko']};
+    if(demo==='other')f={...f,dest:['Islandia'],other:true,otherText:'Gruzja',unsure:true};
+    if(demo==='focus'){ if(step===2){f={...f,type:'Wakacje',len:'5–8 dni',from:'2027-05-14',city:'Kra'};st.focus='city';} else if(step===3){f={...f,...F2,name:'Anna',email:'anna.kow'};st.focus='email';} else {f={...f,dest:['Islandia'],other:true,otherText:'Gru',unsure:true};st.focus='otherText';} }
+    if(demo==='loading'){f={...f,...F3};st.loading=true;st.step=3;}
+    if(demo==='errors'){ if(step===3)f={...f,...F2,name:'Anna',email:'anna.kowalska@',phone:'',terms:true,start:false,privacy:false,pay:''}; }
+    st.f=f;
+    if(demo==='errors')st.errs=this.validate(step,f);
+    this.setState(st,()=>{ const at=p.get('at'); if(at)setTimeout(()=>{this.scrollTo(at,false);this.onScroll();},400); });
+  }
+  setupReveal(){
+    if(typeof IntersectionObserver==='undefined')return;
+    if(!this.io)this.io=new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ en.target.style.opacity='1'; en.target.style.transform='none'; this.io.unobserve(en.target); } }),{threshold:.1,rootMargin:'0px 0px -30px 0px'});
+    document.querySelectorAll('[data-reveal]').forEach(el=>{ if(el.dataset.rv)return; el.dataset.rv='1'; const d=+el.getAttribute('data-reveal')||0; el.style.opacity='0'; el.style.transform='translateY(26px)'; el.style.transition='opacity .9s cubic-bezier(.2,.7,.2,1) '+d+'ms, transform .9s cubic-bezier(.2,.7,.2,1) '+d+'ms'; this.io.observe(el); });
+  }
+  componentDidUpdate(pp,ps){ if(ps.view!==this.state.view||ps.step!==this.state.step||ps.page!==this.state.page)setTimeout(()=>this.setupReveal(),60); this.applyMeta(); }
+  componentWillUnmount(){ if(this.io)this.io.disconnect(); window.removeEventListener('resize',this.onResize); window.removeEventListener('scroll',this.onScroll); clearTimeout(this.t); }
+
+  suggest(f){ if(f.type==='Wyjazd firmowy')return 'biz'; if(f.type==='Podróż poślubna')return 'premium'; return {'do 4 dni':'city','5–8 dni':'week','9–14 dni':'long','ponad 14 dni':'premium'}[f.len]||'week'; }
+  pkgId(f){ return this.state.pkg||this.suggest(f); }
+
+  validate(step,f){
+    const e={};
+    if(step===1){
+      if(!f.dest.length&&!f.other&&!f.unsure)e.dest='Zaznacz przynajmniej jeden kierunek albo wybierz „Nie wiem – zaproponuj mi”.';
+      if(f.other&&!f.otherText.trim())e.otherText='Wpisz kraj, region lub miasto, do którego chcesz pojechać.';
+      if(f.unsure&&!f.unsureText.trim())e.unsureText='Napisz kilka słów, czego szukasz – na tej podstawie zaproponuję kierunki.';
+      if(f.dateMode==='exact'){ if(!f.from)e.from='Podaj datę wylotu albo przełącz na „Elastyczne daty”.'; if(f.from&&f.to&&f.to<f.from)e.to='Data powrotu musi być późniejsza niż data wylotu.'; }
+      else if(!f.month)e.month='Wybierz przybliżony miesiąc wyjazdu.';
+      if(!f.len)e.len='Wybierz, ile dni trwa wyjazd.';
+    }
+    if(step===2){
+      if(!f.type)e.type='Wybierz rodzaj wyjazdu – dzięki temu dobiorę tempo i noclegi.';
+      if(!f.scope)e.scope='Wybierz zakres planu – od niego zależy cena.';
+      if(!f.city.trim())e.city='Wpisz miasto, z którego chcesz wylecieć, np. Warszawa.';
+    }
+    if(step===3){
+      if(!f.name.trim())e.name='Podaj imię – tak będę się do Ciebie zwracać w mailu.';
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.email))e.email='Sprawdź adres e-mail – na niego wyślę plan PDF.';
+      if(f.phone.replace(/\D/g,'').length<9)e.phone='Podaj numer telefonu – co najmniej 9 cyfr.';
+      if(f.invoice){ if(!f.company.trim())e.company='Podaj nazwę firmy do faktury.'; if(f.nip.replace(/\D/g,'').length!==10)e.nip='NIP ma 10 cyfr – sprawdź, czy żadnej nie brakuje.'; }
+      if(!f.terms)e.terms='Zaakceptuj Regulamin, żeby złożyć zamówienie.';
+      if(!f.start)e.start='Zaznacz tę zgodę, żeby praca nad planem ruszyła od razu. Bez niej mogę zacząć dopiero po 14 dniach.';
+      if(!f.privacy)e.privacy='Potwierdź, że znasz Politykę prywatności.';
+      if(this.pkgId(f)!=='biz'&&!f.pay)e.pay='Wybierz metodę płatności.';
+    }
+    return e;
+  }
+
+  route(){
+    const hs=location.hash||''; let slug=null;
+    if(hs.indexOf('#/')===0)slug=decodeURIComponent(hs.slice(2)).replace(/\/$/,'');
+    else { const q=new URLSearchParams(location.search).get('p'); if(q)slug=q; }
+    if(slug===null){ if(this.state.view==='page'||this.state.view==='404')this.setState({view:'home'},()=>this.applyMeta()); else this.applyMeta(); return; }
+    const P=window.AWP_PAGES;
+    if(!P){ this._rt=(this._rt||0)+1; if(this._rt<80)setTimeout(()=>this.route(),100); return; }
+    this.setState({view:P[slug]?'page':'404',page:slug,pfaq:0,menu:false},()=>{ window.scrollTo(0,0); this.applyMeta(); [120,600].forEach(t=>setTimeout(()=>this.applyMeta(),t)); });
+  }
+  openPage(slug){ try{history.pushState(null,'','#/'+slug);}catch(_){location.hash='/'+slug;} this.route(); }
+  clearHash(){ if((location.hash||'').indexOf('#/')===0){ try{history.pushState(null,'',location.pathname+location.search);}catch(_){} } }
+  applyMeta(){
+    const s=this.state; const H=window.AWP_HOME_META||{t:'Indywidualny plan podróży w 24 h | Asystent w Podróży',d:''}; let m=H;
+    if(s.view==='page'){ const P=(window.AWP_PAGES||{})[s.page]; if(P)m=P; }
+    else if(s.view==='404')m={t:'Nie ma takiej strony (404) | Asystent w Podróży',d:'Ta strona nie istnieje albo zmieniła adres. Sprawdź cennik, przykładowy plan lub kierunki i zamów indywidualny plan podróży w 24 h.'};
+    else if(s.view==='thanks')m={t:'Płatność przyjęta | Asystent w Podróży',d:H.d};
+    else if(s.view==='legal')m={t:LEGAL[s.legal].t+' | Asystent w Podróży',d:H.d};
+    if(document.title!==m.t)document.title=m.t;
+    let el=document.head.querySelector('meta[name="description"][data-awp]'); if(!el){ document.head.querySelectorAll('meta[name="description"]').forEach(x=>x.remove()); el=document.createElement('meta'); el.setAttribute('name','description'); el.setAttribute('data-awp','1'); document.head.appendChild(el); }
+    if(el.getAttribute('content')!==(m.d||''))el.setAttribute('content',m.d||'');
+  }
+  pageVals(s){
+    const P=s.view==='page'?(window.AWP_PAGES||{})[s.page]:null;
+    const lk=a=>({t:a[0],href:a[1],target:a[1].charAt(0)==='#'?'_self':'_blank'});
+    if(!P)return {crumbs:[],blocks:[],faq:[],rel:[]};
+    const img=P.img||null, cta=P.cta||[], c2=P.cta2||[];
+    return { h1:P.h1, lead:P.lead, self:P.self, crumbs:(P.crumb||[]).map(c=>({t:c[0],href:c[1]})),
+      ctaLabel:cta[0]||'Wybierz pakiet i zamów plan', ctaHref:cta[1]||'#zamow', has2:!!P.cta2, no2:!P.cta2, cta2L:c2[0]||'', cta2H:c2[1]||'',
+      hasImg:!!img, imgHasSrc:!!(img&&img.id), imgNoSrc:!!(img&&!img.id), imgSrc:img&&img.id?IMG(img.id):'', imgAlt:img?img.alt:'',
+      blocks:(P.b||[]).map((b,i)=>({ h2:b.h2, bg:i%2?'#FBF7F0':'#fff', cardBg:i%2?'#fff':'#FBF7F0', ps:b.p||[],
+        h3s:(b.h3||[]).map(x=>({h:x.h,ps:x.p||[]})), hasH3:!!(b.h3&&b.h3.length), ul:b.ul||[], hasUl:!!(b.ul&&b.ul.length),
+        hasTbl:!!b.tbl, th:b.tbl?b.tbl.h:[], rows:b.tbl?b.tbl.r.map(r=>({cells:r.map((c,ci)=>({c,fw:ci===0?'600':'400',fg:ci===0?'#12304A':'#1B2733'}))})):[],
+        links:(b.links||[]).map(lk), hasLinks:!!(b.links&&b.links.length) })),
+      hasFaq:!!(P.faq&&P.faq.length), faqH:s.page==='faq'?'Wszystkie pytania i odpowiedzi':'Najczęstsze pytania',
+      faq:(P.faq||[]).map((q,i)=>({q:q[0],a:q[1],open:s.pfaq===i,sign:s.pfaq===i?'−':'+',iconBg:s.pfaq===i?'#12304A':'#F3ECE0',iconFg:s.pfaq===i?'#fff':'#12304A',toggle:()=>this.setState({pfaq:s.pfaq===i?-1:i})})),
+      rel:(P.rel||[]).map(lk), hasRel:!!(P.rel&&P.rel.length),
+      endH:(P.end&&P.end.h)||'Gotowy plan w 24 godziny',
+      endP:(P.end&&P.end.p)||'Wybierz pakiet i wypełnij formularz – to ok. 5 minut. Plan PDF z linkami wysyłam w ciągu 24 godzin od płatności.' };
+  }
+
+  scrollTo(id,smooth=true){ if(id==='top'){window.scrollTo({top:0,behavior:smooth?'smooth':'auto'});return;} const el=document.getElementById(id); if(!el)return; const top=el.getBoundingClientRect().top+window.scrollY-(id==='formularz'||id==='podsumowanie'?90:72); window.scrollTo({top:Math.max(0,top),behavior:smooth?'smooth':'auto'}); }
+  go(id){ this.clearHash(); setTimeout(()=>this.applyMeta(),50); this.setState({view:'home',menu:false},()=>setTimeout(()=>this.scrollTo(id),30)); }
+  set(k,v){ this.setState(s=>{ const errs={...s.errs}; delete errs[k]; if(k==='dest'||k==='other'||k==='unsure')delete errs.dest; return {f:{...s.f,[k]:v},errs}; }); }
+  toggleDest(d){ const cur=this.state.f.dest; this.set('dest',cur.includes(d)?cur.filter(x=>x!==d):[...cur,d]); }
+  saveCk(){ try{localStorage.setItem('awp-cookies',JSON.stringify({an:this.state.ckAn,mk:this.state.ckMk}))}catch(_){} }
+
+  renderVals(){
+    const s=this.state,f=s.f,e=s.errs;
+    const isMobile=s.w<1080;
+    const chip=(on,label,toggle,dashed)=>({label,on,toggle,bg:on?'#12304A':(dashed?'#FBF7F0':'#fff'),fg:on?'#fff':'#1B2733',bd:on?'#12304A':(dashed?'#B9A88C':'#DED3C1'),bs:dashed&&!on?'dashed':'solid'});
+    const on={},fo={},fb={},fs={};
+    FIELDS.forEach(k=>{ on[k]=ev=>this.set(k,ev.target.value); fo[k]=()=>this.setState({focus:k}); const er=!!e[k], fc=s.focus===k; fb[k]=er?'#B3261E':fc?'#12304A':'#DED3C1'; fs[k]=fc?(er?'0 0 0 4px rgba(179,38,30,.14)':'0 0 0 4px rgba(18,48,74,.14)'):'none'; });
+    on.budget=ev=>this.set('budget',+ev.target.value);
+    const has={},err={}; ERR_KEYS.forEach(k=>{has[k]=!!e[k];err[k]=e[k]||'';});
+    const pid=this.pkgId(f); const sc=f.scope||'full'; const ps=s.priceScope||'full'; const scopeObj=SCOPES.find(x=>x.id===sc);
+    const priceIn=(p,k)=>PRICES[p.id]?PRICES[p.id][k]:p.price;
+    const P0=PK.find(x=>x.id===pid); const P={...P0,price:priceIn(P0,sc)};
+    const multi=(k,v)=>{ const a=f[k]; this.set(k,a.includes(v)?a.filter(x=>x!==v):[...a,v]); };
+    const priceLabel=p=>(p.from?'od ':'')+fmt(p.price);
+    const pkg={...P,priceLabel:priceLabel(P)};
+    const disc=Math.round(P.price*s.discount); const total=P.price-disc; const isBiz=pid==='biz';
+    const destList=[...f.dest,...(f.other&&f.otherText.trim()?[f.otherText.trim()]:[]),...(f.unsure?['do zaproponowania']:[])];
+    const box=(v,er)=>({bg:v?'#12304A':'#fff',bd:v?'#12304A':(er?'#B3261E':'#B9A88C')});
+    const people=f.adults+f.kids;
+    const nav=ev=>{ const h=ev.currentTarget.getAttribute('href'); if(!h||h[0]!=='#')return; ev.preventDefault();
+      if(h.indexOf('#/')===0)return this.openPage(h.slice(2));
+      if(h==='#plan-pelny')return this.setState({doc:'full'});
+      if(h==='#plan-lot-nocleg')return this.setState({doc:'short'});
+      if(h==='#regulamin'||h==='#prywatnosc'||h==='#cookies'){ this.clearHash(); return this.setState({view:'legal',legal:h.slice(1),menu:false},()=>window.scrollTo(0,0)); }
+      if(h.indexOf('#zamow/')===0){ const pr=h.slice(7).split('/'); const pk=pr[0]||null, sc=pr[1]||null; this.setState(st=>({pkg:pk,pkgOpen:false,priceScope:sc||st.priceScope,f:sc?{...st.f,scope:sc}:(pk==='biz'?{...st.f,type:'Wyjazd firmowy'}:st.f)})); return this.go('formularz'); }
+      this.go(h.slice(1)); };
+    const legalOpen=k=>ev=>{ ev.preventDefault(); this.clearHash(); this.setState({view:'legal',legal:k,menu:false},()=>window.scrollTo(0,0)); };
+    return {
+      isMobile,isDesktop:!isMobile,menuOpen:isMobile&&s.menu,
+      menuIcon:s.menu?'M6 6l12 12M18 6 6 18':'M4 7h16M4 12h16M4 17h16',
+      toggleMenu:()=>this.setState({menu:!s.menu}),
+      nav,
+      isHome:s.view==='home',isThanks:s.view==='thanks',isLegal:s.view==='legal',isPage:s.view==='page',is404:s.view==='404',
+      pg:this.pageVals(s),
+      nfLinks:[['Cennik','#/cennik'],['Jak to działa','#/jak-to-dziala'],['Przykładowy plan','#/przykladowy-plan'],['Kierunki','#/kierunki'],['FAQ','#/faq']].map(a=>({t:a[0],href:a[1]})),
+      deadline:new Date(s.deadline||Date.now()+86400000).toLocaleString('pl-PL',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}),
+      thanksLead:this.pkgId(f)==='biz'?'Wycenę i zakres wyślę na':'Plan PDF z klikalnymi linkami wyślę na',
+      legal:LEGAL[s.legal],
+      legalRegulamin:legalOpen('regulamin'),legalPrywatnosc:legalOpen('prywatnosc'),legalCookies:legalOpen('cookies'),
+      heroOverlay:isMobile?'linear-gradient(180deg,rgba(18,48,74,.74) 0%,rgba(18,48,74,.8) 45%,rgba(18,48,74,.9) 100%)':'linear-gradient(90deg,rgba(18,48,74,.85) 0%,rgba(18,48,74,.75) 60%,rgba(18,48,74,.35) 100%)',
+      heroFilm:this.heroEl||(this.heroEl=React.createElement(Film,{slides:HERO,dur:6000,controls:true,route:true})),
+      ctaFilm:this.ctaEl||(this.ctaEl=React.createElement(Film,{slides:CTA,dur:7000})),
+      tiles:TILES.map((t,k)=>({...t,img:IMG(t.id,900),delay:(k%4)*90,pick:()=>{ this.set('type',t.type); this.go('formularz'); }})),
+      pkgs:PK.map((p,k)=>{ const pop=!!p.popular; return {...p,delay:(k%3)*90,popular:pop,priceLabel:priceLabel(p),bg:pop?'#12304A':'#FBF7F0',fg:pop?'#fff':'#12304A',mut:pop?'#C9D3DC':'#5B6672',bd:pop?'#12304A':'#EFE4D2',line:pop?'rgba(255,255,255,.16)':'#E6DAC6',check:pop?'#E6D5B8':'#2F6B4F',sh:pop?'0 30px 60px -30px rgba(18,48,74,.7)':'none',btnBg:pop?'#BF4D33':'transparent',btnFg:pop?'#fff':'#12304A',btnBd:pop?'#BF4D33':'#12304A',cta:p.id==='biz'?'Poproś o wycenę':'Wybieram',choose:()=>{ this.setState({pkg:p.id,pkgOpen:false}); this.go('formularz'); }}; }),
+      scope:SCOPES.find(x=>x.id===ps),
+      scopeTabs:SCOPES.map(t=>{ const on=t.id===ps; return {...t,bg:on?'#fff':'transparent',fg:on?'#12304A':'#5B6672',sh:on?'0 4px 14px -4px rgba(18,48,74,.3)':'none',colHead:on?'#12304A':'transparent',colHeadFg:on?'#fff':'#5B6672',pick:()=>this.setState(st=>({priceScope:t.id,f:{...st.f,scope:t.id}}))}; }),
+      colBg:{flight:ps==='flight'?'#F3F7F4':'transparent',tips:ps==='tips'?'#F3F7F4':'transparent',full:ps==='full'?'#F3F7F4':'transparent'},
+      compRows:COMP.map(([label,set])=>({label,cells:['flight','tips','full'].map(id=>({yes:set.includes(id),no:!set.includes(id),color:id===ps?'#2F6B4F':'#8FAE9C',bg:id===ps?'#F3F7F4':'transparent'}))})),
+      lenCards:PK.filter(p=>PRICES[p.id]).map((p,k)=>{ const pop=!!p.popular; return {...p,delay:k*80,popular:pop,priceLabel:priceLabel({...p,price:priceIn(p,ps)}),bg:pop?'#12304A':'#FBF7F0',fg:pop?'#fff':'#12304A',mut:pop?'#C9D3DC':'#5B6672',bd:pop?'#12304A':'#EFE4D2',line:pop?'rgba(255,255,255,.16)':'#E6DAC6',sh:pop?'0 30px 60px -30px rgba(18,48,74,.7)':'none',btnBg:pop?'#BF4D33':'transparent',btnFg:pop?'#fff':'#12304A',btnBd:pop?'#BF4D33':'#12304A',choose:()=>{ this.setState(st=>({pkg:p.id,pkgOpen:false,f:{...st.f,scope:ps}})); this.go('formularz'); }}; }),
+      otherPkgs:PK.filter(p=>!PRICES[p.id]).map((p,k)=>({...p,delay:k*90,priceLabel:priceLabel(p),cta:p.id==='biz'?'Poproś o wycenę':'Wybieram',choose:()=>{ this.setState({pkg:p.id,pkgOpen:false}); this.go('formularz'); }})),
+      pickFlightScope:ev=>{ ev.preventDefault(); this.setState(st=>({priceScope:'flight',f:{...st.f,scope:'flight'}})); this.go('cennik'); },
+      scopeCards:SCOPES.map(c=>{ const on=f.scope===c.id; return {...c,desc:c.card,on,price:'od '+fmt(PRICES.city[c.id]),bw:on?'2px':'1.5px',bd:on?'#12304A':(e.scope?'#E7B2AD':'#DED3C1'),bg:on?'#F3F6F8':'#fff',iconBg:on?'#12304A':'#F1E7D6',iconFg:on?'#fff':'#12304A',pick:()=>{ this.set('scope',c.id); this.setState({priceScope:c.id}); }}; }),
+      showStay:!!f.scope,showFull:f.scope==='full',
+      boardChips:BOARD.map(v=>chip(f.board===v,v,()=>this.set('board',v))),
+      stayChips:STAY.map(v=>chip(f.stay.includes(v),v,()=>multi('stay',v))),
+      stdChips:STD.map(v=>chip(f.std===v,v,()=>this.set('std',v))),
+      locChips:LOC.map(v=>chip(f.loc.includes(v),v,()=>multi('loc',v))),
+      paceChips:PACE.map(v=>chip(f.pace===v,v,()=>this.set('pace',v))),
+      interestChips:INTER.map(v=>chip(f.interests.includes(v),v,()=>multi('interests',v))),
+      pkgSubFull:PRICES[pid]?P.sub+' · '+scopeObj.name:P.sub,
+      pdfLabel:f.scope==='flight'?'Zobacz przykład planu w wariancie „Lot + nocleg”':'Pobierz przykładowy plan (PDF) – pełny plan dzień po dniu',
+      tab:(()=>{ const iw=Math.max(260,Math.min(470,s.w-80)); const ih=Math.round(iw*1.3); return {iw:iw+'px',ih:ih+'px',k:(iw/860).toFixed(4)}; })(),
+      openDocFull:ev=>{ ev.preventDefault(); this.setState({doc:'full'}); },openDocShort:ev=>{ ev.preventDefault(); this.setState({doc:'short'}); },openDocScope:ev=>{ ev.preventDefault(); this.setState({doc:f.scope==='flight'?'short':'full'}); },closeDoc:()=>this.setState({doc:null}),
+      docFull:s.doc==='full',docShort:s.doc==='short',docOpen:!!s.doc,docTitle:s.doc==='short'?'Przykładowy plan · Lot + nocleg':'Przykładowy plan · Pełny plan dzień po dniu',
+      reviews:REVIEWS.map((r,k)=>({...r,img:IMG(r.id,900),delay:k*120})),
+      faqItems:FAQ.map((x,i)=>({...x,open:s.faq===i,sign:s.faq===i?'−':'+',iconBg:s.faq===i?'#12304A':'#F3ECE0',iconFg:s.faq===i?'#fff':'#12304A',toggle:()=>this.setState({faq:s.faq===i?-1:i})})),
+      step:s.step,isStep1:s.step===1,isStep2:s.step===2,isStep3:s.step===3,canBack:s.step>1,notLast:s.step<3,
+      stepHint:['Kierunek i termin','Wy i Wasz styl','Pakiet, podsumowanie i zgody'][s.step-1],
+      stepsUI:[1,2,3].map(n=>({n,label:['Kierunek i termin','Wy i Wasz styl','Pakiet i zgody'][n-1],bar:n<=s.step?'#12304A':'#E6DDCC',fg:n<=s.step?'#12304A':'#66717C',dotBg:n<s.step?'#2F6B4F':n===s.step?'#12304A':'#EFE7D9',dotFg:n<=s.step?'#fff':'#5B6672',dotTxt:n<s.step?'✓':String(n)})),
+      f,on,fo,fb,fs,has,err,blur:()=>this.setState({focus:null}),
+      destChips:DEST.map(d=>chip(f.dest.includes(d),d,()=>this.toggleDest(d))),
+      specialChips:[chip(f.other,'Inny – wpiszę sam',()=>this.set('other',!f.other),true),chip(f.unsure,'Nie wiem – zaproponuj mi',()=>this.set('unsure',!f.unsure),true)],
+      typeChips:TYPES.map(t=>chip(f.type===t,t,()=>this.set('type',t))),
+      lenChips:LENS.map(l=>chip(f.len===l,l,()=>this.set('len',l))),
+      isExact:f.dateMode==='exact',isFlex:f.dateMode==='flex',
+      seg:{exactBg:f.dateMode==='exact'?'#fff':'transparent',exactFg:f.dateMode==='exact'?'#12304A':'#5B6672',exactSh:f.dateMode==='exact'?'0 2px 8px -2px rgba(18,48,74,.25)':'none',flexBg:f.dateMode==='flex'?'#fff':'transparent',flexFg:f.dateMode==='flex'?'#12304A':'#5B6672',flexSh:f.dateMode==='flex'?'0 2px 8px -2px rgba(18,48,74,.25)':'none'},
+      setExact:()=>this.set('dateMode','exact'),setFlex:()=>this.set('dateMode','flex'),
+      months:MONTHS,
+      incA:()=>this.set('adults',Math.min(12,f.adults+1)),decA:()=>this.set('adults',Math.max(1,f.adults-1)),
+      incK:()=>this.set('kids',Math.min(10,f.kids+1)),decK:()=>this.set('kids',Math.max(0,f.kids-1)),
+      overFour:people>4,
+      budgetLabel:f.budget>=40000?'40 000+ zł':'ok. '+fmt(f.budget),
+      destSummary:destList.length?destList.join(', '):'—',
+      peopleSummary:f.adults+(f.adults===1?' dorosły':' dorosłych')+(f.kids?' + '+f.kids+(f.kids===1?' dziecko':' dzieci'):''),
+      pkg,pkgOpen:s.pkgOpen,
+      pkgKicker:s.pkg?'Wybrany pakiet':'Proponuję na podstawie Twoich odpowiedzi',
+      pkgToggleLabel:s.pkgOpen?'Zwiń':'Zmień',
+      togglePkg:()=>this.setState({pkgOpen:!s.pkgOpen}),
+      pkgRows:PK.map(p=>{ const sel=p.id===pid; return {...p,priceLabel:priceLabel({...p,price:priceIn(p,sc)}),bd:sel?'#12304A':'#E6DDCC',bg:sel?'#F3F6F8':'#fff',ring:sel?'#12304A':'#B9A88C',dot:sel?'#12304A':'transparent',choose:()=>this.setState({pkg:p.id,pkgOpen:false})}; }),
+      inv:box(f.invoice,false),toggleInvoice:()=>this.set('invoice',!f.invoice),
+      cons:{terms:{...box(f.terms,e.terms),toggle:()=>this.set('terms',!f.terms)},start:{...box(f.start,e.start),toggle:()=>this.set('start',!f.start)},privacy:{...box(f.privacy,e.privacy),toggle:()=>this.set('privacy',!f.privacy)}},
+      code:s.code,onCode:ev=>this.setState({code:ev.target.value,codeMsg:''}),
+      applyCode:()=>{ const c=s.code.trim().toUpperCase(); if(!c)return this.setState({codeMsg:'Wpisz kod rabatowy lub numer vouchera.',codeOk:false,discount:0}); if(c==='PODROZ10')this.setState({codeMsg:'Kod przyjęty – rabat 10%.',codeOk:true,discount:.1,codeApplied:c}); else this.setState({codeMsg:'Nie znalazłem takiego kodu. Sprawdź pisownię.',codeOk:false,discount:0}); },
+      hasCodeMsg:!!s.codeMsg,codeMsg:s.codeMsg,codeColor:s.codeOk?'#2F6B4F':'#B3261E',codeApplied:s.codeApplied,
+      hasDiscount:disc>0,discountLabel:'−'+fmt(disc),
+      needsPay:!isBiz,needsPayBar:s.step===3&&!isBiz,
+      payTiles:PAY.map(m=>{ const sel=f.pay===m.id; return {...m,bw:sel?'2px':'1.5px',bd:sel?'#12304A':(e.pay?'#E7B2AD':'#E6DDCC'),bg:sel?'#F3F6F8':'#fff',choose:()=>this.set('pay',m.id)}; }),
+      totalLabelTitle:isBiz?'Wycena':'Do zapłaty',
+      totalLabel:isBiz?'od '+fmt(total):fmt(total),
+      summaryNote:isBiz?'Wycenę i fakturę wyślę po zapoznaniu się z formularzem. Płacisz dopiero po akceptacji.':(P.from?'Cena za cały wyjazd. Jeśli trasa będzie wymagała więcej pracy, napiszę przed startem – nic nie dopłacasz bez Twojej zgody. Sprzedawca zwolniony z VAT.':'Cena za cały wyjazd (do 4 osób). Jedna płatność, bez ukrytych kosztów. Sprzedawca zwolniony z VAT.'),
+      loading:s.loading,payBg:s.loading?'#C98270':'#BF4D33',
+      payLabel:s.loading?'Przetwarzam płatność…':(isBiz?'Wyślij zgłoszenie do wyceny':'Zapłać i wyślij zgłoszenie'),
+      pay:()=>{ if(s.loading)return; const errs=this.validate(3,f); if(Object.keys(errs).length){ this.setState({errs}); return; } this.setState({loading:true,errs:{}}); this.t=setTimeout(()=>{ this.setState({loading:false,view:'thanks',order:newOrder(),deadline:Date.now()+86400000}); window.scrollTo(0,0); },isBiz?900:2400); },
+      next:()=>{ const errs=this.validate(s.step,f); if(Object.keys(errs).length){ this.setState({errs}); return; } const st={step:s.step+1,errs:{},focus:null}; if(s.step===2&&f.type==='Wyjazd firmowy')st.f={...f,invoice:true}; this.setState(st,()=>this.scrollTo('formularz')); },
+      back:()=>this.setState({step:Math.max(1,s.step-1),errs:{}},()=>this.scrollTo('formularz')),
+      spinnerSm:React.createElement('span',{style:{width:18,height:18,border:'2.5px solid rgba(255,255,255,.4)',borderTopColor:'#fff',borderRadius:'50%',display:'inline-block',animation:'awpspin .8s linear infinite'}}),
+      spinnerLg:React.createElement('span',{style:{width:52,height:52,border:'4px solid #E6DDCC',borderTopColor:'#12304A',borderRadius:'50%',display:'inline-block',animation:'awpspin .9s linear infinite'}}),
+      order:s.order,
+      thanksTitle:isBiz?'Zgłoszenie przyjęte – wycenę dostaniesz do '+new Date(s.deadline||Date.now()+86400000).toLocaleString('pl-PL',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}):'Płatność przyjęta – plan dostaniesz do '+new Date(s.deadline||Date.now()+86400000).toLocaleString('pl-PL',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}),
+      thanksAmountLabel:isBiz?'Wycena':'Zapłacono',
+      showFab:isMobile&&s.view==='home'&&s.y>560&&!s.inForm&&!s.cookies&&!s.menu,
+      cookies:s.cookies,ckOpen:s.ckOpen,
+      sw:{anBg:s.ckAn?'#12304A':'#D5CCBD',anX:s.ckAn?'21px':'3px',mkBg:s.ckMk?'#12304A':'#D5CCBD',mkX:s.ckMk?'21px':'3px'},
+      toggleAn:()=>this.setState({ckAn:!s.ckAn}),toggleMk:()=>this.setState({ckMk:!s.ckMk}),
+      toggleCk:()=>this.setState({ckOpen:!s.ckOpen}),
+      ckToggleLabel:s.ckOpen?'Ukryj ustawienia':'Ustawienia',
+      ckSecondLabel:s.ckOpen?'Zapisz wybór':'Tylko niezbędne',
+      ckAll:()=>this.setState({cookies:false,ckAn:true,ckMk:true},()=>this.saveCk()),
+      ckNecessary:()=>this.setState({cookies:false},()=>this.saveCk())
+    };
+  }
+}
+</script>
+</body>
+</html>

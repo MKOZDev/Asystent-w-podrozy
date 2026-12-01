@@ -1,4 +1,5 @@
-import type { SVGProps } from "react";
+import type { ReactElement, SVGProps } from "react";
+import type { SocialId } from "@/lib/site";
 
 type IconProps = SVGProps<SVGSVGElement> & { size?: number };
 
@@ -121,4 +122,15 @@ export function FacebookIcon(props: IconProps) {
       <path d="M15 4h-2.5A3.5 3.5 0 0 0 9 7.5V21M6.5 11h7" />
     </svg>
   );
+}
+
+const socialIconComponents = {
+  instagram: InstagramIcon,
+  tiktok: TikTokIcon,
+  facebook: FacebookIcon,
+} satisfies Record<SocialId, (props: IconProps) => ReactElement>;
+
+export function SocialIcon({ id, ...props }: IconProps & { id: SocialId }) {
+  const Icon = socialIconComponents[id];
+  return <Icon {...props} />;
 }

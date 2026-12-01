@@ -74,3 +74,40 @@
 - Nowe tokeny: `text-h2-related`, `text-h1-legal`, `text-h1-404`, `text-display-404`, `color-teal-700` (tło placeholdera zdjęcia z projektu).
 - Opisy meta stron prawnych napisane na nowo (w projekcie = opis strony głównej) – zatwierdzone.
 - Testy: 117 jednostkowych (nowe: unikalność title/description, linki wewnętrzne do istniejących stron, ≥ 2 linki przychodzące, jeden H1 i brak przeskoków poziomów nagłówków na każdej z 33 podstron + prawne + 404, sitemap, robots, metadane, JSON-LD).
+
+## Menu mobilne – przebudowa (2026-12-01, gałąź `feat/etap-03-podstrony-seo`)
+
+- Pełnoekranowy panel `bg-navy-950` otwierany `clip-path: circle()` od burgera (500 ms, `--ease-menu`), zamykany odwrotnie; maszyna stanów `idle → entering → open → closing` w `SiteHeader`, koniec zamykania z `transitionend` (fallback 800 ms).
+- Burger 44×44 z trzema kreskami: najpierw przesunięcie, potem obrót w X (przy zamykaniu odwrotnie), tylko transform/opacity; przycisk nad panelem (`z-40` vs `z-30`).
+- Pozycje numerowane 01–06, `font-serif` `text-menu` (34 px), kaskada 200 ms + 60 ms × indeks (utility `stagger-*` + `menu-stagger-delay` w `globals.css`), na końcu CTA „Zamów plan”, e-mail i social media (przekazywane z `SiteShell` – `siteConfig` jest serwerowy). Akcent na granacie: `coral-300` (`coral-600` ma tylko ~3,3:1).
+- Kliknięcie pozycji: najpierw pełne zamknięcie, potem `scrollIntoView` + `pushState` (na podstronach `router.push`).
+- Dostępność: panel zawsze w DOM (`hidden` + `inert`), focus trap burger ↔ panel, Esc, blokada scrolla, fokus wraca na burger; reduced-motion: bez clip-path i kaskady, fade 150 ms.
+- Nowe tokeny: `--ease-menu`, `--duration-menu*`, `--delay-menu-*`, `text-menu`, `--menu-clip-*`. Ikony social we wspólnym `SocialIcon` (stopka też z niego korzysta). Usunięte tło (backdrop) starego drawera.
+
+## Zdjęcia zamiast placeholderów (2026-12-01, gałąź `feat/etap-03-podstrony-seo`)
+
+- 15 uszkodzonych plików z `public/img/` (ucięte do 196 608 B) usuniętych i zastąpionych zdjęciami z Unsplash (Unsplash License, bez Unsplash+); `design/img/` bez zmian.
+- Nowe pliki o opisowych nazwach, przycięte do proporcji z projektu (JPEG q80, mozjpeg): hero i CTA strony głównej 3:2 2400×1600 (`hero-*`, `cta-*`), kafelki rodzajów wyjazdów 3:4 1200×1600 (`trip-*`), hero podstron 4:3 1600×1200 (`destination-*`, `page-*`).
+- 11 landingów kierunków dostało zdjęcia dopasowane do treści (Alhambra, tramwaj w Lizbonie, lewada na Maderze, Oia, Dubrownik, Teide, Skógafoss, Fushimi Inari, Railay, Tegallalang, Le Morne); Włochy – nowe Positano.
+- `/o-mnie`: zamiast portretu ilustracja SVG w kolorach z `tokens.css` (`public/img/illustrations/about-route-landscape.svg`) – do zastąpienia prawdziwym zdjęciem.
+- Bez rozpoznawalnych twarzy na pierwszym planie i bez logotypów (kadry Rzymu i Lizbony dobrane pod tym kątem).
+- Opisowe alt-y po polsku; slajdy dostały pole `alt` (wcześniej alt = nazwa miejsca), etykieta kontrolki nadal pokazuje `place`.
+- `next/image` z `fill` + `sizes`; `preload` tylko dla pierwszego slajdu hero i hero podstron (SVG serwowane automatycznie jako `unoptimized`).
+- Źródła, autorzy i miejsca użycia: `docs/credits.md`.
+
+## Treści bez placeholderów i ukryte opinie (2026-12-01, gałąź `feat/etap-03-podstrony-seo`)
+
+- Uzupełnione treści: orientacyjne koszty tygodnia dla 2 osób na 13 landingach kierunków (widełki z rozbiciem, dopisek „Orientacyjnie, zależnie od terminu”), wynajem auta na Maderze, nocleg w Tokio, budżety podróży poślubnej, długie weekendy 2027, zasady weekendowe (24 h w dni robocze, zamówienia z weekendu do końca poniedziałku), 2 rundy poprawek, zasady voucherów (od 349 zł, 12 miesięcy, imię i dedykacja, niewykorzystana kwota zostaje na kodzie), termin i wielkość grup przy wyjeździe firmowym, przesyłanie planu do sprawdzenia.
+- Strony prawne w MDX (`src/content/legal/*.mdx`, `@next/mdx` + `remark-frontmatter` + `remark-mdx-frontmatter`): szkic regulaminu, polityki prywatności i cookies. Frontmatter `draft` i `updatedAt` walidowany Zodem; przy `draft: true` na górze strony nota „Wersja robocza – do weryfikacji przez prawnika”. Dane firmy i e-mail w treści z `siteConfig` (komponenty `CompanyName`, `CompanyAddress`, `CompanyNip`, `ContactEmail`). Vitest kompiluje MDX przez `@mdx-js/rollup`.
+- Opinie ukryte flagą `siteFeatures.reviewsEnabled` (`src/lib/site-config.ts`, domyślnie `false`): bez sekcji na stronie głównej, bez pozycji „Opinie” w menu desktop/mobile (numeracja 01–05) i bez kotwicy `#opinie`; przykładowa karta opinii w `/styleguide` też za flagą. Dane w `src/content/reviews.ts` (pusta lista, typ: imię, inicjał nazwiska, kierunek, data, treść, źródło). `ReviewCards` bez zaszytych gwiazdek „5 na 5” i plakietki „Opinie Google”.
+- Testy: 137 jednostkowych (nowe: flaga i menu, karty opinii, treści prawne z notą roboczą, brak placeholderów poza danymi właściciela, brak ocen w treściach i JSON-LD, `useActiveSection` pomija nieistniejące sekcje); e2e: brak śladów opinii, FAQ bezpośrednio po porównaniu, nowy `e2e/links.spec.ts` – wszystkie linki ze stron z sitemap bez 404 i z istniejącymi kotwicami.
+
+## Stopka – nowy układ (2026-12-01, gałąź `feat/etap-03-podstrony-seo`)
+
+- Wysokość stopki na 1440 px: 1032 → 378 px. Padding `pt-footer-top` (nowy token `--spacing-footer-top`, max 60 px) i 24 px na dole.
+- Desktop (≥ 1280 px): grid 12 kolumn – marka z opisem, e-mailem i godzinami (bez osobnej sekcji „Kontakt”) w kolumnach 1–3, linki w 4–12 w czterech grupach. Kolumny 5–12 (~765 px) nie mieszczą Usług i Kierunków w 2 podkolumnach przy `text-sm` (~800 px), stąd marka na 3 kolumnach. 1024–1279 px: marka w pełnej szerokości, pod nią 4 grupy w jednym rzędzie. 640–1023 px: grupy 2×2.
+- Usługi i Kierunki w 2 podkolumnach (`columns-2`), linki `text-sm/normal` z odstępem 6 px, hover `sand-400` + podkreślenie.
+- Dane firmy (nazwa, adres, NIP) w dolnym pasku obok ©, po prawej „Sprzedawca zwolniony z VAT” i ikony social media (tylko gdy ustawione).
+- Mobile (< 640 px): Usługi, Kierunki i Rodzaje wyjazdów jako akordeony (`FooterLinkGroup`, przycisk w `h2` z `aria-expanded`/`aria-controls`, animacja `grid-template-rows` + obrót strzałki, nowy token `--duration-accordion`; przy reduced-motion bez animacji), domyślnie zwinięte; Informacje zawsze widoczne w jednej linii; dolny pas wycentrowany w 3 liniach.
+- Każda grupa to `nav` z `aria-label`, nagłówki `h2`.
+- Testy: 143 jednostkowe (nowy `site-footer.test.tsx`), e2e: `e2e/footer.spec.ts` (wysokość ≤ 420 px, jeden rząd grup, brak łamania, hover; akordeon z klawiatury; reduced-motion), w `e2e/links.spec.ts` dodatkowo 30 linków stopki bez 404.

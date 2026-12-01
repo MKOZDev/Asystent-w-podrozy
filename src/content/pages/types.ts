@@ -45,6 +45,4 @@ export type LegalPage = {
   title: string;
   description: string;
   h1: string;
-  updatedAt: string;
-  sections: readonly string[];
 };

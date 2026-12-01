@@ -2,6 +2,14 @@
 @import "tw-animate-css";
 @import "./tokens.css";
 
+@utility stagger-* {
+  --stagger: --value(integer);
+}
+
+@utility menu-stagger-delay {
+  transition-delay: calc(var(--delay-menu-items) + var(--stagger, 0) * var(--delay-menu-stagger));
+}
+
 @layer base {
   *,
   ::after,

@@ -23,8 +23,8 @@ export const tripKindPages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      src: "/img/manarola.jpg",
-      alt: "Nadmorskie miasteczko Manarola – przykład kierunku na wyjazd z dziećmi",
+      src: "/img/page-family-beach-walk.jpg",
+      alt: "Sylwetki dorosłego i dziecka idących za rękę brzegiem morza – wyjazd z dziećmi",
     },
     blocks: [
       {
@@ -131,8 +131,8 @@ export const tripKindPages: readonly ContentPage[] = [
       href: "/#zamow",
     },
     image: {
-      src: "/img/tuscany.jpg",
-      alt: "Kręta droga wśród wzgórz Toskanii – przykład trasy na roadtrip",
+      src: "/img/page-italy-tuscany-road.jpg",
+      alt: "Kręta droga z cyprysami wśród wzgórz Toskanii – przykład trasy na roadtrip",
     },
     blocks: [
       {
@@ -353,7 +353,8 @@ export const tripKindPages: readonly ContentPage[] = [
       {
         heading: "Terminy długich weekendów",
         paragraphs: [
-          "[UZUPEŁNIJ: lista długich weekendów w nadchodzącym roku – do aktualizacji co roku].",
+          "Długie weekendy w 2027 roku: 1–3 stycznia (Nowy Rok w piątek), 27–29 marca (Wielkanoc), 1–3 maja (majówka, 3 Maja w poniedziałek), 27–30 maja (Boże Ciało w czwartek, z 1 dniem urlopu), 30 października – 1 listopada (Wszystkich Świętych w poniedziałek), 11–14 listopada (Święto Niepodległości w czwartek, z 1 dniem urlopu) i 24–26 grudnia (Wigilia w piątek).",
+          "1 maja i 25 grudnia 2027 wypadają w sobotę, więc pracodawca wyznacza za nie inny dzień wolny. Jeśli wypadnie w piątek albo poniedziałek, zrobisz z niego kolejny długi weekend.",
         ],
       },
     ],
@@ -405,8 +406,8 @@ export const tripKindPages: readonly ContentPage[] = [
       href: "/?pakiet=week&zakres=flight#zamow",
     },
     image: {
-      src: "/img/seashore.jpg",
-      alt: "Wybrzeże morskie – inspiracja na tani wyjazd",
+      src: "/img/page-rocky-coastline-aerial.jpg",
+      alt: "Skaliste wybrzeże z przejrzystą wodą z lotu ptaka – inspiracja na tani wyjazd",
     },
     blocks: [
       {

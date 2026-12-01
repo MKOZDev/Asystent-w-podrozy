@@ -9,6 +9,7 @@ import {
   priceRange,
   serializeJsonLd,
   serviceJsonLd,
+  websiteJsonLd,
 } from "@/lib/seo/json-ld";
 import { ogTitle } from "@/lib/seo/metadata";
 
@@ -112,11 +113,20 @@ describe("JSON-LD", () => {
       headline: "Tytuł",
       description: "Opis",
       path: "/blog/wpis",
-      image: "/img/positano.jpg",
+      image: "/img/destination-italy-positano.jpg",
       datePublished: "2027-01-10",
       authorName: "Autor",
     });
     expect(article).toMatchObject({ "@type": "Article", dateModified: "2027-01-10" });
+  });
+
+  it("dane strukturalne nie zawierają ocen ani opinii", () => {
+    const json = serializeJsonLd([
+      organizationJsonLd(),
+      websiteJsonLd(),
+      serviceJsonLd({ name: "Plan", description: "Opis", path: "/" }),
+    ]);
+    expect(json).not.toMatch(/AggregateRating|"Review"|ratingValue|reviewCount/);
   });
 
   it("serializacja zabezpiecza znacznik script", () => {

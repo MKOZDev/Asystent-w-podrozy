@@ -5,6 +5,7 @@ import { MenuProvider } from "@/components/site/menu-context";
 import { SiteFooter } from "@/components/site/site-footer";
 import { SiteHeader } from "@/components/site/site-header";
 import { organizationJsonLd } from "@/lib/seo/json-ld";
+import { siteConfig } from "@/lib/site";
 
 function SiteShell({ children }: { children: ReactNode }) {
   return (
@@ -16,7 +17,7 @@ function SiteShell({ children }: { children: ReactNode }) {
       >
         Przejdź do treści
       </a>
-      <SiteHeader />
+      <SiteHeader contactEmail={siteConfig.contact.email} social={siteConfig.social} />
       <main id="tresc" tabIndex={-1} className="outline-none">
         {children}
       </main>

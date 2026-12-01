@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <rect width="1600" height="1200" fill="#fbf7f0"/>
+  <rect y="0" width="1600" height="620" fill="#f3ece0"/>
+  <circle cx="1180" cy="330" r="120" fill="#f4b9a6"/>
+  <circle cx="1180" cy="330" r="78" fill="#f6ddd5"/>
+  <path d="M0 720 L0 560 L210 420 L330 520 L520 300 L860 720 Z" fill="#c9d3dc"/>
+  <path d="M560 720 L900 380 L1040 500 L1230 330 L1600 620 L1600 720 Z" fill="#aebbc7"/>
+  <path d="M0 700 C 220 600, 420 640, 640 690 S 1080 600, 1600 660 L1600 1200 L0 1200 Z" fill="#2e5a6b"/>
+  <path d="M0 820 C 260 740, 520 790, 780 830 S 1260 760, 1600 800 L1600 1200 L0 1200 Z" fill="#1c4363"/>
+  <path d="M0 960 C 300 900, 620 940, 900 980 S 1380 930, 1600 950 L1600 1200 L0 1200 Z" fill="#12304a"/>
+  <path d="M0 1080 C 320 1040, 700 1070, 1000 1100 S 1440 1070, 1600 1080 L1600 1200 L0 1200 Z" fill="#0c2236"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M150 1010 C 330 900, 420 1010, 600 880 S 900 740, 1060 820 S 1330 690, 1440 560" stroke="#fbf7f0" stroke-width="6" stroke-dasharray="4 22"/>
+  </g>
+  <g>
+    <circle cx="150" cy="1010" r="16" fill="#fbf7f0"/>
+    <circle cx="150" cy="1010" r="7" fill="#12304a"/>
+  </g>
+  <g transform="translate(600 880)">
+    <path d="M0 0 C -26 -34, -40 -54, -40 -78 A 40 40 0 0 1 40 -78 C 40 -54, 26 -34, 0 0 Z" fill="#f1e7d6"/>
+    <circle cx="0" cy="-78" r="15" fill="#12304a"/>
+  </g>
+  <g transform="translate(1060 820)">
+    <path d="M0 0 C -26 -34, -40 -54, -40 -78 A 40 40 0 0 1 40 -78 C 40 -54, 26 -34, 0 0 Z" fill="#f1e7d6"/>
+    <circle cx="0" cy="-78" r="15" fill="#12304a"/>
+  </g>
+  <g transform="translate(1440 560)">
+    <path d="M0 0 C -32 -42, -50 -66, -50 -96 A 50 50 0 0 1 50 -96 C 50 -66, 32 -42, 0 0 Z" fill="#bf4d33"/>
+    <circle cx="0" cy="-96" r="19" fill="#fbf7f0"/>
+  </g>
+  <g transform="translate(860 230) rotate(-18)">
+    <path d="M40 0 L-28 -24 L-14 0 L-28 24 Z" fill="#12304a"/>
+  </g>
+  <path d="M520 250 C 600 220, 700 220, 800 236" fill="none" stroke="#12304a" stroke-width="4" stroke-dasharray="2 16" stroke-linecap="round" opacity="0.5"/>
+</svg>

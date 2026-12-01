@@ -62,7 +62,7 @@ function Slideshow({ slides, variant, label, preloadFirst = false }: SlideshowPr
             <Image
               key={slide.id}
               src={slide.src}
-              alt={slide.place}
+              alt={slide.alt}
               fill
               sizes="100vw"
               preload={preloadFirst && index === 0}

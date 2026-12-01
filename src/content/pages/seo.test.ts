@@ -1,4 +1,4 @@
-import { homeMeta } from "@/content/home";
+import { homeFaq, homeMeta } from "@/content/home";
 import { footerColumns } from "@/content/navigation";
 import {
   contentPages,
@@ -56,6 +56,33 @@ describe("metadane podstron", () => {
 
   it("każdy H1 podstrony treściowej jest unikalny", () => {
     expect(duplicates(contentPages.map((page) => page.h1))).toEqual([]);
+  });
+});
+
+describe("treści bez placeholderów i ocen", () => {
+  const ownerPlaceholders = new Set([
+    "[UZUPEŁNIJ: imię]",
+    "[UZUPEŁNIJ: 2–3 zdania o sobie – skąd doświadczenie w planowaniu podróży, ile krajów, jakie kierunki znasz najlepiej. Bez liczb, których nie da się potwierdzić]",
+    "[UZUPEŁNIJ: nazwa firmy, adres, NIP]",
+  ]);
+  const texts = JSON.stringify([homeMeta, homeFaq, contentPages, legalPages, notFoundContent]);
+
+  it("zostawia tylko placeholdery danych właściciela", () => {
+    const found = texts.match(/\[UZUPEŁNIJ[^\]]*\]/g) ?? [];
+    expect(found.filter((value) => !ownerPlaceholders.has(value))).toEqual([]);
+    expect(texts).not.toMatch(/lorem ipsum|\[Nazwa|\[data\]|Treść do uzupełnienia/i);
+  });
+
+  it("orientacyjne koszty mają dopisek o zależności od terminu", () => {
+    for (const page of contentPages.filter((item) => item.path.startsWith("/kierunki/"))) {
+      const costBlock = page.blocks.find((block) => block.heading.startsWith("Ile kosztuje"));
+      if (!costBlock) continue;
+      expect(costBlock.paragraphs?.[0], page.path).toMatch(/^Orientacyjnie, zależnie od terminu/);
+    }
+  });
+
+  it("nie wspomina o opiniach Google, gwiazdkach ani ocenach", () => {
+    expect(texts).not.toMatch(/opinie google|opinii z google|★★|\b5[.,]0\b|ocena klientów/i);
   });
 });
 

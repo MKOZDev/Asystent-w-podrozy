@@ -1,4 +1,5 @@
 Zasada: jeden etap = jedna gałąź = jeden commit = jeden PR. Nie wykonuj git add, git commit, git push ani gh pr – robię to sam.
+- W nazwach commitów, opisach PR, kodzie i plikach repo nie wspominaj o AI, Claude ani Claude Code. Nie dodawaj stopek typu „Generated with…” ani „Co-Authored-By”.
 1. Sprawdź wszystkie zmiany etapu (git status, git diff main...HEAD oraz niezacommitowane).
 2. Przygotuj JEDNĄ nazwę commita dla całego etapu w Conventional Commits (typ(zakres): opis po polsku, max 72 znaki) – ta sama nazwa jest tytułem PR.
 3. Przygotuj opis PR po polsku: co zrobiono (lista), jak przetestować (checklista), uwagi i rzeczy do uzupełnienia.

@@ -644,8 +644,8 @@ Pogrupowane według wpływu na pracę. ⛔ – blokuje implementację danej czę
 
 ### Zdjęcia i grafika
 
-31. ⛔ **15 zdjęć jest uciętych** (limit pobierania 192 KiB): clearsea, coconut, florence, golden, harbor, manarola, palm, portofino, positano, rialto, scooter, seashore, sunset, tuscany, venicetw – trzeba pobrać ręcznie z Claude Design. Dotyczy m.in. wszystkich zdjęć hero.
-32. ⚠️ **11 landingów kierunków bez zdjęcia** (Hiszpania, Portugalia, Madera, Grecja, Chorwacja, Wyspy Kanaryjskie, Islandia, Japonia, Tajlandia, Bali, Mauritius) + `/o-mnie` i `/faq`. Projekt pokazuje placeholder z podpisem „Zdjęcie · {alt}” – czy tak publikujemy, czy czekamy na zdjęcia? Źródło i licencja zdjęć?
+31. ✅ **15 uciętych zdjęć** zastąpione tymczasowymi zdjęciami z Unsplash (Unsplash License) – lista, źródła i autorzy w `docs/credits.md`.
+32. ✅ **11 landingów kierunków** ma tymczasowe zdjęcia z Unsplash, `/o-mnie` – ilustrację SVG zamiast portretu (do podmiany na prawdziwe zdjęcie autora). `/faq` celowo bez zdjęcia (`image: null`). Szczegóły w `docs/credits.md`.
 33. ℹ️ Logo – `Logo.dc.html` pokazuje 3 propozycje; wybrana i użyta na stronie jest „Pinezka z trasą”. Brak pliku SVG logotypu do eksportu (jest tylko `favicon.svg`); odtworzę z inline SVG z nagłówka. Brak obrazu Open Graph – proponuję wygenerować (`opengraph-image.tsx`) z logo i kolorów marki.
 34. ℹ️ Slajdy hero autoodtwarzają się (Ken Burns + przejścia). Wymagania: przycisk pauzy jest w projekcie (WCAG 2.2.2 – OK); przy `prefers-reduced-motion` pokazujemy statyczny pierwszy kadr. Pierwszy slajd jako obraz LCP z `priority`.
 

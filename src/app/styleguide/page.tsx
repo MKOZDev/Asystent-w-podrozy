@@ -18,6 +18,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import { siteFeatures } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Styleguide | Asystent w Podróży",
@@ -216,22 +217,17 @@ export default function StyleguidePage() {
             </CardFooter>
           </Card>
 
-          <figure className="m-0 flex flex-col gap-3.5 rounded-card bg-white p-6 shadow-card">
-            <span
-              role="img"
-              aria-label="Ocena 5 na 5"
-              className="text-body-lg leading-none tracking-[3px] text-star-500"
-            >
-              ★★★★★
-            </span>
-            <blockquote className="m-0 flex-1 font-serif text-quote text-ink-900">
-              „Treść opinii z Google – do uzupełnienia prawdziwą opinią klienta.”
-            </blockquote>
-            <figcaption className="grid gap-0.5 text-ui font-semibold text-navy-900">
-              Imię klienta
-              <span className="text-sm font-normal text-ink-500">Kierunek · długość wyjazdu</span>
-            </figcaption>
-          </figure>
+          {siteFeatures.reviewsEnabled ? (
+            <figure className="m-0 flex flex-col gap-3.5 rounded-card bg-white p-6 shadow-card">
+              <blockquote className="m-0 flex-1 font-serif text-quote text-ink-900">
+                „Treść opinii klienta.”
+              </blockquote>
+              <figcaption className="grid gap-0.5 text-ui font-semibold text-navy-900">
+                Imię i inicjał nazwiska
+                <span className="text-sm font-normal text-ink-500">Kierunek · data · źródło</span>
+              </figcaption>
+            </figure>
+          ) : null}
 
           <Card className="justify-between rounded-card-sm bg-cream-50">
             <CardHeader>
